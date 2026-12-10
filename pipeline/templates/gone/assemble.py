@@ -13,18 +13,46 @@ def silences(x):
     f = int(0.02 * SR); n = len(x) // f; e = np.array([np.sqrt(np.mean(x[i * f:(i + 1) * f] ** 2)) for i in range(n)])
     thr = max(e.max() * 0.03, 1e-4); quiet = e < thr
     return quiet, f
-def edges(x, t_first, t_last):
-    """refine [start, end] of a phrase given first/last word start times"""
+def gap_split(x, t_prev_last, t_next_first):
+    """ONE shared cut boundary for the gap between two adjacent lines: the
+       quietest 20 ms frame between the previous line's last word and the next
+       line's first word. Both lines are clamped to it, so their segments can
+       never overlap and no phrase can ever be emitted twice.
+       The scans below are energy-relative (thr = peak * 0.03) and run on the
+       COMPRESSED copy, where the compressor lifts the pauses toward the peak;
+       unclamped, the forward scan runs through the next phrase and the
+       backward scan runs back through the previous one. Both were live bugs."""
+    f = int(0.02 * SR)
+    lo, hi = int((t_prev_last + 0.10) * SR / f), int(t_next_first * SR / f)
+    if hi <= lo + 1: return (t_prev_last + t_next_first) / 2
+    e = np.array([np.sqrt(np.mean(x[k * f:(k + 1) * f] ** 2)) for k in range(lo, hi)])
+    return (lo + int(e.argmin())) * f / SR
+
+_CUTS = {}
+def cuts(x, al, tag):
+    if tag not in _CUTS:
+        _CUTS[tag] = [gap_split(x, al[k][1], al[k + 1][0]) for k in range(len(al) - 1)]
+    return _CUTS[tag]
+
+def edges(x, t_first, t_last, t_floor=None, t_ceil=None):
+    """refine [start, end] of a phrase given first/last word start times,
+       kept inside [t_floor, t_ceil] -- the shared boundaries of its gaps."""
     quiet, f = silences(x)
     i = int(t_first * SR / f)
-    while i > 0 and not quiet[i - 1]: i -= 1
+    imin = 0 if t_floor is None else max(0, int(t_floor * SR / f))
+    while i > imin and not quiet[i - 1]: i -= 1
     j = int(t_last * SR / f) + 2
+    jmax = len(quiet) if t_ceil is None else min(len(quiet), int(t_ceil * SR / f))
     run = 0
-    while j < len(quiet):
+    while j < jmax:
         run = run + 1 if quiet[j] else 0
         if run >= 6: j -= 5; break
         j += 1
-    return max(0, i * f / SR - 0.04), min(len(x) / SR, j * f / SR + 0.06)
+    a = max(0, i * f / SR - 0.04)
+    b = min(len(x) / SR, j * f / SR + 0.06)
+    if t_floor is not None: a = max(a, t_floor)
+    if t_ceil is not None: b = min(b, t_ceil)
+    return a, b
 def dedupe(asr):
     out = []
     for w, t in asr:
@@ -77,9 +105,14 @@ for i in range(len(NL)):
 track = {k: np.zeros(int(90 * SR)) for k in ("nar",)}
 tl = []; t = 0.4
 for who, key, i in seq:
-    if who == "nar": x = nar; t0w, t1w, ws = NA[i]; text = NL[i]
-    else: x, lines, al = maya[key]; t0w, t1w, ws = al[i]; text = lines[i]
-    a, b = edges(x, t0w, t1w); seg = x[int(a * SR):int(b * SR)]
+    if who == "nar":
+        x = nar; t0w, t1w, ws = NA[i]; text = NL[i]; al = NA; tag = "nar"
+    else:
+        x, lines, al = maya[key]; t0w, t1w, ws = al[i]; text = lines[i]; tag = key
+    cl = cuts(x, al, tag)
+    lo = cl[i - 1] if i > 0 else None
+    hi = cl[i] if i < len(cl) else None
+    a, b = edges(x, t0w, t1w, lo, hi); seg = x[int(a * SR):int(b * SR)]
     tr = track[who]; s = int(t * SR); tr[s:s + len(seg)] += seg
     tl.append({"who": who, "key": key, "i": i, "text": text, "t0": round(t, 3), "t1": round(t + len(seg) / SR, 3),
                "words": [(w, round(t + (tw - a), 3)) for w, tw in ws]})

@@ -156,8 +156,7 @@ def s_mud(c, t, lt, d):
     siltdrift(c, t, 1000, 1880, 1.0, 34, 5)
     c.restore()
     glow(c, 540, 1240, 520, (0.1, 0.3, 0.55), 0.20)
-    lab(c, 540, 420, "NO TRENCH.  NO ARMOUR.", WHITE, clamp((lt - 0.4) / 0.4), 46, (0.14, 0.16, 0.22))
-    chip(c, "JUST LYING THERE", (0.30, 0.25, 0.18), CHY, clamp((lt - 1.6) / 0.4), 50)
+    chip(c, "DEEP WATER", (0.30, 0.25, 0.18), CHY, clamp((lt - 1.0) / 0.4), 50)
 
 
 # ================================================================== 5  THE BREAK

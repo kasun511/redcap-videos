@@ -50,6 +50,15 @@ def edges(x, t_first, t_last, t_floor=None, t_ceil=None):
         j += 1
     a = max(0, i * f / SR - 0.04)
     b = min(len(x) / SR, j * f / SR + 0.06)
+    if t_ceil is None:
+        # FINAL line of the take: everything left in the audio belongs to it.
+        # Stopping at the first 120 ms gap silently drops a trailing word that
+        # sits after a short pause -- the "You want them [outside]" bug, where
+        # the payoff word was cut off the end of the reel. Trim trailing
+        # silence instead of hunting for the first gap.
+        k = len(quiet) - 1
+        while k > j and quiet[k]: k -= 1
+        b = min(len(x) / SR, (k + 1) * f / SR + 0.06)
     if t_floor is not None: a = max(a, t_floor)
     if t_ceil is not None: b = min(b, t_ceil)
     return a, b

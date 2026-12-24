@@ -1,0 +1,805 @@
+{
+ "total": 64.16,
+ "lines": [
+  {
+   "who": "nar",
+   "key": null,
+   "i": 0,
+   "text": "This rock killed the dinosaurs. So let's make it miss.",
+   "t0": 0.4,
+   "t1": 3.72,
+   "words": [
+    [
+     "This",
+     0.4
+    ],
+    [
+     "rock",
+     0.72
+    ],
+    [
+     "killed",
+     1.04
+    ],
+    [
+     "the",
+     1.36
+    ],
+    [
+     "dinosaurs.",
+     1.52
+    ],
+    [
+     "So",
+     2.48
+    ],
+    [
+     "let's",
+     2.64
+    ],
+    [
+     "make",
+     2.88
+    ],
+    [
+     "it",
+     3.04
+    ],
+    [
+     "miss.",
+     3.28
+    ]
+   ]
+  },
+  {
+   "who": "nar",
+   "key": null,
+   "i": 1,
+   "text": "One study says the danger zone was only thirteen percent of the planet. Anywhere else, and they probably live.",
+   "t0": 4.32,
+   "t1": 10.02,
+   "words": [
+    [
+     "One",
+     4.36
+    ],
+    [
+     "study",
+     4.68
+    ],
+    [
+     "says",
+     5.0
+    ],
+    [
+     "the",
+     5.24
+    ],
+    [
+     "danger",
+     5.4
+    ],
+    [
+     "zone",
+     5.72
+    ],
+    [
+     "was",
+     6.04
+    ],
+    [
+     "only",
+     6.2
+    ],
+    [
+     "13%",
+     6.44
+    ],
+    [
+     "of",
+     7.24
+    ],
+    [
+     "the",
+     7.4
+    ],
+    [
+     "planet.",
+     7.48
+    ],
+    [
+     "Anywhere",
+     8.28
+    ],
+    [
+     "else,",
+     8.76
+    ],
+    [
+     "and",
+     9.08
+    ],
+    [
+     "they",
+     9.24
+    ],
+    [
+     "probably",
+     9.4
+    ],
+    [
+     "live.",
+     9.64
+    ]
+   ]
+  },
+  {
+   "who": "nar",
+   "key": null,
+   "i": 2,
+   "text": "Were they dying out anyway? Fossils from New Mexico say no. They were thriving right up to the end.",
+   "t0": 10.34,
+   "t1": 15.9,
+   "words": [
+    [
+     "Were",
+     10.36
+    ],
+    [
+     "they",
+     10.68
+    ],
+    [
+     "dying",
+     10.84
+    ],
+    [
+     "out",
+     11.16
+    ],
+    [
+     "anyway?",
+     11.32
+    ],
+    [
+     "Fossils",
+     12.04
+    ],
+    [
+     "from",
+     12.6
+    ],
+    [
+     "New",
+     12.76
+    ],
+    [
+     "Mexico",
+     12.92
+    ],
+    [
+     "say",
+     13.4
+    ],
+    [
+     "no.",
+     13.64
+    ],
+    [
+     "They",
+     14.2
+    ],
+    [
+     "were",
+     14.36
+    ],
+    [
+     "thriving",
+     14.52
+    ],
+    [
+     "right",
+     15.0
+    ],
+    [
+     "up",
+     15.16
+    ],
+    [
+     "to",
+     15.32
+    ],
+    [
+     "the",
+     15.48
+    ],
+    [
+     "end.",
+     15.8
+    ]
+   ]
+  },
+  {
+   "who": "nar",
+   "key": null,
+   "i": 3,
+   "text": "Ice ages? Some already lived in the Arctic, through snow and four months of darkness.",
+   "t0": 16.22,
+   "t1": 21.28,
+   "words": [
+    [
+     "Ice",
+     16.26
+    ],
+    [
+     "ages?",
+     16.66
+    ],
+    [
+     "Some",
+     17.62
+    ],
+    [
+     "already",
+     18.02
+    ],
+    [
+     "lived",
+     18.34
+    ],
+    [
+     "in",
+     18.66
+    ],
+    [
+     "the",
+     18.74
+    ],
+    [
+     "Arctic,",
+     18.82
+    ],
+    [
+     "through",
+     19.38
+    ],
+    [
+     "snow",
+     19.62
+    ],
+    [
+     "and",
+     20.02
+    ],
+    [
+     "four",
+     20.18
+    ],
+    [
+     "months",
+     20.42
+    ],
+    [
+     "of",
+     20.66
+    ],
+    [
+     "darkness.",
+     20.82
+    ]
+   ]
+  },
+  {
+   "who": "nar",
+   "key": null,
+   "i": 4,
+   "text": "So jump to today. The dinosaurs are still here. The city is not.",
+   "t0": 21.6,
+   "t1": 26.34,
+   "words": [
+    [
+     "So",
+     21.64
+    ],
+    [
+     "jump",
+     21.88
+    ],
+    [
+     "to",
+     22.2
+    ],
+    [
+     "today.",
+     22.36
+    ],
+    [
+     "The",
+     23.08
+    ],
+    [
+     "dinosaurs",
+     23.24
+    ],
+    [
+     "are",
+     23.96
+    ],
+    [
+     "still",
+     24.12
+    ],
+    [
+     "here.",
+     24.36
+    ],
+    [
+     "The",
+     24.92
+    ],
+    [
+     "city",
+     25.16
+    ],
+    [
+     "is",
+     25.88
+    ],
+    [
+     "not.",
+     26.2
+    ]
+   ]
+  },
+  {
+   "who": "nar",
+   "key": null,
+   "i": 5,
+   "text": "While they ruled, most mammals stayed small. The biggest we have found was the size of a badger.",
+   "t0": 26.78,
+   "t1": 31.82,
+   "words": [
+    [
+     "While",
+     26.82
+    ],
+    [
+     "they",
+     27.14
+    ],
+    [
+     "ruled,",
+     27.3
+    ],
+    [
+     "most",
+     27.78
+    ],
+    [
+     "mammals",
+     28.02
+    ],
+    [
+     "stayed",
+     28.58
+    ],
+    [
+     "small.",
+     28.9
+    ],
+    [
+     "The",
+     29.54
+    ],
+    [
+     "biggest",
+     29.7
+    ],
+    [
+     "we",
+     30.18
+    ],
+    [
+     "have",
+     30.26
+    ],
+    [
+     "found",
+     30.42
+    ],
+    [
+     "was",
+     30.58
+    ],
+    [
+     "the",
+     30.74
+    ],
+    [
+     "size",
+     30.82
+    ],
+    [
+     "of",
+     31.06
+    ],
+    [
+     "a",
+     31.22
+    ],
+    [
+     "badger.",
+     31.3
+    ]
+   ]
+  },
+  {
+   "who": "nar",
+   "key": null,
+   "i": 6,
+   "text": "The impact set them free. Seven hundred thousand years later, some were a hundred times heavier than the first survivors.",
+   "t0": 32.14,
+   "t1": 38.56,
+   "words": [
+    [
+     "The",
+     32.2
+    ],
+    [
+     "impact",
+     32.44
+    ],
+    [
+     "set",
+     32.92
+    ],
+    [
+     "them",
+     33.16
+    ],
+    [
+     "free.",
+     33.32
+    ],
+    [
+     "700,000",
+     34.2
+    ],
+    [
+     "years",
+     35.16
+    ],
+    [
+     "later,",
+     35.4
+    ],
+    [
+     "some",
+     35.8
+    ],
+    [
+     "were",
+     36.04
+    ],
+    [
+     "100",
+     36.2
+    ],
+    [
+     "times",
+     36.76
+    ],
+    [
+     "heavier",
+     37.08
+    ],
+    [
+     "than",
+     37.48
+    ],
+    [
+     "the",
+     37.64
+    ],
+    [
+     "first",
+     37.8
+    ],
+    [
+     "survivors.",
+     37.96
+    ]
+   ]
+  },
+  {
+   "who": "nar",
+   "key": null,
+   "i": 7,
+   "text": "No impact, no apes. No apes, no you.",
+   "t0": 38.98,
+   "t1": 42.8,
+   "words": [
+    [
+     "No",
+     39.02
+    ],
+    [
+     "impact,",
+     39.26
+    ],
+    [
+     "No",
+     40.06
+    ],
+    [
+     "apes.",
+     40.3
+    ],
+    [
+     "No",
+     41.18
+    ],
+    [
+     "apes,",
+     41.42
+    ],
+    [
+     "No",
+     42.22
+    ],
+    [
+     "you.",
+     42.62
+    ]
+   ]
+  },
+  {
+   "who": "nar",
+   "key": null,
+   "i": 8,
+   "text": "So who takes your place? In nineteen eighty two, a scientist designed a dinosaur person. Others said it looked far too human.",
+   "t0": 43.67,
+   "t1": 50.95,
+   "words": [
+    [
+     "So",
+     43.71
+    ],
+    [
+     "who",
+     43.95
+    ],
+    [
+     "takes",
+     44.11
+    ],
+    [
+     "your",
+     44.43
+    ],
+    [
+     "place?",
+     44.75
+    ],
+    [
+     "In",
+     45.39
+    ],
+    [
+     "1982,",
+     45.55
+    ],
+    [
+     "a",
+     46.35
+    ],
+    [
+     "scientist",
+     46.51
+    ],
+    [
+     "designed",
+     46.91
+    ],
+    [
+     "a",
+     47.31
+    ],
+    [
+     "dinosaur",
+     47.47
+    ],
+    [
+     "person.",
+     48.11
+    ],
+    [
+     "Others",
+     48.91
+    ],
+    [
+     "said",
+     49.31
+    ],
+    [
+     "it",
+     49.55
+    ],
+    [
+     "looked",
+     49.71
+    ],
+    [
+     "far",
+     49.95
+    ],
+    [
+     "too",
+     50.27
+    ],
+    [
+     "human.",
+     50.51
+    ]
+   ]
+  },
+  {
+   "who": "nar",
+   "key": null,
+   "i": 9,
+   "text": "And we already know what a clever dinosaur looks like.",
+   "t0": 51.32,
+   "t1": 53.56,
+   "words": [
+    [
+     "And",
+     51.36
+    ],
+    [
+     "we",
+     51.52
+    ],
+    [
+     "already",
+     51.68
+    ],
+    [
+     "know",
+     51.92
+    ],
+    [
+     "what",
+     52.08
+    ],
+    [
+     "a",
+     52.24
+    ],
+    [
+     "clever",
+     52.32
+    ],
+    [
+     "dinosaur",
+     52.56
+    ],
+    [
+     "looks",
+     53.2
+    ],
+    [
+     "like.",
+     53.44
+    ]
+   ]
+  },
+  {
+   "who": "nar",
+   "key": null,
+   "i": 10,
+   "text": "Birds are dinosaurs. One small branch lived through the impact.",
+   "t0": 54.28,
+   "t1": 58.1,
+   "words": [
+    [
+     "Birds",
+     54.32
+    ],
+    [
+     "are",
+     54.8
+    ],
+    [
+     "dinosaurs.",
+     54.96
+    ],
+    [
+     "One",
+     56.0
+    ],
+    [
+     "small",
+     56.32
+    ],
+    [
+     "branch",
+     56.64
+    ],
+    [
+     "lived",
+     56.96
+    ],
+    [
+     "through",
+     57.2
+    ],
+    [
+     "the",
+     57.28
+    ],
+    [
+     "impact.",
+     57.36
+    ]
+   ]
+  },
+  {
+   "who": "nar",
+   "key": null,
+   "i": 11,
+   "text": "There are eleven thousand species today. And you probably ate one this week.",
+   "t0": 58.52,
+   "t1": 63.28,
+   "words": [
+    [
+     "There",
+     58.56
+    ],
+    [
+     "are",
+     58.72
+    ],
+    [
+     "11,000",
+     58.96
+    ],
+    [
+     "species",
+     59.92
+    ],
+    [
+     "today.",
+     60.48
+    ],
+    [
+     "And",
+     61.36
+    ],
+    [
+     "you",
+     61.68
+    ],
+    [
+     "probably",
+     61.92
+    ],
+    [
+     "ate",
+     62.24
+    ],
+    [
+     "one",
+     62.48
+    ],
+    [
+     "this",
+     62.72
+    ],
+    [
+     "week.",
+     62.88
+    ]
+   ]
+  }
+ ]
+}

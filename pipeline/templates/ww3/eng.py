@@ -146,7 +146,7 @@ def pill(c, t, clock):
     def one(x, y, z, al):
         if al <= 0.01: return
         c.identity_matrix(); c.push_group(); c.translate(x, y); c.scale(z, z); rr(c, -w / 2 - 5, -sz * 0.86 - 5, w + 10, sz * 1.72 + 10, sz * 0.86, WHITE, 0.95); rr(c, -w / 2, -sz * 0.86, w, sz * 1.72, sz * 0.80, (0.80, 0.13, 0.13)); ell(c, -w / 2 + sz * 0.62, 0, sz * 0.17, sz * 0.17, WHITE, 0.55 + 0.45 * wig(t, 5)); txt(c, s, sz * 0.26, 0, sz, WHITE); c.pop_group_to_source(); c.identity_matrix(); c.paint_with_alpha(al)
-    u = t - a; z0 = min(P(2.0, 2.6), P(980, 1500) / w)
-    if u < 1.25: one(FW / 2, P(700, 400), z0 * (0.7 + 0.3 * back(clamp(u / 0.28))) * (1 - 0.25 * clamp((u - 0.95) / 0.3)), 1 - clamp((u - 0.95) / 0.3))
+    u = t - a; z0 = min(P(2.0, 2.1), P(980, 1500) / w)
+    if u < 1.25: one(FW / 2, P(700, 176), z0 * (0.7 + 0.3 * back(clamp(u / 0.28))) * (1 - 0.25 * clamp((u - 0.95) / 0.3)), 1 - clamp((u - 0.95) / 0.3))
     if u > 1.0: one(P(FW / 2, 60 + w / 2), P(150, 74), 1.0, clamp((u - 1.0) / 0.25))
 def mark(c): c.identity_matrix(); txt(c, "@redcapsurvive", *P((540, 1762), (1870, 1046)), P(34, 26), WHITE, P("c", "r"), stroke=4, a=0.62)

@@ -1,0 +1,6 @@
+# finish60.py : even pictures (parts_a) + odd pictures (parts_o) + mix -> 60 fps delivery file.  python3 finish60.py OUT [maxrate] [t0 t1]
+import subprocess, sys
+OUT = sys.argv[1]; MR = sys.argv[2] if len(sys.argv) > 2 else "7500k"; cut = ["-ss", sys.argv[3], "-to", sys.argv[4]] if len(sys.argv) > 4 else []
+fc = "[0:v]settb=1/60,setpts=2*N[a];[1:v]settb=1/60,setpts=2*N+1[b];[a][b]interleave,scale=in_color_matrix=bt601:out_color_matrix=bt709:in_range=tv:out_range=tv,format=yuv420p[v]"
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", "parts_a/list.txt", "-f", "concat", "-safe", "0", "-i", "parts_o/list.txt", "-i", "mix.wav", "-filter_complex", fc, "-map", "[v]", "-map", "2:a", *cut, "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-maxrate", MR, "-bufsize", "15M", "-profile:v", "high", "-level", "4.2", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-r", "60", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", "-shortest", OUT], check=True)
+print(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v", "-show_entries", "stream=width,height,nb_frames,duration,avg_frame_rate", "-show_entries", "format=size,duration,bit_rate", "-of", "default=nw=1", OUT], capture_output=True, text=True).stdout)

@@ -1,10 +1,10 @@
 """Rebuild narration sent from the browser pane as length-prefixed Opus packets (WebCodecs, 24 kHz mono, 20 ms).
-   usage: opus_pull.py out.wav expected_b64_len   -- reads the newest OPUSPARTn tool results"""
+   usage: opus_pull.py out.wav expected_b64_len tag"""
 import sys, glob, os, re, json, base64, struct, subprocess
-out, want = sys.argv[1], int(sys.argv[2]); D = "/tmp/claude-tool-results/"
-fs = sorted(glob.glob(D + "*/mcp-remote-devices-Claude_Browser__javascript_tool-*.txt"), key=os.path.getmtime, reverse=True)[:14]; parts = {}
+out, want = sys.argv[1], int(sys.argv[2]); TAG = sys.argv[3]; D = "/tmp/claude-tool-results/"          # results read "OPUS:<tag>:<n>|...|END"
+fs = sorted(glob.glob(D + "*/mcp-remote-devices-Claude_Browser__javascript_tool-*.txt"), key=os.path.getmtime, reverse=True)[:40]; parts = {}
 for f in fs:
-    s = open(f, encoding="utf-8").read(); m = re.search(r"OPUSPART(\d)\|([A-Za-z0-9+/=]*)\|END", s)
+    m = re.search(r"OPUS:" + TAG + r":(\d+)\|([A-Za-z0-9+/=]*)\|END", open(f, encoding="utf-8").read())
     if m and int(m[1]) not in parts: parts[int(m[1])] = m[2]
 b = "".join(parts[k] for k in sorted(parts)); assert len(b) == want, (len(b), want, {k: len(v) for k, v in parts.items()})
 raw = base64.b64decode(b); pk = []; i = 0

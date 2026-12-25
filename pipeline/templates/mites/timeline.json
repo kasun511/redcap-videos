@@ -1,0 +1,1109 @@
+{
+ "total": 83.65002083333334,
+ "lines": [
+  {
+   "who": "nar",
+   "key": null,
+   "i": 0,
+   "text": "There are animals living on your face right now.",
+   "t0": 0.4,
+   "t1": 3.18,
+   "words": [
+    [
+     "There",
+     0.46
+    ],
+    [
+     "are",
+     0.7
+    ],
+    [
+     "animals",
+     0.86
+    ],
+    [
+     "living",
+     1.42
+    ],
+    [
+     "on",
+     1.74
+    ],
+    [
+     "your",
+     1.9
+    ],
+    [
+     "face",
+     2.14
+    ],
+    [
+     "right",
+     2.7
+    ],
+    [
+     "now.",
+     3.02
+    ]
+   ]
+  },
+  {
+   "who": "nar",
+   "key": null,
+   "i": 1,
+   "text": "Not germs. Animals. With eight legs.",
+   "t0": 3.6,
+   "t1": 6.96,
+   "words": [
+    [
+     "Not",
+     3.64
+    ],
+    [
+     "germs,",
+     3.88
+    ],
+    [
+     "animals",
+     4.84
+    ],
+    [
+     "with",
+     5.8
+    ],
+    [
+     "eight",
+     6.04
+    ],
+    [
+     "legs.",
+     6.52
+    ]
+   ]
+  },
+  {
+   "who": "nar",
+   "key": null,
+   "i": 2,
+   "text": "Scientists tested more than two thousand people for them. They found them on every single one.",
+   "t0": 7.38,
+   "t1": 12.96,
+   "words": [
+    [
+     "Scientists",
+     7.42
+    ],
+    [
+     "tested",
+     8.3
+    ],
+    [
+     "more",
+     8.7
+    ],
+    [
+     "than",
+     8.86
+    ],
+    [
+     "2,000",
+     9.1
+    ],
+    [
+     "people",
+     9.9
+    ],
+    [
+     "for",
+     10.14
+    ],
+    [
+     "them.",
+     10.38
+    ],
+    [
+     "They",
+     10.86
+    ],
+    [
+     "found",
+     11.1
+    ],
+    [
+     "them",
+     11.34
+    ],
+    [
+     "on",
+     11.58
+    ],
+    [
+     "every",
+     11.82
+    ],
+    [
+     "single",
+     12.14
+    ],
+    [
+     "one.",
+     12.86
+    ]
+   ]
+  },
+  {
+   "who": "nar",
+   "key": null,
+   "i": 3,
+   "text": "So let's shrink, and go and say hello.",
+   "t0": 13.6,
+   "t1": 15.74,
+   "words": [
+    [
+     "So",
+     13.64
+    ],
+    [
+     "let's",
+     13.88
+    ],
+    [
+     "shrink",
+     14.12
+    ],
+    [
+     "and",
+     14.68
+    ],
+    [
+     "go",
+     14.92
+    ],
+    [
+     "and",
+     15.08
+    ],
+    [
+     "say",
+     15.24
+    ],
+    [
+     "hello.",
+     15.48
+    ]
+   ]
+  },
+  {
+   "who": "nar",
+   "key": null,
+   "i": 4,
+   "text": "This forest is your eyebrow. And every hair grows out of a little hole.",
+   "t0": 16.61,
+   "t1": 21.33,
+   "words": [
+    [
+     "This",
+     16.83
+    ],
+    [
+     "forest",
+     17.07
+    ],
+    [
+     "is",
+     17.63
+    ],
+    [
+     "your",
+     17.79
+    ],
+    [
+     "eyebrow,",
+     17.95
+    ],
+    [
+     "and",
+     18.99
+    ],
+    [
+     "every",
+     19.15
+    ],
+    [
+     "hair",
+     19.47
+    ],
+    [
+     "grows",
+     19.79
+    ],
+    [
+     "out",
+     20.19
+    ],
+    [
+     "of",
+     20.35
+    ],
+    [
+     "a",
+     20.51
+    ],
+    [
+     "little",
+     20.67
+    ],
+    [
+     "hole.",
+     20.91
+    ]
+   ]
+  },
+  {
+   "who": "nar",
+   "key": null,
+   "i": 5,
+   "text": "That is where they live. Head down, all day, eating the oil your skin makes.",
+   "t0": 21.75,
+   "t1": 26.67,
+   "words": [
+    [
+     "That",
+     21.79
+    ],
+    [
+     "is",
+     22.03
+    ],
+    [
+     "where",
+     22.27
+    ],
+    [
+     "they",
+     22.43
+    ],
+    [
+     "live,",
+     22.59
+    ],
+    [
+     "head",
+     23.31
+    ],
+    [
+     "down,",
+     23.63
+    ],
+    [
+     "all",
+     24.11
+    ],
+    [
+     "day,",
+     24.43
+    ],
+    [
+     "eating",
+     24.91
+    ],
+    [
+     "the",
+     25.23
+    ],
+    [
+     "oil",
+     25.39
+    ],
+    [
+     "your",
+     25.79
+    ],
+    [
+     "skin",
+     25.95
+    ],
+    [
+     "makes.",
+     26.51
+    ]
+   ]
+  },
+  {
+   "who": "nar",
+   "key": null,
+   "i": 6,
+   "text": "They are called face mites. Five of them, end to end, would just about cross the head of a pin.",
+   "t0": 27.29,
+   "t1": 32.83,
+   "words": [
+    [
+     "They",
+     27.33
+    ],
+    [
+     "are",
+     27.49
+    ],
+    [
+     "called",
+     27.65
+    ],
+    [
+     "face",
+     27.97
+    ],
+    [
+     "mites.",
+     28.45
+    ],
+    [
+     "Five",
+     29.33
+    ],
+    [
+     "of",
+     29.57
+    ],
+    [
+     "them",
+     29.65
+    ],
+    [
+     "end",
+     29.99
+    ],
+    [
+     "to",
+     30.29
+    ],
+    [
+     "end,",
+     30.53
+    ],
+    [
+     "would",
+     30.93
+    ],
+    [
+     "just",
+     31.17
+    ],
+    [
+     "about",
+     31.33
+    ],
+    [
+     "cross",
+     31.57
+    ],
+    [
+     "the",
+     31.89
+    ],
+    [
+     "head",
+     32.05
+    ],
+    [
+     "of",
+     32.21
+    ],
+    [
+     "a",
+     32.37
+    ],
+    [
+     "pin.",
+     32.53
+    ]
+   ]
+  },
+  {
+   "who": "nar",
+   "key": null,
+   "i": 7,
+   "text": "They cannot stand daylight. So they wait for you to go to sleep.",
+   "t0": 33.33,
+   "t1": 36.65,
+   "words": [
+    [
+     "They",
+     33.37
+    ],
+    [
+     "cannot",
+     33.53
+    ],
+    [
+     "stand",
+     34.01
+    ],
+    [
+     "daylight,",
+     34.33
+    ],
+    [
+     "so",
+     35.13
+    ],
+    [
+     "they",
+     35.37
+    ],
+    [
+     "wait",
+     35.45
+    ],
+    [
+     "for",
+     35.77
+    ],
+    [
+     "you",
+     35.85
+    ],
+    [
+     "to",
+     36.01
+    ],
+    [
+     "go",
+     36.09
+    ],
+    [
+     "to",
+     36.25
+    ],
+    [
+     "sleep.",
+     36.41
+    ]
+   ]
+  },
+  {
+   "who": "nar",
+   "key": null,
+   "i": 8,
+   "text": "In the evening, your skin makes a sleep hormone. It tells you to go to bed. It tells them to get up.",
+   "t0": 37.27,
+   "t1": 43.63,
+   "words": [
+    [
+     "In",
+     37.45
+    ],
+    [
+     "the",
+     37.69
+    ],
+    [
+     "evening,",
+     37.85
+    ],
+    [
+     "your",
+     38.25
+    ],
+    [
+     "skin",
+     38.41
+    ],
+    [
+     "makes",
+     38.73
+    ],
+    [
+     "a",
+     38.97
+    ],
+    [
+     "sleep",
+     39.13
+    ],
+    [
+     "hormone.",
+     39.53
+    ],
+    [
+     "It",
+     40.41
+    ],
+    [
+     "tells",
+     40.57
+    ],
+    [
+     "you",
+     40.81
+    ],
+    [
+     "to",
+     40.97
+    ],
+    [
+     "go",
+     41.13
+    ],
+    [
+     "to",
+     41.21
+    ],
+    [
+     "bed.",
+     41.37
+    ],
+    [
+     "It",
+     42.17
+    ],
+    [
+     "tells",
+     42.33
+    ],
+    [
+     "them",
+     42.65
+    ],
+    [
+     "to",
+     42.89
+    ],
+    [
+     "get",
+     43.21
+    ],
+    [
+     "up.",
+     43.53
+    ]
+   ]
+  },
+  {
+   "who": "nar",
+   "key": null,
+   "i": 9,
+   "text": "Then they climb out, walk across your face in the dark, and look for a date.",
+   "t0": 44.3,
+   "t1": 48.7,
+   "words": [
+    [
+     "Then",
+     44.34
+    ],
+    [
+     "they",
+     44.58
+    ],
+    [
+     "climb",
+     44.74
+    ],
+    [
+     "out,",
+     45.22
+    ],
+    [
+     "walk",
+     45.7
+    ],
+    [
+     "across",
+     46.02
+    ],
+    [
+     "your",
+     46.34
+    ],
+    [
+     "face",
+     46.5
+    ],
+    [
+     "in",
+     46.82
+    ],
+    [
+     "the",
+     46.98
+    ],
+    [
+     "dark,",
+     47.06
+    ],
+    [
+     "and",
+     47.7
+    ],
+    [
+     "look",
+     47.86
+    ],
+    [
+     "for",
+     48.02
+    ],
+    [
+     "a",
+     48.18
+    ],
+    [
+     "date.",
+     48.42
+    ]
+   ]
+  },
+  {
+   "who": "nar",
+   "key": null,
+   "i": 10,
+   "text": "Yes. They mate on your face. While you sleep.",
+   "t0": 49.17,
+   "t1": 52.49,
+   "words": [
+    [
+     "Yes,",
+     49.21
+    ],
+    [
+     "they",
+     49.77
+    ],
+    [
+     "mate",
+     49.93
+    ],
+    [
+     "on",
+     50.41
+    ],
+    [
+     "your",
+     50.65
+    ],
+    [
+     "face",
+     50.89
+    ],
+    [
+     "while",
+     51.61
+    ],
+    [
+     "you",
+     52.01
+    ],
+    [
+     "sleep.",
+     52.17
+    ]
+   ]
+  },
+  {
+   "who": "nar",
+   "key": null,
+   "i": 11,
+   "text": "People used to say they never go to the toilet. In 2022, scientists looked again. They do. Sorry.",
+   "t0": 53.11,
+   "t1": 60.25,
+   "words": [
+    [
+     "People",
+     53.15
+    ],
+    [
+     "used",
+     53.47
+    ],
+    [
+     "to",
+     53.71
+    ],
+    [
+     "say",
+     53.79
+    ],
+    [
+     "they",
+     53.95
+    ],
+    [
+     "never",
+     54.11
+    ],
+    [
+     "go",
+     54.27
+    ],
+    [
+     "to",
+     54.43
+    ],
+    [
+     "the",
+     54.51
+    ],
+    [
+     "toilet.",
+     54.67
+    ],
+    [
+     "In",
+     55.55
+    ],
+    [
+     "2022,",
+     55.71
+    ],
+    [
+     "scientists",
+     56.67
+    ],
+    [
+     "looked",
+     57.15
+    ],
+    [
+     "again.",
+     57.95
+    ],
+    [
+     "They",
+     58.59
+    ],
+    [
+     "do.",
+     58.91
+    ],
+    [
+     "Sorry.",
+     59.87
+    ]
+   ]
+  },
+  {
+   "who": "nar",
+   "key": null,
+   "i": 12,
+   "text": "You cannot wash them off. And you probably got yours from your mother, when you were a baby.",
+   "t0": 60.92,
+   "t1": 65.36,
+   "words": [
+    [
+     "You",
+     60.96
+    ],
+    [
+     "cannot",
+     61.12
+    ],
+    [
+     "wash",
+     61.52
+    ],
+    [
+     "them",
+     61.84
+    ],
+    [
+     "off,",
+     62.0
+    ],
+    [
+     "and",
+     62.48
+    ],
+    [
+     "you",
+     62.64
+    ],
+    [
+     "probably",
+     62.88
+    ],
+    [
+     "got",
+     63.12
+    ],
+    [
+     "yours",
+     63.36
+    ],
+    [
+     "from",
+     63.68
+    ],
+    [
+     "your",
+     63.84
+    ],
+    [
+     "mother",
+     64.0
+    ],
+    [
+     "when",
+     64.4
+    ],
+    [
+     "you",
+     64.64
+    ],
+    [
+     "were",
+     64.8
+    ],
+    [
+     "a",
+     64.96
+    ],
+    [
+     "baby.",
+     65.12
+    ]
+   ]
+  },
+  {
+   "who": "nar",
+   "key": null,
+   "i": 13,
+   "text": "But here is the strange part. For most people, they do no harm at all. They may even help to keep your pores clear.",
+   "t0": 65.86,
+   "t1": 72.58,
+   "words": [
+    [
+     "But",
+     65.9
+    ],
+    [
+     "here",
+     66.14
+    ],
+    [
+     "is",
+     66.3
+    ],
+    [
+     "the",
+     66.46
+    ],
+    [
+     "strange",
+     66.62
+    ],
+    [
+     "part.",
+     67.1
+    ],
+    [
+     "For",
+     67.66
+    ],
+    [
+     "most",
+     67.82
+    ],
+    [
+     "people,",
+     68.14
+    ],
+    [
+     "they",
+     68.54
+    ],
+    [
+     "do",
+     68.7
+    ],
+    [
+     "no",
+     68.94
+    ],
+    [
+     "harm",
+     69.1
+    ],
+    [
+     "at",
+     69.66
+    ],
+    [
+     "all.",
+     69.9
+    ],
+    [
+     "They",
+     70.38
+    ],
+    [
+     "may",
+     70.62
+    ],
+    [
+     "even",
+     70.86
+    ],
+    [
+     "help",
+     71.02
+    ],
+    [
+     "to",
+     71.26
+    ],
+    [
+     "keep",
+     71.42
+    ],
+    [
+     "your",
+     71.58
+    ],
+    [
+     "pores",
+     71.74
+    ],
+    [
+     "clear.",
+     72.3
+    ]
+   ]
+  },
+  {
+   "who": "nar",
+   "key": null,
+   "i": 14,
+   "text": "They have lived on us for so long that they cannot live anywhere else. Your face is their whole world.",
+   "t0": 73.05,
+   "t1": 78.63,
+   "words": [
+    [
+     "They",
+     73.07
+    ],
+    [
+     "have",
+     73.23
+    ],
+    [
+     "lived",
+     73.39
+    ],
+    [
+     "on",
+     73.63
+    ],
+    [
+     "us",
+     73.79
+    ],
+    [
+     "for",
+     74.03
+    ],
+    [
+     "so",
+     74.19
+    ],
+    [
+     "long",
+     74.35
+    ],
+    [
+     "that",
+     74.59
+    ],
+    [
+     "they",
+     74.75
+    ],
+    [
+     "cannot",
+     74.91
+    ],
+    [
+     "live",
+     75.31
+    ],
+    [
+     "anywhere",
+     75.55
+    ],
+    [
+     "else.",
+     76.03
+    ],
+    [
+     "Your",
+     76.75
+    ],
+    [
+     "face",
+     77.07
+    ],
+    [
+     "is",
+     77.47
+    ],
+    [
+     "their",
+     77.71
+    ],
+    [
+     "whole",
+     77.95
+    ],
+    [
+     "world.",
+     78.43
+    ]
+   ]
+  },
+  {
+   "who": "nar",
+   "key": null,
+   "i": 15,
+   "text": "So tonight, when you turn off the light, remember.",
+   "t0": 79.25,
+   "t1": 82.33,
+   "words": [
+    [
+     "So",
+     79.27
+    ],
+    [
+     "tonight,",
+     79.51
+    ],
+    [
+     "when",
+     80.23
+    ],
+    [
+     "you",
+     80.39
+    ],
+    [
+     "turn",
+     80.55
+    ],
+    [
+     "off",
+     80.71
+    ],
+    [
+     "the",
+     80.87
+    ],
+    [
+     "light,",
+     81.03
+    ],
+    [
+     "remember.",
+     81.75
+    ]
+   ]
+  }
+ ]
+}

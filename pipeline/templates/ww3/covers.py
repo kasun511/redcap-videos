@@ -29,8 +29,12 @@ def C_(c):
     glow(c, x, y - 420 * s, 760, (1.0, 0.45, 0.30), 0.40); rr(c, x - 300 * s, y - 420 * s, 600 * s, 420 * s, 110 * s, (0.90, 0.92, 1.0)); leader(c, "PJ", x, y, s, 0.4, "shock", (0.0, 0.1), arm=(2.2, 0.7), hold=lambda q: (rr(q, -10, -70, 40, 140, 16, (0.90, 0.10, 0.10)), rr(q, -30, -78, 60, 40, 14, (0.90, 0.10, 0.10)), rr(q, -30, 38, 60, 40, 14, (0.90, 0.10, 0.10))))
     if V: T(c, "10 MINUTES", 540, 438, 182, GOLD, w=900); plateT(c, "TO END THE WORLD", 540, 1580, 130, RED, WHITE, w=890)
     else: T(c, "10", 80, 310, 320, GOLD, a="l"); T(c, "MINUTES", 80, 570, 216, WHITE, a="l", w=800); plateT(c, "TO END THE WORLD", 66, 860, 130, RED, WHITE, a="l", w=960)
-def make(fn, name):
-    s = cairo.ImageSurface(cairo.FORMAT_RGB24, FW, FH); c = cairo.Context(s); fn(c); c.identity_matrix(); vig(c, 0.30) if False else None; whatif(c); s.write_to_png(f"/home/claude/kb/ww3/cov/{name}_{FMT}.png")
+def part(c, n):
+    """WHAT IF? and PART n OF 2, side by side at the top of the grid crop"""
+    a, b = "WHAT IF?", f"PART {n} OF 2"; z = 60; wa, wb = tw_(c, a, z) + z * 1.1, tw_(c, b, z) + z * 1.1; x0 = 540 - (wa + wb + 36) / 2; tag(c, x0 + wa / 2, 302, a, 1.0, (0.07, 0.08, 0.13), GOLD, z, WHITE); tag(c, x0 + wa + 36 + wb / 2, 302, b, 1.0, RED, WHITE, z, WHITE)
+def make(fn, name, n=0):
+    s = cairo.ImageSurface(cairo.FORMAT_RGB24, FW, FH); c = cairo.Context(s); fn(c); c.identity_matrix(); part(c, n) if n else whatif(c); s.write_to_png(f"/home/claude/kb/ww3/cov/{name}_{FMT}.png")
+if __name__ == "__main__" and "parts" in sys.argv: make(A, "part1", 1); make(B_, "part2", 2); sys.exit()
 if __name__ == "__main__":
     for f, n in ((A, "bird"), (B_, "plate"), (C_, "phone")):
         if len(sys.argv) < 2 or n in sys.argv[1:]: make(f, n)

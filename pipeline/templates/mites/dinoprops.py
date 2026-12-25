@@ -670,10 +670,13 @@ def chick(c, x, y, s, t, ph=0.0, face=1, a=1.0):
 
 
 def aurora(c, t, y=420, a=1.0):
+    """northern lights in narrow columns that meet exactly, drawn small and scaled up, so no thin lines show"""
+    sm = cairo.ImageSurface(cairo.FORMAT_ARGB32, 270, 300); q_ = cairo.Context(sm)
     for b, (col, yy, amp, h) in enumerate((((0.20, 0.95, 0.62), y, 90, 420), ((0.25, 0.75, 0.95), y - 150, 70, 360), ((0.72, 0.35, 0.95), y - 260, 60, 300))):
-        for i in range(0, 1200, 24):
-            f = i * 0.006 + b * 2; top = yy + math.sin(f + t * 0.5) * amp + math.sin(f * 2.7 - t * 0.7) * amp * 0.4; q = 0.40 + 0.35 * math.sin(f * 3.1 + t * 1.3 + b); g = cairo.LinearGradient(0, top - h, 0, top)
-            g.add_color_stop_rgba(0, *col, 0); g.add_color_stop_rgba(0.72, *col, 0.34 * q * a); g.add_color_stop_rgba(1, *mix(col, WHITE, 0.3), 0); c.new_path(); c.rectangle(i - 40, top - h, 25, h); c.set_source(g); c.fill()
+        for i in range(0, 1080, 8):
+            f = i * 0.006 + b * 2; top = yy + math.sin(f + t * 0.5) * amp + math.sin(f * 2.7 - t * 0.7) * amp * 0.4; q = 0.40 + 0.35 * math.sin(f * 3.1 + t * 1.3 + b); y0, y1 = int((top - h) / 4), int(top / 4) + 1; g = cairo.LinearGradient(0, (top - h) / 4, 0, top / 4)
+            g.add_color_stop_rgba(0, *col, 0); g.add_color_stop_rgba(0.72, *col, 0.34 * q * a); g.add_color_stop_rgba(1, *mix(col, WHITE, 0.3), 0); q_.rectangle(i // 4, y0, 2, y1 - y0); q_.set_source(g); q_.fill()
+    c.save(); c.scale(4, 4); p = cairo.SurfacePattern(sm); p.set_filter(cairo.FILTER_BILINEAR); p.set_extend(cairo.EXTEND_PAD); c.set_source(p); c.rectangle(0, 0, 270, 300); c.fill(); c.restore()
 
 
 def snowfall(c, t, n=90, a=0.9, seed=2):

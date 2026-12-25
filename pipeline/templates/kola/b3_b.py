@@ -22,7 +22,7 @@ def s_fossil(c, t, lt, d):
 
 
 def s_ancient(c, t, lt, d):
-    TW = L("ancient", 5, "two", 1, 1.7) - 0.06; k = eio((lt - TW) / 0.95); yl = lerp(-160, 2100, k); c.save(); cam(c, 540, 960, lerp(1.10, 1.0, eio(lt / d))); P = [(0, 540, 900, 1.42, 0.0), (1, 250, 640, 0.92, 1.0), (2, 830, 640, 1.02, 2.0), (3, 300, 1220, 0.92, 3.0), (4, 800, 1250, 1.10, 4.0), (0, 170, 960, 0.62, 5.0), (2, 940, 960, 0.60, 6.0), (4, 540, 1500, 0.70, 7.0), (1, 540, 560, 0.62, 8.0), (3, 860, 1560, 0.60, 9.0), (0, 210, 1560, 0.64, 2.2)]
+    TW = L("ancient", 5, "two", 1, 1.7) - 0.06; k = eio((lt - TW) / 0.95); yl = lerp(-160, 2100, k); c.save(); cam(c, 540, 960, lerp(1.10, 1.0, eio(lt / d))); P = [(0, 540, 900, 1.42, 0.0), (1, 250, 640, 0.92, 1.0), (2, 830, 640, 1.02, 2.0), (3, 300, 1220, 0.92, 3.0), (4, 800, 1250, 1.10, 4.0), (0, 170, 960, 0.62, 5.0), (2, 940, 960, 0.60, 6.0), (4, 540, 1440, 0.70, 7.0), (1, 540, 560, 0.62, 8.0), (3, 890, 1476, 0.60, 9.0), (0, 196, 1480, 0.64, 2.2)]
     c.save(); c.rectangle(-300, yl, 1800, 3000); c.clip(); sky3(c, (0.34, 0.80, 0.78), (0.10, 0.54, 0.62), (0.03, 0.20, 0.34), 1920); beams(c, t, 6, 0.16, (0.92, 1.0, 0.86)); [bubble(c, 80 + 120 * j + 20 * math.sin(t * 2 + j), 1900 - (t * 120 + j * 230) % 1900, 12 + 8 * (j % 3), 0.7) for j in range(9)]; [plank(c, kd, x + 26 * math.sin(t * 1.1 + ph), y + 22 * math.cos(t * 1.3 + ph), s, t, ph=ph, mood=1) for kd, x, y, s, ph in P]; c.restore()
     if k > 0:
         c.save(); c.rectangle(-300, -300, 1800, yl + 300); c.clip(); blit(c, layer("ancr", 1300, 2100, lambda q: rockface(q, 1300, 2100, 12)), -110, -90); [fossilprint(c, kd, x, y, s * 1.06, t, 0.3 * math.sin(ph), 1.0) for kd, x, y, s, ph in P]; c.restore()
@@ -126,12 +126,12 @@ def s_giveup(c, t, lt, d):
 
 
 def s_third(c, t, lt, d):
-    TH, CR = L("third", 9, "third", 1, 0.9) - 0.08, L("third", 9, "crust", 1, 2.0) - 0.1; c.save(); cam(c, 540, 975, lerp(1.10, 1.0, eio(lt / 1.2)) + 0.03 * lt / d); sky3(c, (0.05, 0.10, 0.28), (0.16, 0.34, 0.56), (0.46, 0.68, 0.82), 700); starfield(c, t, 0.7, 40, 4); A, B = 560, 1520
-    blit(c, layer("thd", 1300, 2600, lambda q: (q.set_operator(cairo.OPERATOR_SOURCE), rect(q, 0, 0, 1300, 2600, (0, 0, 0), 0.0), q.set_operator(cairo.OPERATOR_OVER), strata(q, 1300, A + 20, B, 8, band=160), spath(q, [(-60, A + 2), (300, A - 10), (650, A), (1000, A - 12), (1360, A + 4), (1360, A + 66), (1000, A + 50), (650, A + 72), (300, A + 52), (-60, A + 74)]), q.set_source(lgrad(q, 0, A - 10, 0, A + 70, SNOW, SNOWD)), q.fill(), drilltower(q, 650, A + 6, 0.30))), -110, 0)
+    TH, CR = L("third", 9, "third", 1, 0.9) - 0.08, L("third", 9, "crust", 1, 2.0) - 0.1; c.save(); cam(c, 540, 975, lerp(1.10, 1.0, eio(lt / 1.2)) + 0.03 * lt / d); sky3(c, (0.05, 0.10, 0.28), (0.16, 0.34, 0.56), (0.46, 0.68, 0.82), 700); starfield(c, t, 0.7, 40, 4); A, B = 612, 1520
+    blit(c, layer("thd", 1300, 2600, lambda q: (q.set_operator(cairo.OPERATOR_SOURCE), rect(q, 0, 0, 1300, 2600, (0, 0, 0), 0.0), q.set_operator(cairo.OPERATOR_OVER), strata(q, 1300, A + 20, B, 8, band=160), spath(q, [(-60, A + 2), (300, A - 10), (650, A), (1000, A - 12), (1360, A + 4), (1360, A + 66), (1000, A + 50), (650, A + 72), (300, A + 52), (-60, A + 74)]), q.set_source(lgrad(q, 0, A - 10, 0, A + 70, SNOW, SNOWD)), q.fill(), drilltower(q, 650, A + 6, 0.21))), -110, 0)
     c.save(); c.rectangle(-300, B, 1800, 900); c.clip(); mt = layer("mtile", 1200, 1200, lambda q: mantletile(q, 1200, 1200)); blit(c, mt, -60, B - 100); g = cairo.LinearGradient(0, B, 0, 2000); g.add_color_stop_rgba(0, 1.0, 0.50, 0.12, 0.55); g.add_color_stop_rgba(1, 1.0, 0.36, 0.04, 0.75); c.set_source(g); c.paint(); c.restore(); line(c, [(-300, B), (1500, B)], 14, (1.0, 0.76, 0.34))
     D3 = (B - A) / 3; g_ = eio((lt - 0.15) / (TH - 0.05)); deepwall(c, 540, 46, A - 4, A + D3 * g_, 3, 0.4); [line(c, [(120 if k in (0, 3) else 150, A + D3 * k), (960 if k in (0, 3) else 930, A + D3 * k)], 7, WHITE, 0.9 * clamp((lt - TH) / 0.2)) for k in range(4)]
     for k in range(3): a_ = back(clamp((lt - TH - 0.10 * k) / 0.2)); X, Y = 250, A + D3 * (k + 0.5); (ell(c, X, Y + 6, 74 * a_, 74 * a_, (0, 0, 0), 0.25), ell(c, X, Y, 72 * a_, 72 * a_, GREEN if k == 0 else (0.34, 0.32, 0.40)), txt(c, str(k + 1), X, Y, 92 * a_, WHITE)) if a_ > 0 else None
-    a_ = clamp((lt - CR) / 0.2); lab(c, 800, A + D3 * 1.5, "CRUST", INK, a_, 66); lab(c, 800, B + 150, "MANTLE", WHITE, clamp((lt - CR - 0.15) / 0.2), 66, (0.80, 0.20, 0.06)); c.restore()
+    a_ = clamp((lt - CR) / 0.2); lab(c, 800, A + D3 * 1.5, "CRUST", INK, a_, 66); lab(c, 800, B + 112, "MANTLE", WHITE, clamp((lt - CR - 0.15) / 0.2), 66, (0.80, 0.20, 0.06)); c.restore()
 
 
 # ================================================================== 10  AN APPLE

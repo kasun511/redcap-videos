@@ -1,0 +1,9011 @@
+{
+ "bb:Bathroom Fan": {
+  "file": "bb/Bathroom Fan.ogg",
+  "what": "Ben Burnes foley, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "Ben Burnes",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Vehicle",
+    0.8
+   ],
+   [
+    "Aircraft",
+    0.74
+   ],
+   [
+    "Fixed-wing aircraft, airplane",
+    0.59
+   ],
+   [
+    "Aircraft engine",
+    0.5
+   ]
+  ]
+ },
+ "bb:Big Metal Brush 3": {
+  "file": "bb/Big Metal Brush 3.ogg",
+  "what": "Ben Burnes foley, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "Ben Burnes",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Mechanisms",
+    0.5
+   ],
+   [
+    "Printer",
+    0.5
+   ],
+   [
+    "Filing (rasp)",
+    0.41
+   ],
+   [
+    "Rub",
+    0.41
+   ]
+  ]
+ },
+ "bb:Bounce Up and Down": {
+  "file": "bb/Bounce Up and Down.ogg",
+  "what": "Ben Burnes foley, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "Ben Burnes",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Plop",
+    0.33
+   ],
+   [
+    "Boing",
+    0.33
+   ],
+   [
+    "Flute",
+    0.2
+   ],
+   [
+    "Siren",
+    0.15
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "bb:Classic Swish 2": {
+  "file": "bb/Classic Swish 2.ogg",
+  "what": "Ben Burnes foley, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "Ben Burnes",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Fart",
+    0.15
+   ],
+   [
+    "Sound effect",
+    0.15
+   ],
+   [
+    "Silence",
+    0.15
+   ],
+   [
+    "Whack, thwack",
+    0.06
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "bb:Click Button 3": {
+  "file": "bb/Click Button 3.ogg",
+  "what": "Ben Burnes foley, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "Ben Burnes",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Finger snapping",
+    0.41
+   ],
+   [
+    "Hands",
+    0.41
+   ],
+   [
+    "Slap, smack",
+    0.2
+   ],
+   [
+    "Ping",
+    0.11
+   ]
+  ]
+ },
+ "bb:Crinkly Plastic": {
+  "file": "bb/Crinkly Plastic.ogg",
+  "what": "Ben Burnes foley, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "Ben Burnes",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Crumpling, crinkling",
+    0.85
+   ],
+   [
+    "Fireworks",
+    0.5
+   ],
+   [
+    "Crackle",
+    0.41
+   ],
+   [
+    "Fire",
+    0.41
+   ]
+  ]
+ },
+ "bb:Fake Thunder 1": {
+  "file": "bb/Fake Thunder 1.ogg",
+  "what": "Ben Burnes foley, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "Ben Burnes",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Heart sounds, heartbeat",
+    0.85
+   ],
+   [
+    "Music",
+    0.5
+   ],
+   [
+    "Heart murmur",
+    0.41
+   ],
+   [
+    "Throbbing",
+    0.41
+   ]
+  ]
+ },
+ "bb:Flutter Wander": {
+  "file": "bb/Flutter Wander.ogg",
+  "what": "Ben Burnes foley, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "Ben Burnes",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Siren",
+    0.33
+   ],
+   [
+    "Alarm",
+    0.26
+   ],
+   [
+    "Police car (siren)",
+    0.26
+   ],
+   [
+    "Theremin",
+    0.2
+   ]
+  ]
+ },
+ "bb:Large Fan": {
+  "file": "bb/Large Fan.ogg",
+  "what": "Ben Burnes foley, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "Ben Burnes",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Vehicle",
+    0.74
+   ],
+   [
+    "Wind",
+    0.41
+   ],
+   [
+    "Wind noise (microphone)",
+    0.33
+   ],
+   [
+    "Field recording",
+    0.2
+   ]
+  ]
+ },
+ "bb:Multi Woom 1": {
+  "file": "bb/Multi Woom 1.ogg",
+  "what": "Ben Burnes foley, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "Ben Burnes",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Heart sounds, heartbeat",
+    0.67
+   ],
+   [
+    "Heart murmur",
+    0.41
+   ],
+   [
+    "Throbbing",
+    0.33
+   ],
+   [
+    "Hum",
+    0.2
+   ]
+  ]
+ },
+ "bb:Multi Woom 3": {
+  "file": "bb/Multi Woom 3.ogg",
+  "what": "Ben Burnes foley, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "Ben Burnes",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Heart sounds, heartbeat",
+    0.8
+   ],
+   [
+    "Heart murmur",
+    0.41
+   ],
+   [
+    "Throbbing",
+    0.26
+   ],
+   [
+    "Music",
+    0.2
+   ]
+  ]
+ },
+ "bb:Pipe Wrench 4": {
+  "file": "bb/Pipe Wrench 4.ogg",
+  "what": "Ben Burnes foley, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "Ben Burnes",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Scissors",
+    0.74
+   ],
+   [
+    "Camera",
+    0.41
+   ],
+   [
+    "Single-lens reflex camera",
+    0.26
+   ],
+   [
+    "Mechanisms",
+    0.26
+   ]
+  ]
+ },
+ "bb:Pipe Wrench 6": {
+  "file": "bb/Pipe Wrench 6.ogg",
+  "what": "Ben Burnes foley, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "Ben Burnes",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Ratchet, pawl",
+    0.74
+   ],
+   [
+    "Gears",
+    0.74
+   ],
+   [
+    "Pulleys",
+    0.41
+   ],
+   [
+    "Rattle",
+    0.41
+   ]
+  ]
+ },
+ "bb:Plop - Sputter 1": {
+  "file": "bb/Plop - Sputter 1.ogg",
+  "what": "Ben Burnes foley, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "Ben Burnes",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Fart",
+    0.8
+   ],
+   [
+    "Zipper (clothing)",
+    0.59
+   ],
+   [
+    "Silence",
+    0.2
+   ],
+   [
+    "Door",
+    0.15
+   ]
+  ]
+ },
+ "bb:Plop - Sputter 2": {
+  "file": "bb/Plop - Sputter 2.ogg",
+  "what": "Ben Burnes foley, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "Ben Burnes",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Fart",
+    0.92
+   ],
+   [
+    "Shuffling cards",
+    0.26
+   ],
+   [
+    "Whispering",
+    0.26
+   ],
+   [
+    "Inside, small room",
+    0.26
+   ]
+  ]
+ },
+ "bb:Plop - Sputter 3": {
+  "file": "bb/Plop - Sputter 3.ogg",
+  "what": "Ben Burnes foley, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "Ben Burnes",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Fart",
+    0.96
+   ],
+   [
+    "Animal",
+    0.67
+   ],
+   [
+    "Cat",
+    0.67
+   ],
+   [
+    "Domestic animals, pets",
+    0.67
+   ]
+  ]
+ },
+ "bb:Plop - Sputter 4": {
+  "file": "bb/Plop - Sputter 4.ogg",
+  "what": "Ben Burnes foley, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "Ben Burnes",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Fart",
+    0.89
+   ],
+   [
+    "Domestic animals, pets",
+    0.74
+   ],
+   [
+    "Cat",
+    0.74
+   ],
+   [
+    "Animal",
+    0.67
+   ]
+  ]
+ },
+ "bb:Pull Tape 3": {
+  "file": "bb/Pull Tape 3.ogg",
+  "what": "Ben Burnes foley, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "Ben Burnes",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Zipper (clothing)",
+    0.85
+   ],
+   [
+    "Fart",
+    0.26
+   ],
+   [
+    "Creak",
+    0.2
+   ],
+   [
+    "Scrape",
+    0.15
+   ]
+  ]
+ },
+ "bb:Quick High": {
+  "file": "bb/Quick High.ogg",
+  "what": "Ben Burnes foley, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "Ben Burnes",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Whistle",
+    0.94
+   ],
+   [
+    "Alarm",
+    0.8
+   ],
+   [
+    "Whistling",
+    0.15
+   ],
+   [
+    "Speech",
+    0.0
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "bb:Ratchet Harsh 2": {
+  "file": "bb/Ratchet Harsh 2.ogg",
+  "what": "Ben Burnes foley, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "Ben Burnes",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Cap gun",
+    0.5
+   ],
+   [
+    "Wild animals",
+    0.5
+   ],
+   [
+    "Rattle",
+    0.41
+   ],
+   [
+    "Animal",
+    0.33
+   ]
+  ]
+ },
+ "bb:Ratchet Muted 4": {
+  "file": "bb/Ratchet Muted 4.ogg",
+  "what": "Ben Burnes foley, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "Ben Burnes",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Ratchet, pawl",
+    0.59
+   ],
+   [
+    "Gears",
+    0.5
+   ],
+   [
+    "Pulleys",
+    0.2
+   ],
+   [
+    "Mechanisms",
+    0.15
+   ]
+  ]
+ },
+ "bb:Ratchet Muted 5": {
+  "file": "bb/Ratchet Muted 5.ogg",
+  "what": "Ben Burnes foley, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "Ben Burnes",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Ratchet, pawl",
+    0.74
+   ],
+   [
+    "Gears",
+    0.67
+   ],
+   [
+    "Mechanisms",
+    0.26
+   ],
+   [
+    "Pulleys",
+    0.26
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "bb:Refridgerator": {
+  "file": "bb/Refridgerator.ogg",
+  "what": "Ben Burnes foley, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "Ben Burnes",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Vehicle",
+    0.67
+   ],
+   [
+    "Aircraft",
+    0.59
+   ],
+   [
+    "Fixed-wing aircraft, airplane",
+    0.33
+   ],
+   [
+    "Field recording",
+    0.15
+   ]
+  ]
+ },
+ "bb:Spring Loaded Plastic 1": {
+  "file": "bb/Spring Loaded Plastic 1.ogg",
+  "what": "Ben Burnes foley, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "Ben Burnes",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Chewing, mastication",
+    0.8
+   ],
+   [
+    "Crunch",
+    0.59
+   ],
+   [
+    "Biting",
+    0.33
+   ],
+   [
+    "Inside, small room",
+    0.2
+   ]
+  ]
+ },
+ "bb:Spring Loaded Plastic 2": {
+  "file": "bb/Spring Loaded Plastic 2.ogg",
+  "what": "Ben Burnes foley, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "Ben Burnes",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Scissors",
+    0.5
+   ],
+   [
+    "Mechanisms",
+    0.41
+   ],
+   [
+    "Camera",
+    0.41
+   ],
+   [
+    "Single-lens reflex camera",
+    0.41
+   ]
+  ]
+ },
+ "bb:Sustain High": {
+  "file": "bb/Sustain High.ogg",
+  "what": "Ben Burnes foley, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "Ben Burnes",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Whistle",
+    0.67
+   ],
+   [
+    "Owl",
+    0.41
+   ],
+   [
+    "Alarm",
+    0.26
+   ],
+   [
+    "Whistling",
+    0.26
+   ]
+  ]
+ },
+ "bb:Tapping 1": {
+  "file": "bb/Tapping 1.ogg",
+  "what": "Ben Burnes foley, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "Ben Burnes",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Door",
+    0.5
+   ],
+   [
+    "Thump, thud",
+    0.41
+   ],
+   [
+    "Tap",
+    0.41
+   ],
+   [
+    "Arrow",
+    0.33
+   ]
+  ]
+ },
+ "bb:The World's Largest DJ": {
+  "file": "bb/The World's Largest DJ.ogg",
+  "what": "Ben Burnes foley, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "Ben Burnes",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Heart sounds, heartbeat",
+    0.59
+   ],
+   [
+    "Thunderstorm",
+    0.41
+   ],
+   [
+    "Thunder",
+    0.33
+   ],
+   [
+    "Heart murmur",
+    0.26
+   ]
+  ]
+ },
+ "bb:Tone Drop Fast": {
+  "file": "bb/Tone Drop Fast.ogg",
+  "what": "Ben Burnes foley, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "Ben Burnes",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Owl",
+    0.74
+   ],
+   [
+    "Whistling",
+    0.33
+   ],
+   [
+    "Whistle",
+    0.33
+   ],
+   [
+    "Animal",
+    0.26
+   ]
+  ]
+ },
+ "bb:Twirl Smol 3": {
+  "file": "bb/Twirl Smol 3.ogg",
+  "what": "Ben Burnes foley, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "Ben Burnes",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Zipper (clothing)",
+    0.74
+   ],
+   [
+    "Fart",
+    0.15
+   ],
+   [
+    "Sound effect",
+    0.08
+   ],
+   [
+    "Whack, thwack",
+    0.03
+   ]
+  ]
+ },
+ "d:percussion/35": {
+  "file": "d/percussion/35.mp3",
+  "what": "real drums and percussion, from @nice2dev/assets-audio 1.1.0",
+  "by": "see THIRD_PARTY_NOTICES.md of that package",
+  "licence": "CC0 1.0",
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "d:percussion/38": {
+  "file": "d/percussion/38.mp3",
+  "what": "real drums and percussion, from @nice2dev/assets-audio 1.1.0",
+  "by": "see THIRD_PARTY_NOTICES.md of that package",
+  "licence": "CC0 1.0",
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "d:percussion/76": {
+  "file": "d/percussion/76.mp3",
+  "what": "real drums and percussion, from @nice2dev/assets-audio 1.1.0",
+  "by": "see THIRD_PARTY_NOTICES.md of that package",
+  "licence": "CC0 1.0",
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "d:percussion/82": {
+  "file": "d/percussion/82.mp3",
+  "what": "real drums and percussion, from @nice2dev/assets-audio 1.1.0",
+  "by": "see THIRD_PARTY_NOTICES.md of that package",
+  "licence": "CC0 1.0",
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "esc:1-103995-A": {
+  "file": "esc/1-103995-A.ogg",
+  "what": "Bassdrum_Shell_Ticks.aif",
+  "by": "RutgerMuller",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/RutgerMuller/sounds/103995/",
+  "sounds_like": [
+   [
+    "Knock",
+    0.8
+   ],
+   [
+    "Silence",
+    0.8
+   ],
+   [
+    "Door",
+    0.5
+   ],
+   [
+    "Roar",
+    0.41
+   ]
+  ]
+ },
+ "esc:1-103999-A": {
+  "file": "esc/1-103999-A.ogg",
+  "what": "Wood_Knocks_2.aif",
+  "by": "RutgerMuller",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/RutgerMuller/sounds/103999/",
+  "sounds_like": [
+   [
+    "Knock",
+    0.85
+   ],
+   [
+    "Silence",
+    0.8
+   ],
+   [
+    "Door",
+    0.5
+   ],
+   [
+    "Whoosh, swoosh, swish",
+    0.11
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "esc:1-115920-A": {
+  "file": "esc/1-115920-A.ogg",
+  "what": "Clapping, Medium Audience, slow to fast.wav",
+  "by": "issalcake",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/issalcake/sounds/115920/",
+  "sounds_like": [
+   [
+    "Hands",
+    0.85
+   ],
+   [
+    "Clapping",
+    0.85
+   ],
+   [
+    "Applause",
+    0.26
+   ],
+   [
+    "Ping",
+    0.08
+   ]
+  ]
+ },
+ "esc:1-115920-B": {
+  "file": "esc/1-115920-B.ogg",
+  "what": "Clapping, Medium Audience, slow to fast.wav",
+  "by": "issalcake",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/issalcake/sounds/115920/",
+  "sounds_like": [
+   [
+    "Clapping",
+    0.59
+   ],
+   [
+    "Hands",
+    0.5
+   ],
+   [
+    "Applause",
+    0.5
+   ],
+   [
+    "Speech",
+    0.33
+   ]
+  ]
+ },
+ "esc:1-118559-A": {
+  "file": "esc/1-118559-A.ogg",
+  "what": "Drink Pouring.wav",
+  "by": "antwash",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/antwash/sounds/118559/",
+  "sounds_like": [
+   [
+    "Drip",
+    0.67
+   ],
+   [
+    "Liquid",
+    0.59
+   ],
+   [
+    "Water tap, faucet",
+    0.59
+   ],
+   [
+    "Water",
+    0.5
+   ]
+  ]
+ },
+ "esc:1-155858-A": {
+  "file": "esc/1-155858-A.ogg",
+  "what": "Footsteps in Factory Hall on Wood and Concrete.wav",
+  "by": "RutgerMuller",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/RutgerMuller/sounds/155858/",
+  "sounds_like": [
+   [
+    "Fireworks",
+    0.89
+   ],
+   [
+    "Explosion",
+    0.85
+   ],
+   [
+    "Walk, footsteps",
+    0.74
+   ],
+   [
+    "Outside, rural or natural",
+    0.26
+   ]
+  ]
+ },
+ "esc:1-155858-B": {
+  "file": "esc/1-155858-B.ogg",
+  "what": "Footsteps in Factory Hall on Wood and Concrete.wav",
+  "by": "RutgerMuller",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/RutgerMuller/sounds/155858/",
+  "sounds_like": [
+   [
+    "Walk, footsteps",
+    0.74
+   ],
+   [
+    "Fireworks",
+    0.2
+   ],
+   [
+    "Chop",
+    0.2
+   ],
+   [
+    "Outside, rural or natural",
+    0.2
+   ]
+  ]
+ },
+ "esc:1-155858-C": {
+  "file": "esc/1-155858-C.ogg",
+  "what": "Footsteps in Factory Hall on Wood and Concrete.wav",
+  "by": "RutgerMuller",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/RutgerMuller/sounds/155858/",
+  "sounds_like": [
+   [
+    "Walk, footsteps",
+    0.89
+   ],
+   [
+    "Outside, rural or natural",
+    0.2
+   ],
+   [
+    "Run",
+    0.15
+   ],
+   [
+    "Arrow",
+    0.06
+   ]
+  ]
+ },
+ "esc:1-155858-F": {
+  "file": "esc/1-155858-F.ogg",
+  "what": "Footsteps in Factory Hall on Wood and Concrete.wav",
+  "by": "RutgerMuller",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/RutgerMuller/sounds/155858/",
+  "sounds_like": [
+   [
+    "Walk, footsteps",
+    0.89
+   ],
+   [
+    "Fireworks",
+    0.26
+   ],
+   [
+    "Firecracker",
+    0.2
+   ],
+   [
+    "Explosion",
+    0.2
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "esc:1-160563-A": {
+  "file": "esc/1-160563-A.ogg",
+  "what": "Fireworks July 3, 2012",
+  "by": "daveincamas",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/daveincamas/sounds/160563/",
+  "sounds_like": [
+   [
+    "Explosion",
+    0.97
+   ],
+   [
+    "Fireworks",
+    0.97
+   ],
+   [
+    "Firecracker",
+    0.59
+   ],
+   [
+    "Crackle",
+    0.5
+   ]
+  ]
+ },
+ "esc:1-17808-A": {
+  "file": "esc/1-17808-A.ogg",
+  "what": "Foc.WAV",
+  "by": "Everard",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/Everard/sounds/17808/",
+  "sounds_like": [
+   [
+    "Patter",
+    0.41
+   ],
+   [
+    "Rodents, rats, mice",
+    0.41
+   ],
+   [
+    "Fire",
+    0.33
+   ],
+   [
+    "Typing",
+    0.26
+   ]
+  ]
+ },
+ "esc:1-18631-A": {
+  "file": "esc/1-18631-A.ogg",
+  "what": "female deep breathing.aif",
+  "by": "Walter_Odington",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/Walter_Odington/sounds/18631/",
+  "sounds_like": [
+   [
+    "Gasp",
+    0.67
+   ],
+   [
+    "Beatboxing",
+    0.59
+   ],
+   [
+    "Breathing",
+    0.5
+   ],
+   [
+    "Snort",
+    0.33
+   ]
+  ]
+ },
+ "esc:1-20545-A": {
+  "file": "esc/1-20545-A.ogg",
+  "what": "snore.wav",
+  "by": "sirplus",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/sirplus/sounds/20545/",
+  "sounds_like": [
+   [
+    "Snoring",
+    0.92
+   ],
+   [
+    "Breathing",
+    0.92
+   ],
+   [
+    "Silence",
+    0.5
+   ],
+   [
+    "Speech",
+    0.26
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "esc:1-28005-A": {
+  "file": "esc/1-28005-A.ogg",
+  "what": "Flush1.wav",
+  "by": "Konamiuss",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/Konamiuss/sounds/28005/",
+  "sounds_like": [
+   [
+    "Toilet flush",
+    1.0
+   ],
+   [
+    "Roaring cats (lions, tigers)",
+    0.5
+   ],
+   [
+    "Water",
+    0.41
+   ],
+   [
+    "Roar",
+    0.41
+   ]
+  ]
+ },
+ "esc:1-30709-A": {
+  "file": "esc/1-30709-A.ogg",
+  "what": "breath.wav",
+  "by": "UncleSigmund",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/UncleSigmund/sounds/30709/",
+  "sounds_like": [
+   [
+    "Breathing",
+    0.89
+   ],
+   [
+    "Snoring",
+    0.8
+   ],
+   [
+    "Snort",
+    0.59
+   ],
+   [
+    "Gasp",
+    0.59
+   ]
+  ]
+ },
+ "esc:1-30709-B": {
+  "file": "esc/1-30709-B.ogg",
+  "what": "breath.wav",
+  "by": "UncleSigmund",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/UncleSigmund/sounds/30709/",
+  "sounds_like": [
+   [
+    "Breathing",
+    0.89
+   ],
+   [
+    "Snoring",
+    0.8
+   ],
+   [
+    "Gasp",
+    0.59
+   ],
+   [
+    "Snort",
+    0.5
+   ]
+  ]
+ },
+ "esc:1-32373-A": {
+  "file": "esc/1-32373-A.ogg",
+  "what": "Washing Machine.wav",
+  "by": "Walter_Odington",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/Walter_Odington/sounds/32373/",
+  "sounds_like": [
+   [
+    "Jackhammer",
+    0.59
+   ],
+   [
+    "Engine",
+    0.33
+   ],
+   [
+    "Gunshot, gunfire",
+    0.26
+   ],
+   [
+    "Tools",
+    0.26
+   ]
+  ]
+ },
+ "esc:1-32373-B": {
+  "file": "esc/1-32373-B.ogg",
+  "what": "Washing Machine.wav",
+  "by": "Walter_Odington",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/Walter_Odington/sounds/32373/",
+  "sounds_like": [
+   [
+    "Engine",
+    0.59
+   ],
+   [
+    "Jackhammer",
+    0.33
+   ],
+   [
+    "Tools",
+    0.26
+   ],
+   [
+    "Light engine (high frequency)",
+    0.2
+   ]
+  ]
+ },
+ "esc:1-33658-A": {
+  "file": "esc/1-33658-A.ogg",
+  "what": "laughter.wav",
+  "by": "sagetyrtle",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/sagetyrtle/sounds/33658/",
+  "sounds_like": [
+   [
+    "Cough",
+    0.67
+   ],
+   [
+    "Sneeze",
+    0.59
+   ],
+   [
+    "Speech",
+    0.41
+   ],
+   [
+    "Laughter",
+    0.33
+   ]
+  ]
+ },
+ "esc:1-36164-B": {
+  "file": "esc/1-36164-B.ogg",
+  "what": "laughs2.wav",
+  "by": "sagetyrtle",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/sagetyrtle/sounds/36164/",
+  "sounds_like": [
+   [
+    "Laughter",
+    0.5
+   ],
+   [
+    "Cough",
+    0.33
+   ],
+   [
+    "Hiccup",
+    0.26
+   ],
+   [
+    "Speech",
+    0.26
+   ]
+  ]
+ },
+ "esc:1-48413-A": {
+  "file": "esc/1-48413-A.ogg",
+  "what": "clock.wav",
+  "by": "cynical",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/cynical/sounds/48413/",
+  "sounds_like": [
+   [
+    "Clock",
+    0.92
+   ],
+   [
+    "Tick-tock",
+    0.89
+   ],
+   [
+    "Mechanisms",
+    0.85
+   ],
+   [
+    "Tick",
+    0.74
+   ]
+  ]
+ },
+ "esc:1-50625-A": {
+  "file": "esc/1-50625-A.ogg",
+  "what": "pouring_water_in_glass2.wav",
+  "by": "vibe_crc",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/vibe_crc/sounds/50625/",
+  "sounds_like": [
+   [
+    "Drip",
+    0.74
+   ],
+   [
+    "Liquid",
+    0.67
+   ],
+   [
+    "Chewing, mastication",
+    0.5
+   ],
+   [
+    "Water",
+    0.5
+   ]
+  ]
+ },
+ "esc:1-51433-A": {
+  "file": "esc/1-51433-A.ogg",
+  "what": "pouring_water_4.wav",
+  "by": "vibe_crc",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/vibe_crc/sounds/51433/",
+  "sounds_like": [
+   [
+    "Liquid",
+    0.59
+   ],
+   [
+    "Water tap, faucet",
+    0.59
+   ],
+   [
+    "Water",
+    0.59
+   ],
+   [
+    "Sink (filling or washing)",
+    0.5
+   ]
+  ]
+ },
+ "esc:1-51805-A": {
+  "file": "esc/1-51805-A.ogg",
+  "what": "door hinge squeak creak o,c.aiff",
+  "by": "kyles",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/kyles/sounds/51805/",
+  "sounds_like": [
+   [
+    "Fart",
+    0.8
+   ],
+   [
+    "Crying, sobbing",
+    0.8
+   ],
+   [
+    "Baby cry, infant cry",
+    0.5
+   ],
+   [
+    "Animal",
+    0.41
+   ]
+  ]
+ },
+ "esc:1-51805-B": {
+  "file": "esc/1-51805-B.ogg",
+  "what": "door hinge squeak creak o,c.aiff",
+  "by": "kyles",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/kyles/sounds/51805/",
+  "sounds_like": [
+   [
+    "Squeak",
+    0.59
+   ],
+   [
+    "Door",
+    0.5
+   ],
+   [
+    "Animal",
+    0.41
+   ],
+   [
+    "Trumpet",
+    0.41
+   ]
+  ]
+ },
+ "esc:1-51805-C": {
+  "file": "esc/1-51805-C.ogg",
+  "what": "door hinge squeak creak o,c.aiff",
+  "by": "kyles",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/kyles/sounds/51805/",
+  "sounds_like": [
+   [
+    "Animal",
+    0.59
+   ],
+   [
+    "Music",
+    0.59
+   ],
+   [
+    "Bird",
+    0.41
+   ],
+   [
+    "Squeak",
+    0.41
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "esc:1-51805-D": {
+  "file": "esc/1-51805-D.ogg",
+  "what": "door hinge squeak creak o,c.aiff",
+  "by": "kyles",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/kyles/sounds/51805/",
+  "sounds_like": [
+   [
+    "Fart",
+    0.98
+   ],
+   [
+    "Animal",
+    0.67
+   ],
+   [
+    "Cat",
+    0.5
+   ],
+   [
+    "Domestic animals, pets",
+    0.41
+   ]
+  ]
+ },
+ "esc:1-51805-E": {
+  "file": "esc/1-51805-E.ogg",
+  "what": "door hinge squeak creak o,c.aiff",
+  "by": "kyles",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/kyles/sounds/51805/",
+  "sounds_like": [
+   [
+    "Animal",
+    0.67
+   ],
+   [
+    "Fart",
+    0.67
+   ],
+   [
+    "Domestic animals, pets",
+    0.41
+   ],
+   [
+    "Squeak",
+    0.41
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "esc:1-51805-G": {
+  "file": "esc/1-51805-G.ogg",
+  "what": "door hinge squeak creak o,c.aiff",
+  "by": "kyles",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/kyles/sounds/51805/",
+  "sounds_like": [
+   [
+    "Fart",
+    0.94
+   ],
+   [
+    "Silence",
+    0.59
+   ],
+   [
+    "Typewriter",
+    0.5
+   ],
+   [
+    "Typing",
+    0.41
+   ]
+  ]
+ },
+ "esc:1-51805-H": {
+  "file": "esc/1-51805-H.ogg",
+  "what": "door hinge squeak creak o,c.aiff",
+  "by": "kyles",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/kyles/sounds/51805/",
+  "sounds_like": [
+   [
+    "Clock",
+    0.5
+   ],
+   [
+    "Tick-tock",
+    0.5
+   ],
+   [
+    "Tick",
+    0.41
+   ],
+   [
+    "Mechanisms",
+    0.33
+   ]
+  ]
+ },
+ "esc:1-56907-A": {
+  "file": "esc/1-56907-A.ogg",
+  "what": "DentStAndrews ChurchBells Binaural.wav",
+  "by": "waterpump",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/waterpump/sounds/56907/",
+  "sounds_like": [
+   [
+    "Bell",
+    1.0
+   ],
+   [
+    "Church bell",
+    0.89
+   ],
+   [
+    "Change ringing (campanology)",
+    0.41
+   ],
+   [
+    "Musical instrument",
+    0.15
+   ]
+  ]
+ },
+ "esc:1-59102-A": {
+  "file": "esc/1-59102-A.ogg",
+  "what": "emmentaler crickets.wav",
+  "by": "Zozzy",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/Zozzy/sounds/59102/",
+  "sounds_like": [
+   [
+    "Insect",
+    0.89
+   ],
+   [
+    "Cricket",
+    0.85
+   ],
+   [
+    "Animal",
+    0.8
+   ],
+   [
+    "Wild animals",
+    0.74
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "esc:1-73123-A": {
+  "file": "esc/1-73123-A.ogg",
+  "what": "0524laugh.wav",
+  "by": "sagetyrtle",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/sagetyrtle/sounds/73123/",
+  "sounds_like": [
+   [
+    "Silence",
+    0.74
+   ],
+   [
+    "Laughter",
+    0.5
+   ],
+   [
+    "Sigh",
+    0.33
+   ],
+   [
+    "Speech",
+    0.26
+   ]
+  ]
+ },
+ "esc:1-81001-A": {
+  "file": "esc/1-81001-A.ogg",
+  "what": "Knock on door.mp3",
+  "by": "payattention",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/payattention/sounds/81001/",
+  "sounds_like": [
+   [
+    "Knock",
+    0.74
+   ],
+   [
+    "Chopping (food)",
+    0.5
+   ],
+   [
+    "Door",
+    0.5
+   ],
+   [
+    "Wood",
+    0.41
+   ]
+  ]
+ },
+ "esc:1-81001-B": {
+  "file": "esc/1-81001-B.ogg",
+  "what": "Knock on door.mp3",
+  "by": "payattention",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/payattention/sounds/81001/",
+  "sounds_like": [
+   [
+    "Hammer",
+    0.8
+   ],
+   [
+    "Silence",
+    0.8
+   ],
+   [
+    "Drum",
+    0.59
+   ],
+   [
+    "Tools",
+    0.59
+   ]
+  ]
+ },
+ "esc:1-95563-A": {
+  "file": "esc/1-95563-A.ogg",
+  "what": "mouse.wav",
+  "by": "j1987",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/j1987/sounds/95563/",
+  "sounds_like": [
+   [
+    "Horse",
+    0.67
+   ],
+   [
+    "Clip-clop",
+    0.59
+   ],
+   [
+    "Bouncing",
+    0.5
+   ],
+   [
+    "Typing",
+    0.5
+   ]
+  ]
+ },
+ "esc:1-9887-B": {
+  "file": "esc/1-9887-B.ogg",
+  "what": "WoodSaw2.wav",
+  "by": "Pingel",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/Pingel/sounds/9887/",
+  "sounds_like": [
+   [
+    "Sawing",
+    0.74
+   ],
+   [
+    "Silence",
+    0.74
+   ],
+   [
+    "Rub",
+    0.67
+   ],
+   [
+    "Wood",
+    0.59
+   ]
+  ]
+ },
+ "esc:2-117615-A": {
+  "file": "esc/2-117615-A.ogg",
+  "what": "Fireworks - explode and fizz.wav",
+  "by": "soundmary",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/soundmary/sounds/117615/",
+  "sounds_like": [
+   [
+    "Explosion",
+    0.98
+   ],
+   [
+    "Fireworks",
+    0.98
+   ],
+   [
+    "Firecracker",
+    0.59
+   ],
+   [
+    "Gunshot, gunfire",
+    0.2
+   ]
+  ]
+ },
+ "esc:2-117615-B": {
+  "file": "esc/2-117615-B.ogg",
+  "what": "Fireworks - explode and fizz.wav",
+  "by": "soundmary",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/soundmary/sounds/117615/",
+  "sounds_like": [
+   [
+    "Fireworks",
+    0.98
+   ],
+   [
+    "Explosion",
+    0.98
+   ],
+   [
+    "Firecracker",
+    0.59
+   ],
+   [
+    "Inside, small room",
+    0.15
+   ]
+  ]
+ },
+ "esc:2-117615-D": {
+  "file": "esc/2-117615-D.ogg",
+  "what": "Fireworks - explode and fizz.wav",
+  "by": "soundmary",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/soundmary/sounds/117615/",
+  "sounds_like": [
+   [
+    "Fireworks",
+    0.94
+   ],
+   [
+    "Explosion",
+    0.92
+   ],
+   [
+    "Firecracker",
+    0.5
+   ],
+   [
+    "Thump, thud",
+    0.41
+   ]
+  ]
+ },
+ "esc:2-117616-A": {
+  "file": "esc/2-117616-A.ogg",
+  "what": "fireworks exploding 1.wav",
+  "by": "soundmary",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/soundmary/sounds/117616/",
+  "sounds_like": [
+   [
+    "Explosion",
+    0.92
+   ],
+   [
+    "Fireworks",
+    0.89
+   ],
+   [
+    "Silence",
+    0.8
+   ],
+   [
+    "Gunshot, gunfire",
+    0.74
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "esc:2-122616-A": {
+  "file": "esc/2-122616-A.ogg",
+  "what": "Song thrush (pevchiy drozd)",
+  "by": "urupin",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/urupin/sounds/122616/",
+  "sounds_like": [
+   [
+    "Bird",
+    0.96
+   ],
+   [
+    "Wild animals",
+    0.94
+   ],
+   [
+    "Animal",
+    0.92
+   ],
+   [
+    "Bird vocalization, bird call, bird song",
+    0.89
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "esc:2-124564-A": {
+  "file": "esc/2-124564-A.ogg",
+  "what": "water-drip-rhythm.aif",
+  "by": "alienistcog",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/alienistcog/sounds/124564/",
+  "sounds_like": [
+   [
+    "Bouncing",
+    0.41
+   ],
+   [
+    "Bathtub (filling or washing)",
+    0.33
+   ],
+   [
+    "Gargling",
+    0.26
+   ],
+   [
+    "Hands",
+    0.2
+   ]
+  ]
+ },
+ "esc:2-125520-A": {
+  "file": "esc/2-125520-A.ogg",
+  "what": "car-horn.wav",
+  "by": "krissyeliot",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/krissyeliot/sounds/125520/",
+  "sounds_like": [
+   [
+    "Vehicle horn, car horn, honking",
+    1.0
+   ],
+   [
+    "Vehicle",
+    0.2
+   ],
+   [
+    "Car",
+    0.15
+   ],
+   [
+    "Air horn, truck horn",
+    0.15
+   ]
+  ]
+ },
+ "esc:2-125966-A": {
+  "file": "esc/2-125966-A.ogg",
+  "what": "Waves in sea.wav",
+  "by": "Ryding",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/Ryding/sounds/125966/",
+  "sounds_like": [
+   [
+    "Boat, Water vehicle",
+    0.74
+   ],
+   [
+    "Rowboat, canoe, kayak",
+    0.67
+   ],
+   [
+    "Vehicle",
+    0.5
+   ],
+   [
+    "Water",
+    0.15
+   ]
+  ]
+ },
+ "esc:2-133863-A": {
+  "file": "esc/2-133863-A.ogg",
+  "what": "EXT RED SEA.wav",
+  "by": "vhlam",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/vhlam/sounds/133863/",
+  "sounds_like": [
+   [
+    "Ocean",
+    0.92
+   ],
+   [
+    "Water",
+    0.85
+   ],
+   [
+    "Waves, surf",
+    0.8
+   ],
+   [
+    "Boat, Water vehicle",
+    0.5
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "esc:2-141681-A": {
+  "file": "esc/2-141681-A.ogg",
+  "what": "Vacuum Cleaner in use.aif",
+  "by": "DJ Burnham",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/DJ%20Burnham/sounds/141681/",
+  "sounds_like": [
+   [
+    "Vacuum cleaner",
+    0.74
+   ],
+   [
+    "Aircraft",
+    0.41
+   ],
+   [
+    "Subway, metro, underground",
+    0.33
+   ],
+   [
+    "Rail transport",
+    0.33
+   ]
+  ]
+ },
+ "esc:2-141681-B": {
+  "file": "esc/2-141681-B.ogg",
+  "what": "Vacuum Cleaner in use.aif",
+  "by": "DJ Burnham",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/DJ%20Burnham/sounds/141681/",
+  "sounds_like": [
+   [
+    "Vacuum cleaner",
+    0.74
+   ],
+   [
+    "Rail transport",
+    0.5
+   ],
+   [
+    "Vehicle",
+    0.5
+   ],
+   [
+    "Aircraft",
+    0.41
+   ]
+  ]
+ },
+ "esc:2-182508-B": {
+  "file": "esc/2-182508-B.ogg",
+  "what": "Sheep Herd",
+  "by": "swiftoid",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/swiftoid/sounds/182508/",
+  "sounds_like": [
+   [
+    "Animal",
+    0.85
+   ],
+   [
+    "Sheep",
+    0.74
+   ],
+   [
+    "Bleat",
+    0.67
+   ],
+   [
+    "Livestock, farm animals, working animals",
+    0.59
+   ]
+  ]
+ },
+ "esc:2-25292-A": {
+  "file": "esc/2-25292-A.ogg",
+  "what": "Bye_Bye_Claps_ses1.wav",
+  "by": "freesound",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/freesound/sounds/25292/",
+  "sounds_like": [
+   [
+    "Speech",
+    0.5
+   ],
+   [
+    "Applause",
+    0.5
+   ],
+   [
+    "Cheering",
+    0.41
+   ],
+   [
+    "Crowd",
+    0.26
+   ]
+  ]
+ },
+ "esc:2-52001-A": {
+  "file": "esc/2-52001-A.ogg",
+  "what": "Snorking#05.aif",
+  "by": "scarfield",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/scarfield/sounds/52001/",
+  "sounds_like": [
+   [
+    "Breathing",
+    1.0
+   ],
+   [
+    "Snoring",
+    1.0
+   ],
+   [
+    "Silence",
+    0.5
+   ],
+   [
+    "Pig",
+    0.33
+   ]
+  ]
+ },
+ "esc:2-52001-B": {
+  "file": "esc/2-52001-B.ogg",
+  "what": "Snorking#05.aif",
+  "by": "scarfield",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/scarfield/sounds/52001/",
+  "sounds_like": [
+   [
+    "Breathing",
+    1.0
+   ],
+   [
+    "Snoring",
+    1.0
+   ],
+   [
+    "Domestic animals, pets",
+    0.41
+   ],
+   [
+    "Purr",
+    0.41
+   ]
+  ]
+ },
+ "esc:2-54086-A": {
+  "file": "esc/2-54086-A.ogg",
+  "what": "horn.wav",
+  "by": "guitarguy1985",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/guitarguy1985/sounds/54086/",
+  "sounds_like": [
+   [
+    "Vehicle horn, car horn, honking",
+    0.98
+   ],
+   [
+    "Silence",
+    0.8
+   ],
+   [
+    "Musical instrument",
+    0.08
+   ],
+   [
+    "Vehicle",
+    0.08
+   ]
+  ]
+ },
+ "esc:2-56926-A": {
+  "file": "esc/2-56926-A.ogg",
+  "what": "sorana bells_sette_casa.wav",
+  "by": "dADDoiT",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/dADDoiT/sounds/56926/",
+  "sounds_like": [
+   [
+    "Bell",
+    1.0
+   ],
+   [
+    "Church bell",
+    0.92
+   ],
+   [
+    "Change ringing (campanology)",
+    0.33
+   ],
+   [
+    "Musical instrument",
+    0.26
+   ]
+  ]
+ },
+ "esc:2-57191-A": {
+  "file": "esc/2-57191-A.ogg",
+  "what": "sorana bells_1915satmass.wav",
+  "by": "dADDoiT",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/dADDoiT/sounds/57191/",
+  "sounds_like": [
+   [
+    "Bell",
+    1.0
+   ],
+   [
+    "Church bell",
+    0.85
+   ],
+   [
+    "Music",
+    0.59
+   ],
+   [
+    "Change ringing (campanology)",
+    0.26
+   ]
+  ]
+ },
+ "esc:2-59321-A": {
+  "file": "esc/2-59321-A.ogg",
+  "what": "saw_lumber.wav",
+  "by": "vibe_crc",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/vibe_crc/sounds/59321/",
+  "sounds_like": [
+   [
+    "Rub",
+    0.92
+   ],
+   [
+    "Sawing",
+    0.92
+   ],
+   [
+    "Tools",
+    0.89
+   ],
+   [
+    "Wood",
+    0.85
+   ]
+  ]
+ },
+ "esc:2-72677-A": {
+  "file": "esc/2-72677-A.ogg",
+  "what": "toilet_flush_twice.wav",
+  "by": "j1987",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/j1987/sounds/72677/",
+  "sounds_like": [
+   [
+    "Toilet flush",
+    1.0
+   ],
+   [
+    "Water",
+    0.5
+   ],
+   [
+    "Liquid",
+    0.26
+   ],
+   [
+    "Splash, splatter",
+    0.26
+   ]
+  ]
+ },
+ "esc:2-74977-A": {
+  "file": "esc/2-74977-A.ogg",
+  "what": "Toilet Flush.wav",
+  "by": "CBeeching",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/CBeeching/sounds/74977/",
+  "sounds_like": [
+   [
+    "Toilet flush",
+    1.0
+   ],
+   [
+    "Liquid",
+    0.41
+   ],
+   [
+    "Water",
+    0.41
+   ],
+   [
+    "Pump (liquid)",
+    0.33
+   ]
+  ]
+ },
+ "esc:2-76408-A": {
+  "file": "esc/2-76408-A.ogg",
+  "what": "Clap.mp3",
+  "by": "therabidfrog",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/therabidfrog/sounds/76408/",
+  "sounds_like": [
+   [
+    "Hands",
+    0.89
+   ],
+   [
+    "Clapping",
+    0.89
+   ],
+   [
+    "Tap",
+    0.41
+   ],
+   [
+    "Finger snapping",
+    0.26
+   ]
+  ]
+ },
+ "esc:2-76408-B": {
+  "file": "esc/2-76408-B.ogg",
+  "what": "Clap.mp3",
+  "by": "therabidfrog",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/therabidfrog/sounds/76408/",
+  "sounds_like": [
+   [
+    "Clapping",
+    0.92
+   ],
+   [
+    "Hands",
+    0.92
+   ],
+   [
+    "Tap",
+    0.67
+   ],
+   [
+    "Door",
+    0.33
+   ]
+  ]
+ },
+ "esc:2-76408-C": {
+  "file": "esc/2-76408-C.ogg",
+  "what": "Clap.mp3",
+  "by": "therabidfrog",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/therabidfrog/sounds/76408/",
+  "sounds_like": [
+   [
+    "Clapping",
+    0.89
+   ],
+   [
+    "Hands",
+    0.85
+   ],
+   [
+    "Tap",
+    0.74
+   ],
+   [
+    "Door",
+    0.5
+   ]
+  ]
+ },
+ "esc:2-91912-A": {
+  "file": "esc/2-91912-A.ogg",
+  "what": "Dock,Wood,Creak,Water,Laping.wav",
+  "by": "Filipe Chagas",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/Filipe%20Chagas/sounds/91912/",
+  "sounds_like": [
+   [
+    "Creak",
+    0.67
+   ],
+   [
+    "Animal",
+    0.41
+   ],
+   [
+    "Squeak",
+    0.41
+   ],
+   [
+    "Squeal",
+    0.26
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "esc:3-103401-A": {
+  "file": "esc/3-103401-A.ogg",
+  "what": "kast_extreem_kraken.mp3",
+  "by": "stijnjobse",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/stijnjobse/sounds/103401/",
+  "sounds_like": [
+   [
+    "Cash register",
+    0.59
+   ],
+   [
+    "Creak",
+    0.41
+   ],
+   [
+    "Mechanisms",
+    0.41
+   ],
+   [
+    "Animal",
+    0.33
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "esc:3-103401-C": {
+  "file": "esc/3-103401-C.ogg",
+  "what": "kast_extreem_kraken.mp3",
+  "by": "stijnjobse",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/stijnjobse/sounds/103401/",
+  "sounds_like": [
+   [
+    "Gears",
+    0.89
+   ],
+   [
+    "Ratchet, pawl",
+    0.85
+   ],
+   [
+    "Mechanisms",
+    0.67
+   ],
+   [
+    "Pulleys",
+    0.59
+   ]
+  ]
+ },
+ "esc:3-112356-A": {
+  "file": "esc/3-112356-A.ogg",
+  "what": "JM_HOME&OFFICE_Toilet Flush 01.wav",
+  "by": "Julien Matthey",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/Julien%20Matthey/sounds/112356/",
+  "sounds_like": [
+   [
+    "Toilet flush",
+    1.0
+   ],
+   [
+    "Water",
+    0.33
+   ],
+   [
+    "Liquid",
+    0.01
+   ],
+   [
+    "Water tap, faucet",
+    0.01
+   ]
+  ]
+ },
+ "esc:3-118487-A": {
+  "file": "esc/3-118487-A.ogg",
+  "what": "FemaleLaughing.wav",
+  "by": "morningfrost",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/morningfrost/sounds/118487/",
+  "sounds_like": [
+   [
+    "Burping, eructation",
+    0.8
+   ],
+   [
+    "Hiccup",
+    0.41
+   ],
+   [
+    "Laughter",
+    0.41
+   ],
+   [
+    "Sneeze",
+    0.33
+   ]
+  ]
+ },
+ "esc:3-128160-A": {
+  "file": "esc/3-128160-A.ogg",
+  "what": "Diesel Truck Idling Front.wav",
+  "by": "ibirdfilm",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/ibirdfilm/sounds/128160/",
+  "sounds_like": [
+   [
+    "Engine",
+    0.67
+   ],
+   [
+    "Vehicle",
+    0.5
+   ],
+   [
+    "Idling",
+    0.41
+   ],
+   [
+    "Heavy engine (low frequency)",
+    0.41
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "esc:3-136451-A": {
+  "file": "esc/3-136451-A.ogg",
+  "what": "Train passing by in the desert. Close recording. (California, USA)",
+  "by": "felix.blume",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/felix.blume/sounds/136451/",
+  "sounds_like": [
+   [
+    "Vehicle",
+    0.98
+   ],
+   [
+    "Rail transport",
+    0.97
+   ],
+   [
+    "Train",
+    0.94
+   ],
+   [
+    "Railroad car, train wagon",
+    0.8
+   ]
+  ]
+ },
+ "esc:3-140199-A": {
+  "file": "esc/3-140199-A.ogg",
+  "what": "A herd of sheep are bleating, some dogs are barking and the horses are neighing... in a field in patagonia (Tierra del Fuego, Argentina).",
+  "by": "felix.blume",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/felix.blume/sounds/140199/",
+  "sounds_like": [
+   [
+    "Livestock, farm animals, working animals",
+    1.0
+   ],
+   [
+    "Animal",
+    1.0
+   ],
+   [
+    "Sheep",
+    0.98
+   ],
+   [
+    "Bleat",
+    0.8
+   ]
+  ]
+ },
+ "esc:3-140199-B": {
+  "file": "esc/3-140199-B.ogg",
+  "what": "A herd of sheep are bleating, some dogs are barking and the horses are neighing... in a field in patagonia (Tierra del Fuego, Argentina).",
+  "by": "felix.blume",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/felix.blume/sounds/140199/",
+  "sounds_like": [
+   [
+    "Animal",
+    0.97
+   ],
+   [
+    "Livestock, farm animals, working animals",
+    0.96
+   ],
+   [
+    "Sheep",
+    0.92
+   ],
+   [
+    "Bleat",
+    0.74
+   ]
+  ]
+ },
+ "esc:3-140199-C": {
+  "file": "esc/3-140199-C.ogg",
+  "what": "A herd of sheep are bleating, some dogs are barking and the horses are neighing... in a field in patagonia (Tierra del Fuego, Argentina).",
+  "by": "felix.blume",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/felix.blume/sounds/140199/",
+  "sounds_like": [
+   [
+    "Animal",
+    1.0
+   ],
+   [
+    "Livestock, farm animals, working animals",
+    0.99
+   ],
+   [
+    "Sheep",
+    0.97
+   ],
+   [
+    "Bleat",
+    0.85
+   ]
+  ]
+ },
+ "esc:3-140199-D": {
+  "file": "esc/3-140199-D.ogg",
+  "what": "A herd of sheep are bleating, some dogs are barking and the horses are neighing... in a field in patagonia (Tierra del Fuego, Argentina).",
+  "by": "felix.blume",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/felix.blume/sounds/140199/",
+  "sounds_like": [
+   [
+    "Animal",
+    0.99
+   ],
+   [
+    "Livestock, farm animals, working animals",
+    0.99
+   ],
+   [
+    "Sheep",
+    0.98
+   ],
+   [
+    "Bleat",
+    0.8
+   ]
+  ]
+ },
+ "esc:3-142349-A": {
+  "file": "esc/3-142349-A.ogg",
+  "what": "Pouring sounds",
+  "by": "BranRainey",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/BranRainey/sounds/142349/",
+  "sounds_like": [
+   [
+    "Drip",
+    0.8
+   ],
+   [
+    "Liquid",
+    0.74
+   ],
+   [
+    "Water",
+    0.5
+   ],
+   [
+    "Fill (with liquid)",
+    0.41
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "esc:3-145719-A": {
+  "file": "esc/3-145719-A.ogg",
+  "what": "pouring water into a cup.wav",
+  "by": "Zabuhailo",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/Zabuhailo/sounds/145719/",
+  "sounds_like": [
+   [
+    "Liquid",
+    0.85
+   ],
+   [
+    "Drip",
+    0.74
+   ],
+   [
+    "Chewing, mastication",
+    0.67
+   ],
+   [
+    "Pour",
+    0.67
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "esc:3-146033-A": {
+  "file": "esc/3-146033-A.ogg",
+  "what": "Crickets",
+  "by": "thedogryan420",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/thedogryan420/sounds/146033/",
+  "sounds_like": [
+   [
+    "Cricket",
+    0.33
+   ],
+   [
+    "Wild animals",
+    0.26
+   ],
+   [
+    "Insect",
+    0.26
+   ],
+   [
+    "Animal",
+    0.2
+   ]
+  ]
+ },
+ "esc:3-154439-A": {
+  "file": "esc/3-154439-A.ogg",
+  "what": "Water on Cup_1-2.aif",
+  "by": "lucaslara",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/lucaslara/sounds/154439/",
+  "sounds_like": [
+   [
+    "Liquid",
+    0.8
+   ],
+   [
+    "Pour",
+    0.74
+   ],
+   [
+    "Drip",
+    0.67
+   ],
+   [
+    "Fill (with liquid)",
+    0.59
+   ]
+  ]
+ },
+ "esc:3-154758-A": {
+  "file": "esc/3-154758-A.ogg",
+  "what": "Car Engine Idling.wav",
+  "by": "jpkweli",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/jpkweli/sounds/154758/",
+  "sounds_like": [
+   [
+    "Engine knocking",
+    0.67
+   ],
+   [
+    "Engine",
+    0.67
+   ],
+   [
+    "Vibration",
+    0.41
+   ],
+   [
+    "Idling",
+    0.33
+   ]
+  ]
+ },
+ "esc:3-155766-A": {
+  "file": "esc/3-155766-A.ogg",
+  "what": "Crickets and Other Insects",
+  "by": "kslagerman",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/kslagerman/sounds/155766/",
+  "sounds_like": [
+   [
+    "Wild animals",
+    0.85
+   ],
+   [
+    "Bird",
+    0.67
+   ],
+   [
+    "Frog",
+    0.67
+   ],
+   [
+    "Animal",
+    0.59
+   ]
+  ]
+ },
+ "esc:3-156907-A": {
+  "file": "esc/3-156907-A.ogg",
+  "what": "Water drop",
+  "by": "Elfman-Rox",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/Elfman-Rox/sounds/156907/",
+  "sounds_like": [
+   [
+    "Plop",
+    0.98
+   ],
+   [
+    "Silence",
+    0.8
+   ],
+   [
+    "Sound effect",
+    0.2
+   ],
+   [
+    "Chop",
+    0.15
+   ]
+  ]
+ },
+ "esc:3-159445-A": {
+  "file": "esc/3-159445-A.ogg",
+  "what": "Brussels Train Station (Gare de Schaerbeek). Train are passing by without stopping.",
+  "by": "felix.blume",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/felix.blume/sounds/159445/",
+  "sounds_like": [
+   [
+    "Vehicle",
+    0.94
+   ],
+   [
+    "Rail transport",
+    0.89
+   ],
+   [
+    "Train",
+    0.89
+   ],
+   [
+    "Railroad car, train wagon",
+    0.67
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "esc:3-159445-B": {
+  "file": "esc/3-159445-B.ogg",
+  "what": "Brussels Train Station (Gare de Schaerbeek). Train are passing by without stopping.",
+  "by": "felix.blume",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/felix.blume/sounds/159445/",
+  "sounds_like": [
+   [
+    "Vehicle",
+    0.99
+   ],
+   [
+    "Rail transport",
+    0.97
+   ],
+   [
+    "Train",
+    0.96
+   ],
+   [
+    "Railroad car, train wagon",
+    0.74
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "esc:3-162786-A": {
+  "file": "esc/3-162786-A.ogg",
+  "what": "CricketFX.wav",
+  "by": "Mark_Ian",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/Mark_Ian/sounds/162786/",
+  "sounds_like": [
+   [
+    "Insect",
+    0.98
+   ],
+   [
+    "Cricket",
+    0.97
+   ],
+   [
+    "Wild animals",
+    0.94
+   ],
+   [
+    "Animal",
+    0.92
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "esc:3-87936-A": {
+  "file": "esc/3-87936-A.ogg",
+  "what": "Church bells.wav",
+  "by": "Ohrwurm",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/Ohrwurm/sounds/87936/",
+  "sounds_like": [
+   [
+    "Bell",
+    0.99
+   ],
+   [
+    "Church bell",
+    0.8
+   ],
+   [
+    "Music",
+    0.67
+   ],
+   [
+    "Musical instrument",
+    0.2
+   ]
+  ]
+ },
+ "esc:4-125825-A": {
+  "file": "esc/4-125825-A.ogg",
+  "what": "Bells of St Alkelda's Church, Giggleswick, England.flac",
+  "by": "thaighaudio",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/thaighaudio/sounds/125825/",
+  "sounds_like": [
+   [
+    "Bell",
+    1.0
+   ],
+   [
+    "Change ringing (campanology)",
+    0.74
+   ],
+   [
+    "Music",
+    0.74
+   ],
+   [
+    "Zither",
+    0.67
+   ]
+  ]
+ },
+ "esc:4-125825-B": {
+  "file": "esc/4-125825-B.ogg",
+  "what": "Bells of St Alkelda's Church, Giggleswick, England.flac",
+  "by": "thaighaudio",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/thaighaudio/sounds/125825/",
+  "sounds_like": [
+   [
+    "Bell",
+    1.0
+   ],
+   [
+    "Church bell",
+    0.8
+   ],
+   [
+    "Change ringing (campanology)",
+    0.67
+   ],
+   [
+    "Musical instrument",
+    0.15
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "esc:4-150364-A": {
+  "file": "esc/4-150364-A.ogg",
+  "what": "Church Bells.wav",
+  "by": "sarson",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/sarson/sounds/150364/",
+  "sounds_like": [
+   [
+    "Bell",
+    1.0
+   ],
+   [
+    "Church bell",
+    0.8
+   ],
+   [
+    "Change ringing (campanology)",
+    0.67
+   ],
+   [
+    "Musical instrument",
+    0.2
+   ]
+  ]
+ },
+ "esc:4-165606-A": {
+  "file": "esc/4-165606-A.ogg",
+  "what": "Inside a train in Buenos Aires (regional train inside the city)",
+  "by": "felix.blume",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/felix.blume/sounds/165606/",
+  "sounds_like": [
+   [
+    "Vehicle",
+    0.94
+   ],
+   [
+    "Rail transport",
+    0.89
+   ],
+   [
+    "Train",
+    0.85
+   ],
+   [
+    "Speech",
+    0.67
+   ]
+  ]
+ },
+ "esc:4-165791-A": {
+  "file": "esc/4-165791-A.ogg",
+  "what": "Between two wagons on a train in Argentina",
+  "by": "felix.blume",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/felix.blume/sounds/165791/",
+  "sounds_like": [
+   [
+    "Vehicle",
+    0.85
+   ],
+   [
+    "Rail transport",
+    0.8
+   ],
+   [
+    "Train",
+    0.67
+   ],
+   [
+    "Subway, metro, underground",
+    0.59
+   ]
+  ]
+ },
+ "esc:4-165845-A": {
+  "file": "esc/4-165845-A.ogg",
+  "what": "On a train in Argentina, between two wagons. Metal pieces are squeaking",
+  "by": "felix.blume",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/felix.blume/sounds/165845/",
+  "sounds_like": [
+   [
+    "Rail transport",
+    0.89
+   ],
+   [
+    "Train",
+    0.85
+   ],
+   [
+    "Vehicle",
+    0.85
+   ],
+   [
+    "Hammer",
+    0.74
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "esc:4-168446-A": {
+  "file": "esc/4-168446-A.ogg",
+  "what": "On a train, between the wagon with the door open (Hungary)",
+  "by": "felix.blume",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/felix.blume/sounds/168446/",
+  "sounds_like": [
+   [
+    "Rail transport",
+    0.96
+   ],
+   [
+    "Vehicle",
+    0.96
+   ],
+   [
+    "Train",
+    0.94
+   ],
+   [
+    "Railroad car, train wagon",
+    0.67
+   ]
+  ]
+ },
+ "esc:4-168868-A": {
+  "file": "esc/4-168868-A.ogg",
+  "what": "Pouring water 1",
+  "by": "DSPena",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/DSPena/sounds/168868/",
+  "sounds_like": [
+   [
+    "Drip",
+    0.74
+   ],
+   [
+    "Liquid",
+    0.67
+   ],
+   [
+    "Water",
+    0.5
+   ],
+   [
+    "Water tap, faucet",
+    0.41
+   ]
+  ]
+ },
+ "esc:4-175855-A": {
+  "file": "esc/4-175855-A.ogg",
+  "what": "120218_01 car horn (2).wav",
+  "by": "toiletrolltube",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/toiletrolltube/sounds/175855/",
+  "sounds_like": [
+   [
+    "Vehicle horn, car horn, honking",
+    0.89
+   ],
+   [
+    "Silence",
+    0.8
+   ],
+   [
+    "Vehicle",
+    0.67
+   ],
+   [
+    "Toot",
+    0.41
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "esc:4-175856-A": {
+  "file": "esc/4-175856-A.ogg",
+  "what": "120216_02 car horn with vehicle noise (4).wav",
+  "by": "toiletrolltube",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/toiletrolltube/sounds/175856/",
+  "sounds_like": [
+   [
+    "Vehicle horn, car horn, honking",
+    0.96
+   ],
+   [
+    "Vehicle",
+    0.59
+   ],
+   [
+    "Outside, urban or manmade",
+    0.33
+   ],
+   [
+    "Toot",
+    0.26
+   ]
+  ]
+ },
+ "esc:4-178402-A": {
+  "file": "esc/4-178402-A.ogg",
+  "what": "honk2.mp3",
+  "by": "genel",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/genel/sounds/178402/",
+  "sounds_like": [
+   [
+    "Vehicle horn, car horn, honking",
+    0.92
+   ],
+   [
+    "Silence",
+    0.74
+   ],
+   [
+    "Trumpet",
+    0.41
+   ],
+   [
+    "Brass instrument",
+    0.33
+   ]
+  ]
+ },
+ "esc:4-182613-A": {
+  "file": "esc/4-182613-A.ogg",
+  "what": "CFX-20130331-UK-DorsetSeaBeach02.wav",
+  "by": "Carlvus",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/Carlvus/sounds/182613/",
+  "sounds_like": [
+   [
+    "Ocean",
+    0.89
+   ],
+   [
+    "Water",
+    0.89
+   ],
+   [
+    "Waves, surf",
+    0.85
+   ],
+   [
+    "Stream",
+    0.33
+   ]
+  ]
+ },
+ "esc:4-182613-B": {
+  "file": "esc/4-182613-B.ogg",
+  "what": "CFX-20130331-UK-DorsetSeaBeach02.wav",
+  "by": "Carlvus",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/Carlvus/sounds/182613/",
+  "sounds_like": [
+   [
+    "Ocean",
+    0.96
+   ],
+   [
+    "Water",
+    0.92
+   ],
+   [
+    "Waves, surf",
+    0.92
+   ],
+   [
+    "Pink noise",
+    0.41
+   ]
+  ]
+ },
+ "esc:4-186936-A": {
+  "file": "esc/4-186936-A.ogg",
+  "what": "engine2_idle_loop2.wav",
+  "by": "ReadeOnly",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/ReadeOnly/sounds/186936/",
+  "sounds_like": [
+   [
+    "Engine",
+    0.74
+   ],
+   [
+    "Engine knocking",
+    0.67
+   ],
+   [
+    "Sewing machine",
+    0.26
+   ],
+   [
+    "Medium engine (mid frequency)",
+    0.2
+   ]
+  ]
+ },
+ "esc:4-186938-A": {
+  "file": "esc/4-186938-A.ogg",
+  "what": "engine2_down.wav",
+  "by": "ReadeOnly",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/ReadeOnly/sounds/186938/",
+  "sounds_like": [
+   [
+    "Silence",
+    0.8
+   ],
+   [
+    "Vehicle",
+    0.59
+   ],
+   [
+    "Sewing machine",
+    0.5
+   ],
+   [
+    "Engine",
+    0.33
+   ]
+  ]
+ },
+ "esc:4-186940-A": {
+  "file": "esc/4-186940-A.ogg",
+  "what": "engine3_idle_loop.wav",
+  "by": "ReadeOnly",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/ReadeOnly/sounds/186940/",
+  "sounds_like": [
+   [
+    "Vehicle",
+    0.92
+   ],
+   [
+    "Silence",
+    0.8
+   ],
+   [
+    "Truck",
+    0.59
+   ],
+   [
+    "Motor vehicle (road)",
+    0.41
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "esc:4-187769-B": {
+  "file": "esc/4-187769-B.ogg",
+  "what": "binaural-birds-06-05-2013.flac",
+  "by": "dwareing",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/dwareing/sounds/187769/",
+  "sounds_like": [
+   [
+    "Bird",
+    0.98
+   ],
+   [
+    "Animal",
+    0.98
+   ],
+   [
+    "Wild animals",
+    0.97
+   ],
+   [
+    "Bird vocalization, bird call, bird song",
+    0.8
+   ]
+  ]
+ },
+ "esc:4-204618-A": {
+  "file": "esc/4-204618-A.ogg",
+  "what": "8am.wav",
+  "by": "jareilly",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/jareilly/sounds/204618/",
+  "sounds_like": [
+   [
+    "Stream",
+    0.8
+   ],
+   [
+    "Water",
+    0.74
+   ],
+   [
+    "Explosion",
+    0.59
+   ],
+   [
+    "Fireworks",
+    0.41
+   ]
+  ]
+ },
+ "esc:5-188796-A": {
+  "file": "esc/5-188796-A.ogg",
+  "what": "On a train in Ukraine, going to Chernobyl",
+  "by": "felix.blume",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/felix.blume/sounds/188796/",
+  "sounds_like": [
+   [
+    "Vehicle",
+    0.98
+   ],
+   [
+    "Rail transport",
+    0.96
+   ],
+   [
+    "Train",
+    0.92
+   ],
+   [
+    "Railroad car, train wagon",
+    0.59
+   ]
+  ]
+ },
+ "esc:5-243773-A": {
+  "file": "esc/5-243773-A.ogg",
+  "what": "Diesel-drive2.wav",
+  "by": "fastson",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/fastson/sounds/243773/",
+  "sounds_like": [
+   [
+    "Helicopter",
+    0.67
+   ],
+   [
+    "Engine",
+    0.59
+   ],
+   [
+    "Engine knocking",
+    0.5
+   ],
+   [
+    "Vehicle",
+    0.5
+   ]
+  ]
+ },
+ "esc:5-243783-A": {
+  "file": "esc/5-243783-A.ogg",
+  "what": "Diesel-drive.wav",
+  "by": "fastson",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/fastson/sounds/243783/",
+  "sounds_like": [
+   [
+    "Engine",
+    0.59
+   ],
+   [
+    "Idling",
+    0.59
+   ],
+   [
+    "Vehicle",
+    0.41
+   ],
+   [
+    "Heavy engine (low frequency)",
+    0.33
+   ]
+  ]
+ },
+ "fs:bee-1": {
+  "file": "fs/bee-1.mp3",
+  "what": "Freesound (FSD50K), from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Animal",
+    1.0
+   ],
+   [
+    "Bee, wasp, etc.",
+    1.0
+   ],
+   [
+    "Insect",
+    1.0
+   ],
+   [
+    "Wild animals",
+    1.0
+   ]
+  ]
+ },
+ "fs:bee-2": {
+  "file": "fs/bee-2.mp3",
+  "what": "Freesound (FSD50K), from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Insect",
+    0.85
+   ],
+   [
+    "Animal",
+    0.8
+   ],
+   [
+    "Wild animals",
+    0.74
+   ],
+   [
+    "Speech",
+    0.74
+   ]
+  ]
+ },
+ "fs:bee-3": {
+  "file": "fs/bee-3.mp3",
+  "what": "Freesound (FSD50K), from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Insect",
+    1.0
+   ],
+   [
+    "Wild animals",
+    1.0
+   ],
+   [
+    "Bee, wasp, etc.",
+    0.98
+   ],
+   [
+    "Animal",
+    0.98
+   ]
+  ]
+ },
+ "fs:bee-4": {
+  "file": "fs/bee-4.mp3",
+  "what": "Freesound (FSD50K), from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Wild animals",
+    1.0
+   ],
+   [
+    "Insect",
+    1.0
+   ],
+   [
+    "Bee, wasp, etc.",
+    1.0
+   ],
+   [
+    "Animal",
+    1.0
+   ]
+  ]
+ },
+ "fs:burp-1": {
+  "file": "fs/burp-1.mp3",
+  "what": "Freesound (FSD50K), from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Burping, eructation",
+    1.0
+   ],
+   [
+    "Outside, rural or natural",
+    0.0
+   ],
+   [
+    "Reverberation",
+    0.0
+   ],
+   [
+    "Echo",
+    0.0
+   ]
+  ]
+ },
+ "fs:burp-2": {
+  "file": "fs/burp-2.mp3",
+  "what": "Freesound (FSD50K), from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Burping, eructation",
+    0.98
+   ],
+   [
+    "Grunt",
+    0.08
+   ],
+   [
+    "Alarm",
+    0.02
+   ],
+   [
+    "Sound effect",
+    0.01
+   ]
+  ]
+ },
+ "fs:burp-3": {
+  "file": "fs/burp-3.mp3",
+  "what": "Freesound (FSD50K), from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Burping, eructation",
+    0.98
+   ],
+   [
+    "Grunt",
+    0.04
+   ],
+   [
+    "Speech",
+    0.0
+   ],
+   [
+    "Alarm",
+    0.0
+   ]
+  ]
+ },
+ "fs:burp-4": {
+  "file": "fs/burp-4.mp3",
+  "what": "Freesound (FSD50K), from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Burping, eructation",
+    0.97
+   ],
+   [
+    "Grunt",
+    0.59
+   ],
+   [
+    "Roaring cats (lions, tigers)",
+    0.26
+   ],
+   [
+    "Roar",
+    0.2
+   ]
+  ]
+ },
+ "fs:casing-2": {
+  "file": "fs/casing-2.mp3",
+  "what": "Freesound (FSD50K), from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Coin (dropping)",
+    0.67
+   ],
+   [
+    "Crushing",
+    0.59
+   ],
+   [
+    "Tearing",
+    0.5
+   ],
+   [
+    "Breaking",
+    0.5
+   ]
+  ]
+ },
+ "fs:drip-3": {
+  "file": "fs/drip-3.mp3",
+  "what": "Freesound (FSD50K), from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Tick-tock",
+    0.5
+   ],
+   [
+    "Clock",
+    0.5
+   ],
+   [
+    "Tick",
+    0.41
+   ],
+   [
+    "Mechanisms",
+    0.33
+   ]
+  ]
+ },
+ "fs:drip-4": {
+  "file": "fs/drip-4.mp3",
+  "what": "Freesound (FSD50K), from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Beep, bleep",
+    0.41
+   ],
+   [
+    "Alarm clock",
+    0.33
+   ],
+   [
+    "Telephone",
+    0.2
+   ],
+   [
+    "Inside, small room",
+    0.2
+   ]
+  ]
+ },
+ "fs:duck-3": {
+  "file": "fs/duck-3.mp3",
+  "what": "Freesound (FSD50K), from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Animal",
+    0.85
+   ],
+   [
+    "Bird",
+    0.74
+   ],
+   [
+    "Wild animals",
+    0.67
+   ],
+   [
+    "Crow",
+    0.67
+   ]
+  ]
+ },
+ "fs:frying_sizzle-1": {
+  "file": "fs/frying_sizzle-1.mp3",
+  "what": "Freesound (FSD50K), from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Frying (food)",
+    0.94
+   ],
+   [
+    "Sizzle",
+    0.89
+   ],
+   [
+    "Inside, small room",
+    0.15
+   ],
+   [
+    "Crumpling, crinkling",
+    0.11
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "fs:frying_sizzle-2": {
+  "file": "fs/frying_sizzle-2.mp3",
+  "what": "Freesound (FSD50K), from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Water tap, faucet",
+    0.85
+   ],
+   [
+    "Frying (food)",
+    0.85
+   ],
+   [
+    "Sink (filling or washing)",
+    0.74
+   ],
+   [
+    "Water",
+    0.67
+   ]
+  ]
+ },
+ "fs:frying_sizzle-3": {
+  "file": "fs/frying_sizzle-3.mp3",
+  "what": "Freesound (FSD50K), from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Frying (food)",
+    0.85
+   ],
+   [
+    "Sizzle",
+    0.74
+   ],
+   [
+    "Rustling leaves",
+    0.41
+   ],
+   [
+    "Stir",
+    0.41
+   ]
+  ]
+ },
+ "fs:frying_sizzle-4": {
+  "file": "fs/frying_sizzle-4.mp3",
+  "what": "Freesound (FSD50K), from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Rodents, rats, mice",
+    0.8
+   ],
+   [
+    "Animal",
+    0.74
+   ],
+   [
+    "Boiling",
+    0.74
+   ],
+   [
+    "Frying (food)",
+    0.67
+   ]
+  ]
+ },
+ "fs:gasp-1": {
+  "file": "fs/gasp-1.mp3",
+  "what": "Freesound (FSD50K), from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Sigh",
+    0.59
+   ],
+   [
+    "Gasp",
+    0.5
+   ],
+   [
+    "Groan",
+    0.33
+   ],
+   [
+    "Grunt",
+    0.33
+   ]
+  ]
+ },
+ "fs:gasp-2": {
+  "file": "fs/gasp-2.mp3",
+  "what": "Freesound (FSD50K), from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Cough",
+    0.33
+   ],
+   [
+    "Sigh",
+    0.33
+   ],
+   [
+    "Gasp",
+    0.26
+   ],
+   [
+    "Throat clearing",
+    0.15
+   ]
+  ]
+ },
+ "fs:gasp-3": {
+  "file": "fs/gasp-3.mp3",
+  "what": "Freesound (FSD50K), from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Sneeze",
+    0.5
+   ],
+   [
+    "Cough",
+    0.41
+   ],
+   [
+    "Hiccup",
+    0.33
+   ],
+   [
+    "Throat clearing",
+    0.26
+   ]
+  ]
+ },
+ "fs:generator-1": {
+  "file": "fs/generator-1.mp3",
+  "what": "Freesound (FSD50K), from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Lawn mower",
+    0.96
+   ],
+   [
+    "Light engine (high frequency)",
+    0.94
+   ],
+   [
+    "Engine",
+    0.85
+   ],
+   [
+    "Vehicle",
+    0.2
+   ]
+  ]
+ },
+ "fs:owl-1": {
+  "file": "fs/owl-1.mp3",
+  "what": "Freesound (FSD50K), from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Bird",
+    0.98
+   ],
+   [
+    "Wild animals",
+    0.98
+   ],
+   [
+    "Animal",
+    0.97
+   ],
+   [
+    "Pigeon, dove",
+    0.74
+   ]
+  ]
+ },
+ "fs:owl-2": {
+  "file": "fs/owl-2.mp3",
+  "what": "Freesound (FSD50K), from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Hoot",
+    0.98
+   ],
+   [
+    "Owl",
+    0.98
+   ],
+   [
+    "Wild animals",
+    0.67
+   ],
+   [
+    "Bird",
+    0.5
+   ]
+  ]
+ },
+ "fs:porcelain-5": {
+  "file": "fs/porcelain-5.mp3",
+  "what": "Freesound (FSD50K), from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Knock",
+    0.67
+   ],
+   [
+    "Door",
+    0.59
+   ],
+   [
+    "Sound effect",
+    0.11
+   ],
+   [
+    "Whack, thwack",
+    0.06
+   ]
+  ]
+ },
+ "fs:rooster-1": {
+  "file": "fs/rooster-1.mp3",
+  "what": "Freesound (FSD50K), from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Animal",
+    1.0
+   ],
+   [
+    "Livestock, farm animals, working animals",
+    1.0
+   ],
+   [
+    "Fowl",
+    0.99
+   ],
+   [
+    "Chicken, rooster",
+    0.98
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "fs:rooster-2": {
+  "file": "fs/rooster-2.mp3",
+  "what": "Freesound (FSD50K), from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Animal",
+    1.0
+   ],
+   [
+    "Livestock, farm animals, working animals",
+    0.99
+   ],
+   [
+    "Fowl",
+    0.98
+   ],
+   [
+    "Chicken, rooster",
+    0.98
+   ]
+  ]
+ },
+ "fs:rooster-4": {
+  "file": "fs/rooster-4.mp3",
+  "what": "Freesound (FSD50K), from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Animal",
+    1.0
+   ],
+   [
+    "Livestock, farm animals, working animals",
+    0.99
+   ],
+   [
+    "Fowl",
+    0.98
+   ],
+   [
+    "Chicken, rooster",
+    0.98
+   ]
+  ]
+ },
+ "fs:rooster-5": {
+  "file": "fs/rooster-5.mp3",
+  "what": "Freesound (FSD50K), from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Animal",
+    1.0
+   ],
+   [
+    "Livestock, farm animals, working animals",
+    0.98
+   ],
+   [
+    "Chicken, rooster",
+    0.98
+   ],
+   [
+    "Fowl",
+    0.98
+   ]
+  ]
+ },
+ "fs:snore-1": {
+  "file": "fs/snore-1.mp3",
+  "what": "Freesound (FSD50K), from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Snoring",
+    1.0
+   ],
+   [
+    "Breathing",
+    1.0
+   ],
+   [
+    "Heart sounds, heartbeat",
+    0.33
+   ],
+   [
+    "Snort",
+    0.26
+   ]
+  ]
+ },
+ "fs:snore-3": {
+  "file": "fs/snore-3.mp3",
+  "what": "Freesound (FSD50K), from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Snoring",
+    1.0
+   ],
+   [
+    "Breathing",
+    1.0
+   ],
+   [
+    "Tools",
+    0.2
+   ],
+   [
+    "Hiss",
+    0.15
+   ]
+  ]
+ },
+ "i:cello/45": {
+  "file": "i/cello/45.mp3",
+  "what": "real instrument (VCSL, FreePats, Karoryfer), from @nice2dev/assets-audio 1.1.0",
+  "by": "see THIRD_PARTY_NOTICES.md of that package",
+  "licence": "CC0 1.0",
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "i:cello/48": {
+  "file": "i/cello/48.mp3",
+  "what": "real instrument (VCSL, FreePats, Karoryfer), from @nice2dev/assets-audio 1.1.0",
+  "by": "see THIRD_PARTY_NOTICES.md of that package",
+  "licence": "CC0 1.0",
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "i:clarinet/65": {
+  "file": "i/clarinet/65.mp3",
+  "what": "real instrument (VCSL, FreePats, Karoryfer), from @nice2dev/assets-audio 1.1.0",
+  "by": "see THIRD_PARTY_NOTICES.md of that package",
+  "licence": "CC0 1.0",
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "i:clarinet/70": {
+  "file": "i/clarinet/70.mp3",
+  "what": "real instrument (VCSL, FreePats, Karoryfer), from @nice2dev/assets-audio 1.1.0",
+  "by": "see THIRD_PARTY_NOTICES.md of that package",
+  "licence": "CC0 1.0",
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "i:clarinet/74": {
+  "file": "i/clarinet/74.mp3",
+  "what": "real instrument (VCSL, FreePats, Karoryfer), from @nice2dev/assets-audio 1.1.0",
+  "by": "see THIRD_PARTY_NOTICES.md of that package",
+  "licence": "CC0 1.0",
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "i:clarinet/77": {
+  "file": "i/clarinet/77.mp3",
+  "what": "real instrument (VCSL, FreePats, Karoryfer), from @nice2dev/assets-audio 1.1.0",
+  "by": "see THIRD_PARTY_NOTICES.md of that package",
+  "licence": "CC0 1.0",
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "i:clarinet/82": {
+  "file": "i/clarinet/82.mp3",
+  "what": "real instrument (VCSL, FreePats, Karoryfer), from @nice2dev/assets-audio 1.1.0",
+  "by": "see THIRD_PARTY_NOTICES.md of that package",
+  "licence": "CC0 1.0",
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "i:glockenspiel/84": {
+  "file": "i/glockenspiel/84.mp3",
+  "what": "real instrument (VCSL, FreePats, Karoryfer), from @nice2dev/assets-audio 1.1.0",
+  "by": "see THIRD_PARTY_NOTICES.md of that package",
+  "licence": "CC0 1.0",
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "i:glockenspiel/91": {
+  "file": "i/glockenspiel/91.mp3",
+  "what": "real instrument (VCSL, FreePats, Karoryfer), from @nice2dev/assets-audio 1.1.0",
+  "by": "see THIRD_PARTY_NOTICES.md of that package",
+  "licence": "CC0 1.0",
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "i:marimba/65": {
+  "file": "i/marimba/65.mp3",
+  "what": "real instrument (VCSL, FreePats, Karoryfer), from @nice2dev/assets-audio 1.1.0",
+  "by": "see THIRD_PARTY_NOTICES.md of that package",
+  "licence": "CC0 1.0",
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "i:marimba/72": {
+  "file": "i/marimba/72.mp3",
+  "what": "real instrument (VCSL, FreePats, Karoryfer), from @nice2dev/assets-audio 1.1.0",
+  "by": "see THIRD_PARTY_NOTICES.md of that package",
+  "licence": "CC0 1.0",
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "i:marimba/79": {
+  "file": "i/marimba/79.mp3",
+  "what": "real instrument (VCSL, FreePats, Karoryfer), from @nice2dev/assets-audio 1.1.0",
+  "by": "see THIRD_PARTY_NOTICES.md of that package",
+  "licence": "CC0 1.0",
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "i:nylon-guitar/47": {
+  "file": "i/nylon-guitar/47.mp3",
+  "what": "real instrument (VCSL, FreePats, Karoryfer), from @nice2dev/assets-audio 1.1.0",
+  "by": "see THIRD_PARTY_NOTICES.md of that package",
+  "licence": "CC0 1.0",
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "i:nylon-guitar/56": {
+  "file": "i/nylon-guitar/56.mp3",
+  "what": "real instrument (VCSL, FreePats, Karoryfer), from @nice2dev/assets-audio 1.1.0",
+  "by": "see THIRD_PARTY_NOTICES.md of that package",
+  "licence": "CC0 1.0",
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "i:nylon-guitar/59": {
+  "file": "i/nylon-guitar/59.mp3",
+  "what": "real instrument (VCSL, FreePats, Karoryfer), from @nice2dev/assets-audio 1.1.0",
+  "by": "see THIRD_PARTY_NOTICES.md of that package",
+  "licence": "CC0 1.0",
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "i:nylon-guitar/62": {
+  "file": "i/nylon-guitar/62.mp3",
+  "what": "real instrument (VCSL, FreePats, Karoryfer), from @nice2dev/assets-audio 1.1.0",
+  "by": "see THIRD_PARTY_NOTICES.md of that package",
+  "licence": "CC0 1.0",
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "i:nylon-guitar/65": {
+  "file": "i/nylon-guitar/65.mp3",
+  "what": "real instrument (VCSL, FreePats, Karoryfer), from @nice2dev/assets-audio 1.1.0",
+  "by": "see THIRD_PARTY_NOTICES.md of that package",
+  "licence": "CC0 1.0",
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "i:pizzicato-strings/55": {
+  "file": "i/pizzicato-strings/55.mp3",
+  "what": "real instrument (VCSL, FreePats, Karoryfer), from @nice2dev/assets-audio 1.1.0",
+  "by": "see THIRD_PARTY_NOTICES.md of that package",
+  "licence": "CC0 1.0",
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "i:pizzicato-strings/59": {
+  "file": "i/pizzicato-strings/59.mp3",
+  "what": "real instrument (VCSL, FreePats, Karoryfer), from @nice2dev/assets-audio 1.1.0",
+  "by": "see THIRD_PARTY_NOTICES.md of that package",
+  "licence": "CC0 1.0",
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "i:pizzicato-strings/69": {
+  "file": "i/pizzicato-strings/69.mp3",
+  "what": "real instrument (VCSL, FreePats, Karoryfer), from @nice2dev/assets-audio 1.1.0",
+  "by": "see THIRD_PARTY_NOTICES.md of that package",
+  "licence": "CC0 1.0",
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "i:pizzicato-strings/72": {
+  "file": "i/pizzicato-strings/72.mp3",
+  "what": "real instrument (VCSL, FreePats, Karoryfer), from @nice2dev/assets-audio 1.1.0",
+  "by": "see THIRD_PARTY_NOTICES.md of that package",
+  "licence": "CC0 1.0",
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "i:pizzicato-strings/76": {
+  "file": "i/pizzicato-strings/76.mp3",
+  "what": "real instrument (VCSL, FreePats, Karoryfer), from @nice2dev/assets-audio 1.1.0",
+  "by": "see THIRD_PARTY_NOTICES.md of that package",
+  "licence": "CC0 1.0",
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "i:pizzicato-strings/79": {
+  "file": "i/pizzicato-strings/79.mp3",
+  "what": "real instrument (VCSL, FreePats, Karoryfer), from @nice2dev/assets-audio 1.1.0",
+  "by": "see THIRD_PARTY_NOTICES.md of that package",
+  "licence": "CC0 1.0",
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "i:trombone/53": {
+  "file": "i/trombone/53.mp3",
+  "what": "real instrument (VCSL, FreePats, Karoryfer), from @nice2dev/assets-audio 1.1.0",
+  "by": "see THIRD_PARTY_NOTICES.md of that package",
+  "licence": "CC0 1.0",
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "i:trombone/60": {
+  "file": "i/trombone/60.mp3",
+  "what": "real instrument (VCSL, FreePats, Karoryfer), from @nice2dev/assets-audio 1.1.0",
+  "by": "see THIRD_PARTY_NOTICES.md of that package",
+  "licence": "CC0 1.0",
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "i:upright-bass/28": {
+  "file": "i/upright-bass/28.mp3",
+  "what": "real instrument (VCSL, FreePats, Karoryfer), from @nice2dev/assets-audio 1.1.0",
+  "by": "see THIRD_PARTY_NOTICES.md of that package",
+  "licence": "CC0 1.0",
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "i:upright-bass/31": {
+  "file": "i/upright-bass/31.mp3",
+  "what": "real instrument (VCSL, FreePats, Karoryfer), from @nice2dev/assets-audio 1.1.0",
+  "by": "see THIRD_PARTY_NOTICES.md of that package",
+  "licence": "CC0 1.0",
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "i:upright-bass/34": {
+  "file": "i/upright-bass/34.mp3",
+  "what": "real instrument (VCSL, FreePats, Karoryfer), from @nice2dev/assets-audio 1.1.0",
+  "by": "see THIRD_PARTY_NOTICES.md of that package",
+  "licence": "CC0 1.0",
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "i:upright-bass/38": {
+  "file": "i/upright-bass/38.mp3",
+  "what": "real instrument (VCSL, FreePats, Karoryfer), from @nice2dev/assets-audio 1.1.0",
+  "by": "see THIRD_PARTY_NOTICES.md of that package",
+  "licence": "CC0 1.0",
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "i:upright-bass/42": {
+  "file": "i/upright-bass/42.mp3",
+  "what": "real instrument (VCSL, FreePats, Karoryfer), from @nice2dev/assets-audio 1.1.0",
+  "by": "see THIRD_PARTY_NOTICES.md of that package",
+  "licence": "CC0 1.0",
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "i:vibraphone/77": {
+  "file": "i/vibraphone/77.mp3",
+  "what": "real instrument (VCSL, FreePats, Karoryfer), from @nice2dev/assets-audio 1.1.0",
+  "by": "see THIRD_PARTY_NOTICES.md of that package",
+  "licence": "CC0 1.0",
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "i:xylophone/84": {
+  "file": "i/xylophone/84.mp3",
+  "what": "real instrument (VCSL, FreePats, Karoryfer), from @nice2dev/assets-audio 1.1.0",
+  "by": "see THIRD_PARTY_NOTICES.md of that package",
+  "licence": "CC0 1.0",
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "k:doors/close-4": {
+  "file": "k/doors/close-4.mp3",
+  "what": "Kenney foley, from the npm package @nice2dev/assets-audio 1.1.0",
+  "by": "Kenney (kenney.nl)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Sliding door",
+    0.41
+   ],
+   [
+    "Door",
+    0.41
+   ],
+   [
+    "Power windows, electric windows",
+    0.33
+   ],
+   [
+    "Thunk",
+    0.26
+   ]
+  ]
+ },
+ "k:doors/metal-click": {
+  "file": "k/doors/metal-click.mp3",
+  "what": "Kenney foley, from the npm package @nice2dev/assets-audio 1.1.0",
+  "by": "Kenney (kenney.nl)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Camera",
+    0.8
+   ],
+   [
+    "Single-lens reflex camera",
+    0.8
+   ],
+   [
+    "Mechanisms",
+    0.5
+   ],
+   [
+    "Scissors",
+    0.15
+   ]
+  ]
+ },
+ "k:foley/book-place-3": {
+  "file": "k/foley/book-place-3.mp3",
+  "what": "Kenney foley, from the npm package @nice2dev/assets-audio 1.1.0",
+  "by": "Kenney (kenney.nl)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Bouncing",
+    0.5
+   ],
+   [
+    "Knock",
+    0.5
+   ],
+   [
+    "Door",
+    0.41
+   ],
+   [
+    "Whack, thwack",
+    0.41
+   ]
+  ]
+ },
+ "k:foley/handle-small-leather": {
+  "file": "k/foley/handle-small-leather.mp3",
+  "what": "Kenney foley, from the npm package @nice2dev/assets-audio 1.1.0",
+  "by": "Kenney (kenney.nl)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Silence",
+    0.11
+   ],
+   [
+    "Sound effect",
+    0.11
+   ],
+   [
+    "Whack, thwack",
+    0.08
+   ],
+   [
+    "Plop",
+    0.08
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "k:foley/stone-drag-hit-1": {
+  "file": "k/foley/stone-drag-hit-1.mp3",
+  "what": "Kenney foley, from the npm package @nice2dev/assets-audio 1.1.0",
+  "by": "Kenney (kenney.nl)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Crushing",
+    0.41
+   ],
+   [
+    "Scrape",
+    0.41
+   ],
+   [
+    "Crack",
+    0.41
+   ],
+   [
+    "Breaking",
+    0.26
+   ]
+  ]
+ },
+ "k:foley/sword-slide-2": {
+  "file": "k/foley/sword-slide-2.mp3",
+  "what": "Kenney foley, from the npm package @nice2dev/assets-audio 1.1.0",
+  "by": "Kenney (kenney.nl)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Camera",
+    0.8
+   ],
+   [
+    "Single-lens reflex camera",
+    0.74
+   ],
+   [
+    "Mechanisms",
+    0.33
+   ],
+   [
+    "Ratchet, pawl",
+    0.15
+   ]
+  ]
+ },
+ "k:foley/toilet-flush": {
+  "file": "k/foley/toilet-flush.mp3",
+  "what": "Kenney foley, from the npm package @nice2dev/assets-audio 1.1.0",
+  "by": "Kenney (kenney.nl)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Toilet flush",
+    0.89
+   ],
+   [
+    "Water",
+    0.85
+   ],
+   [
+    "Stream",
+    0.74
+   ],
+   [
+    "Pour",
+    0.41
+   ]
+  ]
+ },
+ "k:footsteps/boots-4": {
+  "file": "k/footsteps/boots-4.mp3",
+  "what": "Kenney foley, from the npm package @nice2dev/assets-audio 1.1.0",
+  "by": "Kenney (kenney.nl)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Bouncing",
+    0.67
+   ],
+   [
+    "Whack, thwack",
+    0.26
+   ],
+   [
+    "Door",
+    0.26
+   ],
+   [
+    "Knock",
+    0.2
+   ]
+  ]
+ },
+ "k:footsteps/boots-9": {
+  "file": "k/footsteps/boots-9.mp3",
+  "what": "Kenney foley, from the npm package @nice2dev/assets-audio 1.1.0",
+  "by": "Kenney (kenney.nl)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Whack, thwack",
+    0.5
+   ],
+   [
+    "Bouncing",
+    0.33
+   ],
+   [
+    "Door",
+    0.26
+   ],
+   [
+    "Slap, smack",
+    0.2
+   ]
+  ]
+ },
+ "k:impact/plate-heavy-5": {
+  "file": "k/impact/plate-heavy-5.mp3",
+  "what": "Kenney foley, from the npm package @nice2dev/assets-audio 1.1.0",
+  "by": "Kenney (kenney.nl)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Thunk",
+    0.5
+   ],
+   [
+    "Knock",
+    0.5
+   ],
+   [
+    "Door",
+    0.33
+   ],
+   [
+    "Thump, thud",
+    0.33
+   ]
+  ]
+ },
+ "k:impact/punch-heavy-4": {
+  "file": "k/impact/punch-heavy-4.mp3",
+  "what": "Kenney foley, from the npm package @nice2dev/assets-audio 1.1.0",
+  "by": "Kenney (kenney.nl)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Whoosh, swoosh, swish",
+    0.5
+   ],
+   [
+    "Sound effect",
+    0.41
+   ],
+   [
+    "Arrow",
+    0.33
+   ],
+   [
+    "Silence",
+    0.15
+   ]
+  ]
+ },
+ "mc:002-whoosh-fast": {
+  "file": "mc/002-whoosh-fast.ogg",
+  "what": "Ben Burnes and others, from media-cut-workbench-sounds-sfx 0.1.0",
+  "by": "see sounds.json of that package",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Animal",
+    0.41
+   ],
+   [
+    "Frog",
+    0.41
+   ],
+   [
+    "Wild animals",
+    0.33
+   ],
+   [
+    "Livestock, farm animals, working animals",
+    0.2
+   ]
+  ]
+ },
+ "mc:016-page-turn": {
+  "file": "mc/016-page-turn.ogg",
+  "what": "Ben Burnes and others, from media-cut-workbench-sounds-sfx 0.1.0",
+  "by": "see sounds.json of that package",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Typing",
+    0.92
+   ],
+   [
+    "Computer keyboard",
+    0.89
+   ],
+   [
+    "Sneeze",
+    0.8
+   ],
+   [
+    "Scissors",
+    0.59
+   ]
+  ]
+ },
+ "mc:024-hit-cinematic": {
+  "file": "mc/024-hit-cinematic.ogg",
+  "what": "Ben Burnes and others, from media-cut-workbench-sounds-sfx 0.1.0",
+  "by": "see sounds.json of that package",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Whoosh, swoosh, swish",
+    0.5
+   ],
+   [
+    "Arrow",
+    0.33
+   ],
+   [
+    "Silence",
+    0.33
+   ],
+   [
+    "Sound effect",
+    0.15
+   ]
+  ]
+ },
+ "mc:026-punch": {
+  "file": "mc/026-punch.ogg",
+  "what": "Ben Burnes and others, from media-cut-workbench-sounds-sfx 0.1.0",
+  "by": "see sounds.json of that package",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Sound effect",
+    0.5
+   ],
+   [
+    "Whoosh, swoosh, swish",
+    0.41
+   ],
+   [
+    "Arrow",
+    0.26
+   ],
+   [
+    "Whack, thwack",
+    0.15
+   ]
+  ]
+ },
+ "mc:038-ding": {
+  "file": "mc/038-ding.ogg",
+  "what": "Ben Burnes and others, from media-cut-workbench-sounds-sfx 0.1.0",
+  "by": "see sounds.json of that package",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Bicycle bell",
+    0.96
+   ],
+   [
+    "Bell",
+    0.33
+   ],
+   [
+    "Tuning fork",
+    0.08
+   ],
+   [
+    "Mechanisms",
+    0.03
+   ]
+  ]
+ },
+ "mc:050-pop": {
+  "file": "mc/050-pop.ogg",
+  "what": "Ben Burnes and others, from media-cut-workbench-sounds-sfx 0.1.0",
+  "by": "see sounds.json of that package",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Plop",
+    0.59
+   ],
+   [
+    "Boing",
+    0.5
+   ],
+   [
+    "Sound effect",
+    0.2
+   ],
+   [
+    "Silence",
+    0.06
+   ]
+  ]
+ },
+ "mc:057-typing": {
+  "file": "mc/057-typing.ogg",
+  "what": "Ben Burnes and others, from media-cut-workbench-sounds-sfx 0.1.0",
+  "by": "see sounds.json of that package",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Typing",
+    1.0
+   ],
+   [
+    "Computer keyboard",
+    0.97
+   ],
+   [
+    "Sound effect",
+    0.01
+   ],
+   [
+    "Outside, rural or natural",
+    0.0
+   ]
+  ]
+ },
+ "mc:058-typing": {
+  "file": "mc/058-typing.ogg",
+  "what": "Ben Burnes and others, from media-cut-workbench-sounds-sfx 0.1.0",
+  "by": "see sounds.json of that package",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Typing",
+    1.0
+   ],
+   [
+    "Computer keyboard",
+    0.97
+   ],
+   [
+    "Crumpling, crinkling",
+    0.41
+   ],
+   [
+    "Inside, small room",
+    0.11
+   ]
+  ]
+ },
+ "mc:059-typing": {
+  "file": "mc/059-typing.ogg",
+  "what": "Ben Burnes and others, from media-cut-workbench-sounds-sfx 0.1.0",
+  "by": "see sounds.json of that package",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Typing",
+    1.0
+   ],
+   [
+    "Computer keyboard",
+    0.97
+   ],
+   [
+    "Sound effect",
+    0.01
+   ],
+   [
+    "Outside, rural or natural",
+    0.0
+   ]
+  ]
+ },
+ "mc:083-laugh-track": {
+  "file": "mc/083-laugh-track.ogg",
+  "what": "Ben Burnes and others, from media-cut-workbench-sounds-sfx 0.1.0",
+  "by": "see sounds.json of that package",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Laughter",
+    0.41
+   ],
+   [
+    "Giggle",
+    0.15
+   ],
+   [
+    "Snicker",
+    0.11
+   ],
+   [
+    "Inside, small room",
+    0.08
+   ]
+  ]
+ },
+ "mc:085-applause": {
+  "file": "mc/085-applause.ogg",
+  "what": "Ben Burnes and others, from media-cut-workbench-sounds-sfx 0.1.0",
+  "by": "see sounds.json of that package",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Fireworks",
+    0.67
+   ],
+   [
+    "Firecracker",
+    0.59
+   ],
+   [
+    "Explosion",
+    0.59
+   ],
+   [
+    "Crackle",
+    0.33
+   ]
+  ]
+ },
+ "mc:086-applause": {
+  "file": "mc/086-applause.ogg",
+  "what": "Ben Burnes and others, from media-cut-workbench-sounds-sfx 0.1.0",
+  "by": "see sounds.json of that package",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Explosion",
+    0.96
+   ],
+   [
+    "Fireworks",
+    0.94
+   ],
+   [
+    "Firecracker",
+    0.59
+   ],
+   [
+    "Crackle",
+    0.2
+   ]
+  ]
+ },
+ "mc:087-boing": {
+  "file": "mc/087-boing.ogg",
+  "what": "Ben Burnes and others, from media-cut-workbench-sounds-sfx 0.1.0",
+  "by": "see sounds.json of that package",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Ratchet, pawl",
+    0.5
+   ],
+   [
+    "Gears",
+    0.41
+   ],
+   [
+    "Keys jangling",
+    0.33
+   ],
+   [
+    "Mechanisms",
+    0.2
+   ]
+  ]
+ },
+ "mc:088-boing": {
+  "file": "mc/088-boing.ogg",
+  "what": "Ben Burnes and others, from media-cut-workbench-sounds-sfx 0.1.0",
+  "by": "see sounds.json of that package",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Typing",
+    0.67
+   ],
+   [
+    "Ratchet, pawl",
+    0.5
+   ],
+   [
+    "Gears",
+    0.5
+   ],
+   [
+    "Computer keyboard",
+    0.5
+   ]
+  ]
+ },
+ "mc:094-slide-whistle": {
+  "file": "mc/094-slide-whistle.ogg",
+  "what": "Ben Burnes and others, from media-cut-workbench-sounds-sfx 0.1.0",
+  "by": "see sounds.json of that package",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Plop",
+    0.33
+   ],
+   [
+    "Boing",
+    0.33
+   ],
+   [
+    "Flute",
+    0.2
+   ],
+   [
+    "Siren",
+    0.15
+   ]
+  ]
+ },
+ "mc:140-riser": {
+  "file": "mc/140-riser.ogg",
+  "what": "Ben Burnes and others, from media-cut-workbench-sounds-sfx 0.1.0",
+  "by": "see sounds.json of that package",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Pink noise",
+    0.59
+   ],
+   [
+    "Noise",
+    0.5
+   ],
+   [
+    "Ocean",
+    0.41
+   ],
+   [
+    "Wind",
+    0.41
+   ]
+  ]
+ },
+ "mc:141-downlifter": {
+  "file": "mc/141-downlifter.ogg",
+  "what": "Ben Burnes and others, from media-cut-workbench-sounds-sfx 0.1.0",
+  "by": "see sounds.json of that package",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Whip",
+    0.5
+   ],
+   [
+    "Gunshot, gunfire",
+    0.41
+   ],
+   [
+    "Explosion",
+    0.41
+   ],
+   [
+    "Machine gun",
+    0.15
+   ]
+  ]
+ },
+ "mc:146-thunder": {
+  "file": "mc/146-thunder.ogg",
+  "what": "Ben Burnes and others, from media-cut-workbench-sounds-sfx 0.1.0",
+  "by": "see sounds.json of that package",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Heart sounds, heartbeat",
+    0.85
+   ],
+   [
+    "Music",
+    0.5
+   ],
+   [
+    "Throbbing",
+    0.5
+   ],
+   [
+    "Heart murmur",
+    0.41
+   ]
+  ]
+ },
+ "mc:162-water-pour": {
+  "file": "mc/162-water-pour.ogg",
+  "what": "Ben Burnes and others, from media-cut-workbench-sounds-sfx 0.1.0",
+  "by": "see sounds.json of that package",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Plop",
+    0.41
+   ],
+   [
+    "Sound effect",
+    0.41
+   ],
+   [
+    "Boing",
+    0.41
+   ],
+   [
+    "Silence",
+    0.2
+   ]
+  ]
+ },
+ "mc:166-pencil-write": {
+  "file": "mc/166-pencil-write.ogg",
+  "what": "Ben Burnes and others, from media-cut-workbench-sounds-sfx 0.1.0",
+  "by": "see sounds.json of that package",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Rub",
+    0.89
+   ],
+   [
+    "Writing",
+    0.85
+   ],
+   [
+    "Sanding",
+    0.5
+   ],
+   [
+    "Scratch",
+    0.41
+   ]
+  ]
+ },
+ "mc:170-cup-clink": {
+  "file": "mc/170-cup-clink.ogg",
+  "what": "Ben Burnes and others, from media-cut-workbench-sounds-sfx 0.1.0",
+  "by": "see sounds.json of that package",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Clang",
+    0.85
+   ],
+   [
+    "Ding",
+    0.67
+   ],
+   [
+    "Glass",
+    0.5
+   ],
+   [
+    "Chink, clink",
+    0.5
+   ]
+  ]
+ },
+ "og:applause-1": {
+  "file": "og/applause-1.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Applause",
+    0.99
+   ],
+   [
+    "Narration, monologue",
+    0.08
+   ],
+   [
+    "Clapping",
+    0.04
+   ],
+   [
+    "Hands",
+    0.03
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "og:bell-5": {
+  "file": "og/bell-5.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Bicycle bell",
+    1.0
+   ],
+   [
+    "Bell",
+    0.15
+   ],
+   [
+    "Bicycle",
+    0.01
+   ],
+   [
+    "Mechanisms",
+    0.0
+   ]
+  ]
+ },
+ "og:bicycle_bell-1": {
+  "file": "og/bicycle_bell-1.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Bicycle bell",
+    1.0
+   ],
+   [
+    "Bicycle",
+    0.02
+   ],
+   [
+    "Bell",
+    0.02
+   ],
+   [
+    "Jingle, tinkle",
+    0.02
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "og:bird-1": {
+  "file": "og/bird-1.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Animal",
+    0.92
+   ],
+   [
+    "Wild animals",
+    0.85
+   ],
+   [
+    "Bird",
+    0.85
+   ],
+   [
+    "Frog",
+    0.59
+   ]
+  ]
+ },
+ "og:bird-5": {
+  "file": "og/bird-5.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Bird",
+    0.99
+   ],
+   [
+    "Animal",
+    0.99
+   ],
+   [
+    "Wild animals",
+    0.98
+   ],
+   [
+    "Bird vocalization, bird call, bird song",
+    0.74
+   ]
+  ]
+ },
+ "og:breath-1": {
+  "file": "og/breath-1.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Cough",
+    0.26
+   ],
+   [
+    "Sigh",
+    0.2
+   ],
+   [
+    "Throat clearing",
+    0.11
+   ],
+   [
+    "Gasp",
+    0.08
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "og:bubbles-3": {
+  "file": "og/bubbles-3.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Plop",
+    0.92
+   ],
+   [
+    "Drip",
+    0.15
+   ],
+   [
+    "Sound effect",
+    0.15
+   ],
+   [
+    "Silence",
+    0.06
+   ]
+  ]
+ },
+ "og:cat-1": {
+  "file": "og/cat-1.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Animal",
+    0.92
+   ],
+   [
+    "Domestic animals, pets",
+    0.92
+   ],
+   [
+    "Cat",
+    0.41
+   ],
+   [
+    "Dog",
+    0.15
+   ]
+  ]
+ },
+ "og:cat-3": {
+  "file": "og/cat-3.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Animal",
+    0.97
+   ],
+   [
+    "Roaring cats (lions, tigers)",
+    0.92
+   ],
+   [
+    "Domestic animals, pets",
+    0.92
+   ],
+   [
+    "Dog",
+    0.89
+   ]
+  ]
+ },
+ "og:chain-1": {
+  "file": "og/chain-1.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Cricket",
+    0.89
+   ],
+   [
+    "Insect",
+    0.85
+   ],
+   [
+    "Wild animals",
+    0.59
+   ],
+   [
+    "Animal",
+    0.59
+   ]
+  ]
+ },
+ "og:chop_food-2": {
+  "file": "og/chop_food-2.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Rub",
+    0.89
+   ],
+   [
+    "Wood",
+    0.74
+   ],
+   [
+    "Filing (rasp)",
+    0.74
+   ],
+   [
+    "Tools",
+    0.59
+   ]
+  ]
+ },
+ "og:clock_tick-1": {
+  "file": "og/clock_tick-1.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Bouncing",
+    0.59
+   ],
+   [
+    "Ping",
+    0.26
+   ],
+   [
+    "Silence",
+    0.2
+   ],
+   [
+    "Chop",
+    0.11
+   ]
+  ]
+ },
+ "og:cooking-1": {
+  "file": "og/cooking-1.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Liquid",
+    0.67
+   ],
+   [
+    "Stir",
+    0.59
+   ],
+   [
+    "Frying (food)",
+    0.59
+   ],
+   [
+    "Sizzle",
+    0.59
+   ]
+  ]
+ },
+ "og:cooking-2": {
+  "file": "og/cooking-2.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Boiling",
+    0.74
+   ],
+   [
+    "Stir",
+    0.74
+   ],
+   [
+    "Frying (food)",
+    0.74
+   ],
+   [
+    "Sizzle",
+    0.74
+   ]
+  ]
+ },
+ "og:cooking-4": {
+  "file": "og/cooking-4.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Glass",
+    0.8
+   ],
+   [
+    "Chink, clink",
+    0.74
+   ],
+   [
+    "Breaking",
+    0.67
+   ],
+   [
+    "Shatter",
+    0.59
+   ]
+  ]
+ },
+ "og:crow-1": {
+  "file": "og/crow-1.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Crow",
+    0.92
+   ],
+   [
+    "Bird",
+    0.89
+   ],
+   [
+    "Wild animals",
+    0.85
+   ],
+   [
+    "Caw",
+    0.8
+   ]
+  ]
+ },
+ "og:dig-1": {
+  "file": "og/dig-1.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Camera",
+    0.26
+   ],
+   [
+    "Mechanisms",
+    0.11
+   ],
+   [
+    "Single-lens reflex camera",
+    0.11
+   ],
+   [
+    "Scissors",
+    0.11
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "og:dishes-1": {
+  "file": "og/dishes-1.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Dishes, pots, and pans",
+    0.33
+   ],
+   [
+    "Inside, small room",
+    0.33
+   ],
+   [
+    "Cutlery, silverware",
+    0.26
+   ],
+   [
+    "Speech",
+    0.08
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "og:dishes-2": {
+  "file": "og/dishes-2.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Glass",
+    0.92
+   ],
+   [
+    "Chink, clink",
+    0.74
+   ],
+   [
+    "Shatter",
+    0.67
+   ],
+   [
+    "Breaking",
+    0.67
+   ]
+  ]
+ },
+ "og:dishes-3": {
+  "file": "og/dishes-3.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Cutlery, silverware",
+    0.5
+   ],
+   [
+    "Dishes, pots, and pans",
+    0.5
+   ],
+   [
+    "Glass",
+    0.41
+   ],
+   [
+    "Chink, clink",
+    0.33
+   ]
+  ]
+ },
+ "og:dog-1": {
+  "file": "og/dog-1.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Dog",
+    0.74
+   ],
+   [
+    "Animal",
+    0.67
+   ],
+   [
+    "Domestic animals, pets",
+    0.67
+   ],
+   [
+    "Bark",
+    0.59
+   ]
+  ]
+ },
+ "og:dog-2": {
+  "file": "og/dog-2.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Domestic animals, pets",
+    0.85
+   ],
+   [
+    "Dog",
+    0.85
+   ],
+   [
+    "Animal",
+    0.85
+   ],
+   [
+    "Bark",
+    0.74
+   ]
+  ]
+ },
+ "og:dog-3": {
+  "file": "og/dog-3.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Domestic animals, pets",
+    0.85
+   ],
+   [
+    "Dog",
+    0.85
+   ],
+   [
+    "Animal",
+    0.85
+   ],
+   [
+    "Bark",
+    0.74
+   ]
+  ]
+ },
+ "og:drill-1": {
+  "file": "og/drill-1.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Power tool",
+    0.67
+   ],
+   [
+    "Tools",
+    0.67
+   ],
+   [
+    "Drill",
+    0.59
+   ],
+   [
+    "Wood",
+    0.11
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "og:drill-3": {
+  "file": "og/drill-3.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Power tool",
+    0.59
+   ],
+   [
+    "Tools",
+    0.59
+   ],
+   [
+    "Drill",
+    0.5
+   ],
+   [
+    "Blender",
+    0.33
+   ]
+  ]
+ },
+ "og:eat-2": {
+  "file": "og/eat-2.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Crunch",
+    0.67
+   ],
+   [
+    "Crumpling, crinkling",
+    0.5
+   ],
+   [
+    "Tearing",
+    0.41
+   ],
+   [
+    "Inside, small room",
+    0.33
+   ]
+  ]
+ },
+ "og:eat-3": {
+  "file": "og/eat-3.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Chewing, mastication",
+    0.89
+   ],
+   [
+    "Crunch",
+    0.85
+   ],
+   [
+    "Biting",
+    0.41
+   ],
+   [
+    "Inside, small room",
+    0.11
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "og:eat-4": {
+  "file": "og/eat-4.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Chewing, mastication",
+    0.8
+   ],
+   [
+    "Crunch",
+    0.8
+   ],
+   [
+    "Biting",
+    0.5
+   ],
+   [
+    "Inside, small room",
+    0.08
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "og:eat-5": {
+  "file": "og/eat-5.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Crunch",
+    0.8
+   ],
+   [
+    "Tearing",
+    0.5
+   ],
+   [
+    "Crumpling, crinkling",
+    0.41
+   ],
+   [
+    "Chewing, mastication",
+    0.41
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "og:forest-5": {
+  "file": "og/forest-5.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Finger snapping",
+    0.59
+   ],
+   [
+    "Animal",
+    0.5
+   ],
+   [
+    "Horse",
+    0.41
+   ],
+   [
+    "Clip-clop",
+    0.41
+   ]
+  ]
+ },
+ "og:laugh-2": {
+  "file": "og/laugh-2.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Livestock, farm animals, working animals",
+    0.74
+   ],
+   [
+    "Animal",
+    0.67
+   ],
+   [
+    "Sheep",
+    0.59
+   ],
+   [
+    "Crow",
+    0.41
+   ]
+  ]
+ },
+ "og:ocean_wave-1": {
+  "file": "og/ocean_wave-1.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Ocean",
+    0.92
+   ],
+   [
+    "Water",
+    0.89
+   ],
+   [
+    "Waves, surf",
+    0.85
+   ],
+   [
+    "Wind",
+    0.26
+   ]
+  ]
+ },
+ "og:ocean_wave-3": {
+  "file": "og/ocean_wave-3.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Ocean",
+    0.96
+   ],
+   [
+    "Water",
+    0.94
+   ],
+   [
+    "Waves, surf",
+    0.92
+   ],
+   [
+    "Boat, Water vehicle",
+    0.5
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "og:pop-1": {
+  "file": "og/pop-1.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Plop",
+    0.8
+   ],
+   [
+    "Sound effect",
+    0.06
+   ],
+   [
+    "Silence",
+    0.04
+   ],
+   [
+    "Speech",
+    0.03
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "og:pop-2": {
+  "file": "og/pop-2.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Plop",
+    0.85
+   ],
+   [
+    "Sound effect",
+    0.15
+   ],
+   [
+    "Speech",
+    0.03
+   ],
+   [
+    "Music",
+    0.03
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "og:rain-1": {
+  "file": "og/rain-1.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Water",
+    0.85
+   ],
+   [
+    "Stream",
+    0.8
+   ],
+   [
+    "Rail transport",
+    0.67
+   ],
+   [
+    "Train",
+    0.67
+   ]
+  ]
+ },
+ "og:rain-2": {
+  "file": "og/rain-2.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Rain",
+    0.89
+   ],
+   [
+    "Rain on surface",
+    0.8
+   ],
+   [
+    "Water",
+    0.67
+   ],
+   [
+    "Aircraft",
+    0.5
+   ]
+  ]
+ },
+ "og:rain-3": {
+  "file": "og/rain-3.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Rain",
+    0.59
+   ],
+   [
+    "Rain on surface",
+    0.5
+   ],
+   [
+    "Raindrop",
+    0.33
+   ],
+   [
+    "Animal",
+    0.33
+   ]
+  ]
+ },
+ "og:sawing-2": {
+  "file": "og/sawing-2.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Rub",
+    0.92
+   ],
+   [
+    "Tools",
+    0.92
+   ],
+   [
+    "Sawing",
+    0.85
+   ],
+   [
+    "Wood",
+    0.85
+   ]
+  ]
+ },
+ "og:seagull-2": {
+  "file": "og/seagull-2.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Bird",
+    0.92
+   ],
+   [
+    "Animal",
+    0.92
+   ],
+   [
+    "Wild animals",
+    0.89
+   ],
+   [
+    "Bird vocalization, bird call, bird song",
+    0.85
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "og:sheep-1": {
+  "file": "og/sheep-1.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Animal",
+    0.98
+   ],
+   [
+    "Livestock, farm animals, working animals",
+    0.96
+   ],
+   [
+    "Sheep",
+    0.89
+   ],
+   [
+    "Bleat",
+    0.74
+   ]
+  ]
+ },
+ "og:sheep-2": {
+  "file": "og/sheep-2.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Animal",
+    0.98
+   ],
+   [
+    "Livestock, farm animals, working animals",
+    0.96
+   ],
+   [
+    "Sheep",
+    0.85
+   ],
+   [
+    "Bleat",
+    0.59
+   ]
+  ]
+ },
+ "og:sheep-3": {
+  "file": "og/sheep-3.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Animal",
+    0.99
+   ],
+   [
+    "Livestock, farm animals, working animals",
+    0.98
+   ],
+   [
+    "Goat",
+    0.92
+   ],
+   [
+    "Bleat",
+    0.59
+   ]
+  ]
+ },
+ "og:siren-1": {
+  "file": "og/siren-1.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Alarm",
+    0.94
+   ],
+   [
+    "Siren",
+    0.92
+   ],
+   [
+    "Music",
+    0.92
+   ],
+   [
+    "Police car (siren)",
+    0.8
+   ]
+  ]
+ },
+ "og:splash-3": {
+  "file": "og/splash-3.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Bathtub (filling or washing)",
+    0.59
+   ],
+   [
+    "Water",
+    0.41
+   ],
+   [
+    "Slosh",
+    0.33
+   ],
+   [
+    "Splash, splatter",
+    0.33
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "og:steam_whistle-2": {
+  "file": "og/steam_whistle-2.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Steam whistle",
+    0.74
+   ],
+   [
+    "Whistle",
+    0.74
+   ],
+   [
+    "Siren",
+    0.5
+   ],
+   [
+    "Alarm",
+    0.5
+   ]
+  ]
+ },
+ "og:sting-3": {
+  "file": "og/sting-3.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Aircraft",
+    0.67
+   ],
+   [
+    "Fixed-wing aircraft, airplane",
+    0.59
+   ],
+   [
+    "Vehicle",
+    0.59
+   ],
+   [
+    "Aircraft engine",
+    0.5
+   ]
+  ]
+ },
+ "og:thunder-1": {
+  "file": "og/thunder-1.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Thunderstorm",
+    0.98
+   ],
+   [
+    "Thunder",
+    0.94
+   ],
+   [
+    "Rain",
+    0.26
+   ],
+   [
+    "Water",
+    0.15
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "og:toilet_flush-1": {
+  "file": "og/toilet_flush-1.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Toilet flush",
+    0.98
+   ],
+   [
+    "Water",
+    0.59
+   ],
+   [
+    "Pour",
+    0.2
+   ],
+   [
+    "Trickle, dribble",
+    0.15
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "og:turret-1": {
+  "file": "og/turret-1.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Gunshot, gunfire",
+    1.0
+   ],
+   [
+    "Explosion",
+    0.99
+   ],
+   [
+    "Machine gun",
+    0.99
+   ],
+   [
+    "Sound effect",
+    0.03
+   ]
+  ]
+ },
+ "og:turret-3": {
+  "file": "og/turret-3.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Engine",
+    0.5
+   ],
+   [
+    "Aircraft",
+    0.41
+   ],
+   [
+    "Helicopter",
+    0.41
+   ],
+   [
+    "Engine knocking",
+    0.33
+   ]
+  ]
+ },
+ "og:typewriter-4": {
+  "file": "og/typewriter-4.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Camera",
+    0.74
+   ],
+   [
+    "Single-lens reflex camera",
+    0.59
+   ],
+   [
+    "Mechanisms",
+    0.41
+   ],
+   [
+    "Typing",
+    0.33
+   ]
+  ]
+ },
+ "og:typing-1": {
+  "file": "og/typing-1.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Typing",
+    1.0
+   ],
+   [
+    "Computer keyboard",
+    0.97
+   ],
+   [
+    "Crumpling, crinkling",
+    0.2
+   ],
+   [
+    "Inside, small room",
+    0.11
+   ]
+  ]
+ },
+ "og:unlock-3": {
+  "file": "og/unlock-3.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Gears",
+    0.41
+   ],
+   [
+    "Ratchet, pawl",
+    0.26
+   ],
+   [
+    "Mechanisms",
+    0.2
+   ],
+   [
+    "Coin (dropping)",
+    0.15
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "og:water_flow-2": {
+  "file": "og/water_flow-2.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Trickle, dribble",
+    0.67
+   ],
+   [
+    "Pour",
+    0.67
+   ],
+   [
+    "Stream",
+    0.67
+   ],
+   [
+    "Water",
+    0.59
+   ]
+  ]
+ },
+ "og:whip-1": {
+  "file": "og/whip-1.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Whip",
+    0.74
+   ],
+   [
+    "Slap, smack",
+    0.5
+   ],
+   [
+    "Hands",
+    0.41
+   ],
+   [
+    "Arrow",
+    0.26
+   ]
+  ]
+ },
+ "og:whoosh-1": {
+  "file": "og/whoosh-1.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Hiss",
+    0.85
+   ],
+   [
+    "Steam",
+    0.85
+   ],
+   [
+    "Water",
+    0.67
+   ],
+   [
+    "Breathing",
+    0.26
+   ]
+  ]
+ },
+ "og:wind-2": {
+  "file": "og/wind-2.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "White noise",
+    0.85
+   ],
+   [
+    "Owl",
+    0.74
+   ],
+   [
+    "Sonar",
+    0.59
+   ],
+   [
+    "Noise",
+    0.5
+   ]
+  ]
+ },
+ "og:wind-3": {
+  "file": "og/wind-3.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Animal",
+    0.5
+   ],
+   [
+    "Owl",
+    0.5
+   ],
+   [
+    "Hoot",
+    0.5
+   ],
+   [
+    "Bird",
+    0.41
+   ]
+  ]
+ },
+ "og:wrench-2": {
+  "file": "og/wrench-2.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Rattle",
+    0.8
+   ],
+   [
+    "Snake",
+    0.8
+   ],
+   [
+    "Rattle (instrument)",
+    0.5
+   ],
+   [
+    "Tambourine",
+    0.33
+   ]
+  ]
+ },
+ "og:zipper-1": {
+  "file": "og/zipper-1.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Zipper (clothing)",
+    0.92
+   ],
+   [
+    "Silence",
+    0.59
+   ],
+   [
+    "Inside, small room",
+    0.2
+   ],
+   [
+    "Animal",
+    0.15
+   ]
+  ]
+ },
+ "og:zombie-1": {
+  "file": "og/zombie-1.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Breathing",
+    0.5
+   ],
+   [
+    "Groan",
+    0.41
+   ],
+   [
+    "Snoring",
+    0.41
+   ],
+   [
+    "Sigh",
+    0.41
+   ]
+  ]
+ },
+ "og:zombie-3": {
+  "file": "og/zombie-3.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Groan",
+    0.41
+   ],
+   [
+    "Grunt",
+    0.33
+   ],
+   [
+    "Speech",
+    0.11
+   ],
+   [
+    "Sigh",
+    0.11
+   ]
+  ]
+ },
+ "og:zombie-5": {
+  "file": "og/zombie-5.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Groan",
+    0.67
+   ],
+   [
+    "Grunt",
+    0.33
+   ],
+   [
+    "Speech",
+    0.11
+   ],
+   [
+    "Sigh",
+    0.11
+   ]
+  ]
+ },
+ "rb:air_01": {
+  "file": "rb/air_01.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Hiss",
+    0.85
+   ],
+   [
+    "Steam",
+    0.8
+   ],
+   [
+    "Water",
+    0.59
+   ],
+   [
+    "Breathing",
+    0.41
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:bang_09": {
+  "file": "rb/bang_09.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Thump, thud",
+    0.5
+   ],
+   [
+    "Arrow",
+    0.41
+   ],
+   [
+    "Door",
+    0.15
+   ],
+   [
+    "Slam",
+    0.15
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:bell_03": {
+  "file": "rb/bell_03.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Bicycle bell",
+    1.0
+   ],
+   [
+    "Bell",
+    0.15
+   ],
+   [
+    "Bicycle",
+    0.01
+   ],
+   [
+    "Ding",
+    0.01
+   ]
+  ]
+ },
+ "rb:breaking_01": {
+  "file": "rb/breaking_01.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Crumpling, crinkling",
+    0.59
+   ],
+   [
+    "Tearing",
+    0.26
+   ],
+   [
+    "Inside, small room",
+    0.15
+   ],
+   [
+    "Crunch",
+    0.08
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:breaking_02": {
+  "file": "rb/breaking_02.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Crack",
+    0.59
+   ],
+   [
+    "Crushing",
+    0.41
+   ],
+   [
+    "Breaking",
+    0.33
+   ],
+   [
+    "Tearing",
+    0.26
+   ]
+  ]
+ },
+ "rb:bubble_02": {
+  "file": "rb/bubble_02.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Plop",
+    0.92
+   ],
+   [
+    "Drip",
+    0.15
+   ],
+   [
+    "Sound effect",
+    0.15
+   ],
+   [
+    "Silence",
+    0.08
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:chain_01": {
+  "file": "rb/chain_01.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Rattle (instrument)",
+    0.67
+   ],
+   [
+    "Maraca",
+    0.5
+   ],
+   [
+    "Snake",
+    0.26
+   ],
+   [
+    "Rattle",
+    0.2
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:creature_hurt_01": {
+  "file": "rb/creature_hurt_01.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Cough",
+    0.5
+   ],
+   [
+    "Throat clearing",
+    0.33
+   ],
+   [
+    "Grunt",
+    0.2
+   ],
+   [
+    "Sigh",
+    0.15
+   ]
+  ]
+ },
+ "rb:creature_misc_05": {
+  "file": "rb/creature_misc_05.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Whack, thwack",
+    0.5
+   ],
+   [
+    "Door",
+    0.5
+   ],
+   [
+    "Bouncing",
+    0.41
+   ],
+   [
+    "Breaking",
+    0.41
+   ]
+  ]
+ },
+ "rb:creature_monster_03": {
+  "file": "rb/creature_monster_03.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Whoosh, swoosh, swish",
+    0.5
+   ],
+   [
+    "Arrow",
+    0.5
+   ],
+   [
+    "Sound effect",
+    0.33
+   ],
+   [
+    "Burst, pop",
+    0.04
+   ]
+  ]
+ },
+ "rb:dishes_01": {
+  "file": "rb/dishes_01.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Cutlery, silverware",
+    0.5
+   ],
+   [
+    "Dishes, pots, and pans",
+    0.5
+   ],
+   [
+    "Glass",
+    0.41
+   ],
+   [
+    "Chink, clink",
+    0.26
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:dishes_04": {
+  "file": "rb/dishes_04.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Glass",
+    0.8
+   ],
+   [
+    "Chink, clink",
+    0.59
+   ],
+   [
+    "Cutlery, silverware",
+    0.41
+   ],
+   [
+    "Dishes, pots, and pans",
+    0.41
+   ]
+  ]
+ },
+ "rb:door_03": {
+  "file": "rb/door_03.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Door",
+    0.5
+   ],
+   [
+    "Knock",
+    0.5
+   ],
+   [
+    "Thunk",
+    0.33
+   ],
+   [
+    "Slam",
+    0.33
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:door_close_02": {
+  "file": "rb/door_close_02.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Breaking",
+    0.74
+   ],
+   [
+    "Glass",
+    0.74
+   ],
+   [
+    "Shatter",
+    0.74
+   ],
+   [
+    "Smash, crash",
+    0.26
+   ]
+  ]
+ },
+ "rb:door_close_03": {
+  "file": "rb/door_close_03.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Knock",
+    0.74
+   ],
+   [
+    "Door",
+    0.5
+   ],
+   [
+    "Thunk",
+    0.41
+   ],
+   [
+    "Thump, thud",
+    0.2
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:door_close_04": {
+  "file": "rb/door_close_04.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Knock",
+    0.74
+   ],
+   [
+    "Door",
+    0.67
+   ],
+   [
+    "Sliding door",
+    0.33
+   ],
+   [
+    "Whack, thwack",
+    0.33
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:door_open_01": {
+  "file": "rb/door_open_01.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Hands",
+    0.33
+   ],
+   [
+    "Slap, smack",
+    0.33
+   ],
+   [
+    "Whack, thwack",
+    0.11
+   ],
+   [
+    "Bouncing",
+    0.08
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:explosion": {
+  "file": "rb/explosion.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Knock",
+    0.85
+   ],
+   [
+    "Door",
+    0.67
+   ],
+   [
+    "Tap",
+    0.11
+   ],
+   [
+    "Sound effect",
+    0.06
+   ]
+  ]
+ },
+ "rb:falling_04": {
+  "file": "rb/falling_04.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Typewriter",
+    0.67
+   ],
+   [
+    "Typing",
+    0.41
+   ],
+   [
+    "Blender",
+    0.2
+   ],
+   [
+    "Coin (dropping)",
+    0.08
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:falling_07": {
+  "file": "rb/falling_07.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Glass",
+    0.94
+   ],
+   [
+    "Chink, clink",
+    0.74
+   ],
+   [
+    "Shatter",
+    0.03
+   ],
+   [
+    "Breaking",
+    0.01
+   ]
+  ]
+ },
+ "rb:fw_02": {
+  "file": "rb/fw_02.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Crushing",
+    0.67
+   ],
+   [
+    "Crack",
+    0.59
+   ],
+   [
+    "Scrape",
+    0.41
+   ],
+   [
+    "Creak",
+    0.26
+   ]
+  ]
+ },
+ "rb:fw_04": {
+  "file": "rb/fw_04.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Explosion",
+    0.98
+   ],
+   [
+    "Fireworks",
+    0.98
+   ],
+   [
+    "Firecracker",
+    0.59
+   ],
+   [
+    "Crackle",
+    0.11
+   ]
+  ]
+ },
+ "rb:fw_05": {
+  "file": "rb/fw_05.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Explosion",
+    0.97
+   ],
+   [
+    "Fireworks",
+    0.97
+   ],
+   [
+    "Firecracker",
+    0.33
+   ],
+   [
+    "Outside, rural or natural",
+    0.02
+   ]
+  ]
+ },
+ "rb:glass_05": {
+  "file": "rb/glass_05.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Glass",
+    0.92
+   ],
+   [
+    "Chink, clink",
+    0.8
+   ],
+   [
+    "Ping",
+    0.5
+   ],
+   [
+    "Ding",
+    0.2
+   ]
+  ]
+ },
+ "rb:glass_breaking_01": {
+  "file": "rb/glass_breaking_01.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Whip",
+    0.41
+   ],
+   [
+    "Slap, smack",
+    0.2
+   ],
+   [
+    "Whack, thwack",
+    0.2
+   ],
+   [
+    "Gunshot, gunfire",
+    0.2
+   ]
+  ]
+ },
+ "rb:glass_falling_04": {
+  "file": "rb/glass_falling_04.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Breaking",
+    0.8
+   ],
+   [
+    "Glass",
+    0.8
+   ],
+   [
+    "Shatter",
+    0.8
+   ],
+   [
+    "Chink, clink",
+    0.5
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:hammer_02": {
+  "file": "rb/hammer_02.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Slap, smack",
+    0.5
+   ],
+   [
+    "Hands",
+    0.41
+   ],
+   [
+    "Whack, thwack",
+    0.15
+   ],
+   [
+    "Whip",
+    0.15
+   ]
+  ]
+ },
+ "rb:hit_01": {
+  "file": "rb/hit_01.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Hands",
+    0.59
+   ],
+   [
+    "Slap, smack",
+    0.59
+   ],
+   [
+    "Whack, thwack",
+    0.15
+   ],
+   [
+    "Whip",
+    0.15
+   ]
+  ]
+ },
+ "rb:hit_02": {
+  "file": "rb/hit_02.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Hands",
+    0.85
+   ],
+   [
+    "Finger snapping",
+    0.67
+   ],
+   [
+    "Slap, smack",
+    0.67
+   ],
+   [
+    "Clapping",
+    0.08
+   ]
+  ]
+ },
+ "rb:hit_03": {
+  "file": "rb/hit_03.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Knock",
+    0.67
+   ],
+   [
+    "Door",
+    0.59
+   ],
+   [
+    "Sliding door",
+    0.41
+   ],
+   [
+    "Thunk",
+    0.26
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:hit_07": {
+  "file": "rb/hit_07.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Knock",
+    0.59
+   ],
+   [
+    "Door",
+    0.5
+   ],
+   [
+    "Creak",
+    0.41
+   ],
+   [
+    "Sliding door",
+    0.41
+   ]
+  ]
+ },
+ "rb:item_stone_01": {
+  "file": "rb/item_stone_01.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Crushing",
+    0.8
+   ],
+   [
+    "Crack",
+    0.8
+   ],
+   [
+    "Creak",
+    0.59
+   ],
+   [
+    "Scrape",
+    0.59
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:lock_02": {
+  "file": "rb/lock_02.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Coin (dropping)",
+    0.26
+   ],
+   [
+    "Breaking",
+    0.2
+   ],
+   [
+    "Chink, clink",
+    0.2
+   ],
+   [
+    "Crack",
+    0.2
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:loop_ambient_01": {
+  "file": "rb/loop_ambient_01.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Hiss",
+    0.59
+   ],
+   [
+    "Steam",
+    0.59
+   ],
+   [
+    "Rail transport",
+    0.41
+   ],
+   [
+    "Train",
+    0.41
+   ]
+  ]
+ },
+ "rb:loop_ambient_04": {
+  "file": "rb/loop_ambient_04.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Rail transport",
+    0.74
+   ],
+   [
+    "Subway, metro, underground",
+    0.67
+   ],
+   [
+    "Train",
+    0.67
+   ],
+   [
+    "Vehicle",
+    0.41
+   ]
+  ]
+ },
+ "rb:loop_bubbles_1": {
+  "file": "rb/loop_bubbles_1.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Liquid",
+    0.59
+   ],
+   [
+    "Drip",
+    0.59
+   ],
+   [
+    "Gurgling",
+    0.59
+   ],
+   [
+    "Water",
+    0.41
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:loop_machine_04": {
+  "file": "rb/loop_machine_04.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Jackhammer",
+    0.59
+   ],
+   [
+    "Aircraft",
+    0.5
+   ],
+   [
+    "Propeller, airscrew",
+    0.41
+   ],
+   [
+    "Vehicle",
+    0.41
+   ]
+  ]
+ },
+ "rb:loop_rain": {
+  "file": "rb/loop_rain.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Water",
+    0.94
+   ],
+   [
+    "Rain",
+    0.92
+   ],
+   [
+    "Rain on surface",
+    0.74
+   ],
+   [
+    "Raindrop",
+    0.59
+   ]
+  ]
+ },
+ "rb:machine_04": {
+  "file": "rb/machine_04.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Tools",
+    0.67
+   ],
+   [
+    "Drill",
+    0.59
+   ],
+   [
+    "Power tool",
+    0.59
+   ],
+   [
+    "Dental drill, dentist's drill",
+    0.26
+   ]
+  ]
+ },
+ "rb:machine_05": {
+  "file": "rb/machine_05.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Tools",
+    0.74
+   ],
+   [
+    "Power tool",
+    0.5
+   ],
+   [
+    "Drill",
+    0.5
+   ],
+   [
+    "Inside, small room",
+    0.06
+   ]
+  ]
+ },
+ "rb:machine_10": {
+  "file": "rb/machine_10.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Tools",
+    0.85
+   ],
+   [
+    "Power tool",
+    0.59
+   ],
+   [
+    "Drill",
+    0.41
+   ],
+   [
+    "Wood",
+    0.15
+   ]
+  ]
+ },
+ "rb:metal_05": {
+  "file": "rb/metal_05.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Chink, clink",
+    0.59
+   ],
+   [
+    "Ding",
+    0.5
+   ],
+   [
+    "Glass",
+    0.5
+   ],
+   [
+    "Clang",
+    0.5
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:metal_07": {
+  "file": "rb/metal_07.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Door",
+    0.41
+   ],
+   [
+    "Thunk",
+    0.33
+   ],
+   [
+    "Knock",
+    0.33
+   ],
+   [
+    "Thump, thud",
+    0.2
+   ]
+  ]
+ },
+ "rb:metal_12": {
+  "file": "rb/metal_12.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Door",
+    0.41
+   ],
+   [
+    "Sliding door",
+    0.33
+   ],
+   [
+    "Drawer open or close",
+    0.26
+   ],
+   [
+    "Cupboard open or close",
+    0.15
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:metal_falling_04": {
+  "file": "rb/metal_falling_04.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Glass",
+    0.8
+   ],
+   [
+    "Chink, clink",
+    0.67
+   ],
+   [
+    "Shatter",
+    0.26
+   ],
+   [
+    "Breaking",
+    0.2
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:metal_falling_05": {
+  "file": "rb/metal_falling_05.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Glass",
+    0.89
+   ],
+   [
+    "Chink, clink",
+    0.67
+   ],
+   [
+    "Shatter",
+    0.33
+   ],
+   [
+    "Breaking",
+    0.26
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:metal_sheet_03": {
+  "file": "rb/metal_sheet_03.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Sneeze",
+    0.15
+   ],
+   [
+    "Tools",
+    0.08
+   ],
+   [
+    "Inside, small room",
+    0.08
+   ],
+   [
+    "Zipper (clothing)",
+    0.08
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:metal_slam_01": {
+  "file": "rb/metal_slam_01.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Splinter",
+    0.67
+   ],
+   [
+    "Breaking",
+    0.59
+   ],
+   [
+    "Shatter",
+    0.59
+   ],
+   [
+    "Crushing",
+    0.5
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:misc_30": {
+  "file": "rb/misc_30.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Hands",
+    0.67
+   ],
+   [
+    "Finger snapping",
+    0.59
+   ],
+   [
+    "Slap, smack",
+    0.33
+   ],
+   [
+    "Bouncing",
+    0.2
+   ]
+  ]
+ },
+ "rb:misc_34": {
+  "file": "rb/misc_34.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Tearing",
+    0.5
+   ],
+   [
+    "Scissors",
+    0.26
+   ],
+   [
+    "Inside, small room",
+    0.26
+   ],
+   [
+    "Crumpling, crinkling",
+    0.2
+   ]
+  ]
+ },
+ "rb:misc_35": {
+  "file": "rb/misc_35.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Tearing",
+    0.5
+   ],
+   [
+    "Scrape",
+    0.41
+   ],
+   [
+    "Crack",
+    0.41
+   ],
+   [
+    "Sound effect",
+    0.26
+   ]
+  ]
+ },
+ "rb:mud_01": {
+  "file": "rb/mud_01.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Camera",
+    0.74
+   ],
+   [
+    "Single-lens reflex camera",
+    0.67
+   ],
+   [
+    "Mechanisms",
+    0.26
+   ],
+   [
+    "Scissors",
+    0.26
+   ]
+  ]
+ },
+ "rb:mud_05": {
+  "file": "rb/mud_05.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Whack, thwack",
+    0.41
+   ],
+   [
+    "Crack",
+    0.26
+   ],
+   [
+    "Sound effect",
+    0.26
+   ],
+   [
+    "Scrape",
+    0.15
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:mud_18": {
+  "file": "rb/mud_18.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Plop",
+    0.59
+   ],
+   [
+    "Sigh",
+    0.15
+   ],
+   [
+    "Sound effect",
+    0.15
+   ],
+   [
+    "Music",
+    0.08
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:mud_19": {
+  "file": "rb/mud_19.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Crunch",
+    0.41
+   ],
+   [
+    "Tearing",
+    0.33
+   ],
+   [
+    "Crack",
+    0.33
+   ],
+   [
+    "Scrape",
+    0.33
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:other_03": {
+  "file": "rb/other_03.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Bouncing",
+    0.5
+   ],
+   [
+    "Chopping (food)",
+    0.41
+   ],
+   [
+    "Wood",
+    0.33
+   ],
+   [
+    "Chop",
+    0.33
+   ]
+  ]
+ },
+ "rb:pump_02": {
+  "file": "rb/pump_02.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Whistle",
+    0.85
+   ],
+   [
+    "Steam whistle",
+    0.85
+   ],
+   [
+    "Steam",
+    0.67
+   ],
+   [
+    "Hiss",
+    0.59
+   ]
+  ]
+ },
+ "rb:rain": {
+  "file": "rb/rain.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Rain",
+    0.59
+   ],
+   [
+    "Rain on surface",
+    0.5
+   ],
+   [
+    "Fire",
+    0.33
+   ],
+   [
+    "Raindrop",
+    0.33
+   ]
+  ]
+ },
+ "rb:rock_breaking_01": {
+  "file": "rb/rock_breaking_01.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Breaking",
+    0.74
+   ],
+   [
+    "Glass",
+    0.74
+   ],
+   [
+    "Shatter",
+    0.67
+   ],
+   [
+    "Smash, crash",
+    0.2
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:rock_falling_03": {
+  "file": "rb/rock_falling_03.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Crack",
+    0.5
+   ],
+   [
+    "Crumpling, crinkling",
+    0.5
+   ],
+   [
+    "Crunch",
+    0.41
+   ],
+   [
+    "Tearing",
+    0.33
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:rock_falling_04": {
+  "file": "rb/rock_falling_04.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Crack",
+    0.33
+   ],
+   [
+    "Sound effect",
+    0.2
+   ],
+   [
+    "Breaking",
+    0.15
+   ],
+   [
+    "Tearing",
+    0.15
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:rock_falling_05": {
+  "file": "rb/rock_falling_05.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Breaking",
+    0.67
+   ],
+   [
+    "Shatter",
+    0.67
+   ],
+   [
+    "Glass",
+    0.67
+   ],
+   [
+    "Chink, clink",
+    0.33
+   ]
+  ]
+ },
+ "rb:rock_falling_06": {
+  "file": "rb/rock_falling_06.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Crack",
+    0.5
+   ],
+   [
+    "Breaking",
+    0.33
+   ],
+   [
+    "Sound effect",
+    0.33
+   ],
+   [
+    "Tearing",
+    0.2
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:rock_falling_09": {
+  "file": "rb/rock_falling_09.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Crushing",
+    0.74
+   ],
+   [
+    "Crack",
+    0.74
+   ],
+   [
+    "Breaking",
+    0.5
+   ],
+   [
+    "Tearing",
+    0.26
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:rolling": {
+  "file": "rb/rolling.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Music",
+    0.04
+   ],
+   [
+    "Speech",
+    0.03
+   ],
+   [
+    "Vehicle",
+    0.02
+   ],
+   [
+    "Glass",
+    0.02
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:saw": {
+  "file": "rb/saw.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Rub",
+    0.96
+   ],
+   [
+    "Filing (rasp)",
+    0.94
+   ],
+   [
+    "Tools",
+    0.89
+   ],
+   [
+    "Wood",
+    0.74
+   ]
+  ]
+ },
+ "rb:slam_04": {
+  "file": "rb/slam_04.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Breaking",
+    0.2
+   ],
+   [
+    "Whack, thwack",
+    0.2
+   ],
+   [
+    "Shatter",
+    0.15
+   ],
+   [
+    "Glass",
+    0.15
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:slime_01": {
+  "file": "rb/slime_01.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Chewing, mastication",
+    0.5
+   ],
+   [
+    "Crunch",
+    0.33
+   ],
+   [
+    "Liquid",
+    0.26
+   ],
+   [
+    "Drip",
+    0.2
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:slime_16": {
+  "file": "rb/slime_16.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Gargling",
+    0.67
+   ],
+   [
+    "Drip",
+    0.2
+   ],
+   [
+    "Gurgling",
+    0.15
+   ],
+   [
+    "Bathtub (filling or washing)",
+    0.11
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:spell_01": {
+  "file": "rb/spell_01.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Sneeze",
+    0.67
+   ],
+   [
+    "Zipper (clothing)",
+    0.33
+   ],
+   [
+    "Gasp",
+    0.08
+   ],
+   [
+    "Groan",
+    0.08
+   ]
+  ]
+ },
+ "rb:spell_02": {
+  "file": "rb/spell_02.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Sneeze",
+    0.67
+   ],
+   [
+    "Gasp",
+    0.2
+   ],
+   [
+    "Sigh",
+    0.11
+   ],
+   [
+    "Breathing",
+    0.08
+   ]
+  ]
+ },
+ "rb:splash_11": {
+  "file": "rb/splash_11.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Liquid",
+    0.33
+   ],
+   [
+    "Water",
+    0.33
+   ],
+   [
+    "Trickle, dribble",
+    0.26
+   ],
+   [
+    "Pour",
+    0.26
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:splash_12": {
+  "file": "rb/splash_12.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Liquid",
+    0.41
+   ],
+   [
+    "Drip",
+    0.26
+   ],
+   [
+    "Water",
+    0.26
+   ],
+   [
+    "Water tap, faucet",
+    0.11
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:splash_14": {
+  "file": "rb/splash_14.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Splash, splatter",
+    0.26
+   ],
+   [
+    "Slosh",
+    0.26
+   ],
+   [
+    "Liquid",
+    0.2
+   ],
+   [
+    "Water",
+    0.15
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:stones_02": {
+  "file": "rb/stones_02.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Crack",
+    0.59
+   ],
+   [
+    "Crumpling, crinkling",
+    0.41
+   ],
+   [
+    "Tearing",
+    0.41
+   ],
+   [
+    "Crunch",
+    0.41
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:stones_03": {
+  "file": "rb/stones_03.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Crack",
+    0.67
+   ],
+   [
+    "Crushing",
+    0.5
+   ],
+   [
+    "Scrape",
+    0.33
+   ],
+   [
+    "Breaking",
+    0.33
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:stones_04": {
+  "file": "rb/stones_04.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Crack",
+    0.41
+   ],
+   [
+    "Scrape",
+    0.33
+   ],
+   [
+    "Scissors",
+    0.33
+   ],
+   [
+    "Crushing",
+    0.26
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:switch_01": {
+  "file": "rb/switch_01.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Ding",
+    0.11
+   ],
+   [
+    "Tick",
+    0.11
+   ],
+   [
+    "Sound effect",
+    0.11
+   ],
+   [
+    "Coin (dropping)",
+    0.08
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:switch_02": {
+  "file": "rb/switch_02.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Coin (dropping)",
+    0.2
+   ],
+   [
+    "Crack",
+    0.15
+   ],
+   [
+    "Camera",
+    0.15
+   ],
+   [
+    "Single-lens reflex camera",
+    0.15
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:thunder_01": {
+  "file": "rb/thunder_01.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Thunderstorm",
+    0.98
+   ],
+   [
+    "Thunder",
+    0.94
+   ],
+   [
+    "Heart sounds, heartbeat",
+    0.41
+   ],
+   [
+    "Heart murmur",
+    0.2
+   ]
+  ]
+ },
+ "rb:toilet_01": {
+  "file": "rb/toilet_01.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Toilet flush",
+    1.0
+   ],
+   [
+    "Silence",
+    0.74
+   ],
+   [
+    "Water tap, faucet",
+    0.67
+   ],
+   [
+    "Water",
+    0.59
+   ]
+  ]
+ },
+ "rb:tools_04": {
+  "file": "rb/tools_04.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Coin (dropping)",
+    0.67
+   ],
+   [
+    "Rattle",
+    0.2
+   ],
+   [
+    "Snake",
+    0.2
+   ],
+   [
+    "Rattle (instrument)",
+    0.15
+   ]
+  ]
+ },
+ "rb:tools_07": {
+  "file": "rb/tools_07.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Glass",
+    0.92
+   ],
+   [
+    "Shatter",
+    0.8
+   ],
+   [
+    "Chink, clink",
+    0.74
+   ],
+   [
+    "Breaking",
+    0.5
+   ]
+  ]
+ },
+ "rb:tools_11": {
+  "file": "rb/tools_11.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Coin (dropping)",
+    0.59
+   ],
+   [
+    "Breaking",
+    0.33
+   ],
+   [
+    "Crack",
+    0.26
+   ],
+   [
+    "Crushing",
+    0.2
+   ]
+  ]
+ },
+ "rb:tools_12": {
+  "file": "rb/tools_12.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Coin (dropping)",
+    0.74
+   ],
+   [
+    "Glass",
+    0.33
+   ],
+   [
+    "Chink, clink",
+    0.26
+   ],
+   [
+    "Breaking",
+    0.26
+   ]
+  ]
+ },
+ "rb:wood_cracking_03": {
+  "file": "rb/wood_cracking_03.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Crack",
+    0.59
+   ],
+   [
+    "Tearing",
+    0.33
+   ],
+   [
+    "Scrape",
+    0.26
+   ],
+   [
+    "Crunch",
+    0.26
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "rb:wood_slam_04": {
+  "file": "rb/wood_slam_04.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Knock",
+    0.5
+   ],
+   [
+    "Thunk",
+    0.41
+   ],
+   [
+    "Door",
+    0.41
+   ],
+   [
+    "Thump, thud",
+    0.26
+   ]
+  ],
+  "used_in": [
+   "tunnel machine"
+  ]
+ },
+ "x:goat_kinoton": {
+  "file": "x/goat_kinoton.ogg",
+  "what": "Single Goat Bleating 2x: one goat, close, two bleats",
+  "by": "Kinoton",
+  "licence": "CC0 1.0",
+  "url": "https://freesound.org/people/Kinoton/sounds/581240/",
+  "used_in": [
+   "tunnel machine"
+  ]
+ }
+}

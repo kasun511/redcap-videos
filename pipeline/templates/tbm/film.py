@@ -1,7 +1,7 @@
 # film.py : frame(t) for the whole film, contact sheets
 import sys, time
 from sc1 import *
-import sc1
+import sc1, kit
 F = list(F1)
 import importlib.util as _iu
 if _iu.find_spec("sc2"): import sc2; F += sc2.F2; sc1.SC0.update(sc2.SC2)
@@ -12,8 +12,9 @@ def scene_at(t):
     for s in ST:
         if t >= s[0] - 1e-6: c = s
     return c
+def slen(k): v = [s[0] for s in ST] + [END]; i = [s[1] for s in ST].index(k); return v[i + 1] - v[i]
 def raw(t):
-    a, k, f = scene_at(t); S = Scene(); r = f(S, t, t - a); im = draw(S, r["e"], r["a"], fov=r["f"], **{**dict(sh=6.8, sc=(0, 2.6, 0)), **r.get("kw", {})}); return im, r.get("fx", {}), k
+    a, k, f = scene_at(t); kit.SLEN = slen(k); S = Scene(); r = f(S, t, t - a); im = draw(S, r["e"], r["a"], fov=r["f"], **{**dict(sh=6.8, sc=(0, 2.6, 0)), **r.get("kw", {})}); return im, r.get("fx", {}), k
 def post(im, fx, t):
     fl = fx.get("flash", 0)
     if fx.get("sepia", 0) > 0:

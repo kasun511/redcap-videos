@@ -26,8 +26,10 @@ def bounce(x):  # falls from 1 to 0 with two bounces
     u = (x - .8) / .2; return .04 * 4 * u * (1 - u)
 lerp = lambda a, b, t: a + (b - a) * t
 V3 = lambda *a: np.array(a, float)
+SLEN = 0.0                                              # length of the scene that is drawn now (film.py sets it)
 def cam(t, K):
-    """K = [(time, eye, at, fov)], smooth path"""
+    """K = [(time, eye, at, fov)], smooth path; the last key moves out to the end of the scene, so the camera never stands still"""
+    if SLEN - K[-1][0] > .02: K = list(K[:-1]) + [(SLEN,) + tuple(K[-1][1:])]
     if t <= K[0][0]: k = K[0]; return k[1], k[2], k[3]
     if t >= K[-1][0]: k = K[-1]; return k[1], k[2], k[3]
     F = [np.r_[k[1], k[2], k[3]].astype(float) for k in K]; i = max(j for j in range(len(K) - 1) if K[j][0] <= t); u = (t - K[i][0]) / (K[i + 1][0] - K[i][0])
@@ -119,15 +121,24 @@ def cards():
             if WW[i]["line"] == ln and [x["w"] for x in WW[i:i + len(a)]] == a:
                 for k, x in enumerate(b): WW[i + k]["w"] = x
                 break
-    C = []; cur = []; gl = None
-    def flush():
-        nonlocal cur
-        if cur: C.append(dict(words=[x["w"] for x in cur if x["w"]], t=cur[0]["t"], line=cur[0]["line"], last=cur[-1]["t"])); cur = []
-    for i, d in enumerate(WW):
-        txt = " ".join(x["w"] for x in cur if x["w"]); nxt = (txt + " " + d["w"]).strip()
-        if cur and (cur[-1]["line"] != d["line"] or (cur[-1]["w"] and cur[-1]["w"][-1] in ".,?") or len(nxt) > 15 or len([x for x in cur if x["w"]]) >= 3): flush()
-        cur.append(d)
-    flush()
+    PH = []                                                 # phrases: the words between two marks (. , ? !) of one line
+    for d in WW:
+        if not PH or PH[-1][-1]["line"] != d["line"] or (PH[-1][-1]["w"] and PH[-1][-1]["w"][-1] in ".,?!"): PH.append([])
+        PH[-1].append(d)
+    i = 0
+    while i < len(PH) - 1:                                  # a very short phrase ("Oh,") goes with the next one
+        if PH[i + 1][0]["t"] - PH[i][0]["t"] < .35 and PH[i][0]["line"] == PH[i + 1][0]["line"]: PH[i:i + 2] = [PH[i] + PH[i + 1]]
+        else: i += 1
+    WEAK = {"a", "the", "and", "of", "to", "with", "in", "for", "is", "its", "it's", "from", "that", "against", "an", "as", "but"}; KK = {nw(q) for q in KEY}; C = []
+    for p in PH:
+        n = len(p); txt = lambda i, j: " ".join(x["w"].strip(".,?") for x in p[i:j] if x["w"]); best = [(0.0, [])] + [None] * n
+        for j in range(1, n + 1):
+            for i in range(max(0, j - 4), j):
+                q = [x for x in p[i:j] if x["w"]]; T_ = txt(i, j)
+                if best[i] is None or (len(T_) > 15 and len(q) > 1) or (len(q) > 3 and len(T_) > 14): continue
+                c = 1 + (.9 if len(q) == 1 and n > 1 and nw(q[0]["w"]) not in KK else 0) + (.3 if j < n and nw(p[j - 1]["w"]) in {nw(z) for z in WEAK} else 0) + (.6 if j < n and nw(p[j - 1]['w']) in ('7', '6', '1000') else 0) + .02 * abs(len(T_) - 11) + (.8 if not q else 0); c += best[i][0]
+                if best[j] is None or c < best[j][0]: best[j] = (c, best[i][1] + [(i, j)])
+        for i, j in best[n][1]: q = p[i:j]; C.append(dict(words=[x["w"] for x in q if x["w"]], t=q[0]["t"], line=q[0]["line"], last=q[-1]["t"]))
     for i, c in enumerate(C):
         nx = C[i + 1]["t"] if i + 1 < len(C) else DUR; c["end"] = min(nx, c["last"] + 1.15)
     C[0]["t"] = 0.0; return C

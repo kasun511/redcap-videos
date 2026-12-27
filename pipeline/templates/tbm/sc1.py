@@ -1,5 +1,5 @@
 # sc1.py : from the grave to the elephants (lines 0 to 5)
-from props import *
+from props import *; import kit
 SC0 = {"0a": 0.0, "0b": w(0, "on") - .10, "1a": 3.42, "1b": w(1, "trains") - .06, "1c": w(1, "but") - .08, "1d": w(1, "lets") - .10, "2a": w(2, "start") - .10, "2b": w(2, "until") - .06, "3a": w(3, "so") - .05, "3b": w(3, "that") - .06, "3c": w(3, "a", 2) - .06, "4a": w(4, "now") - .08, "4b": w(4, "so") - .06, "4c": w(4, "with") - .04, "5a": w(5, "teeth") - .10, "5b": w(5, "steel") - .07, "5c": w(5, "the") - .12, "5d": w(5, "each") - .08, "5e": w(5, "until") - .06}
 t0 = lambda k: SC0[k]
 def sunny(**k): return dict(**k)
@@ -117,7 +117,7 @@ def dig(S, X, t, ph, mood="happy", y=-1.70, **q):
     B = T(X - 1.62, y, -.62) @ RY(PI / 2 - .55) @ g3S(K); st = sm(ph, 0, .22) * (1 - sm(ph, .42, .66)); th = sm(ph, .42, .66) * (1 - sm(ph, .84, 1.0)); r0 = (V3(.35, 1.9, 1.05), V3(-.25, 2.5, -1.35)); r1 = (V3(.45, 1.75, 2.35), V3(-.10, 2.35, -.15)); r2 = (V3(1.3, 3.5, .3), V3(-.75, 2.3, .65)); a = r0[0] + (r1[0] - r0[0]) * st + (r2[0] - r0[0]) * th; b = r0[1] + (r1[1] - r0[1]) * st + (r2[1] - r0[1]) * th; d = b - a; Wd.R.draw(S, M=B, t=t, mood=mood, hands=[a + d * .42, a + d * .80], lean=.10 + .20 * st - .16 * th, look=(.15 * th, .06), crouch=.12 + .06 * st, twist=.35 * th, **q); shov(S, a, b, B)
     return B
 def s2a(S, t, lt):
-    X = .6 + .85 * lt; smalltun(S, X, t); P = .60; n = int(lt / P); ph = (lt / P) % 1; dig(S, X, t, ph, "joy")
+    X = .6 + .85 * 1.85 * lt / max(1.85, kit.SLEN); smalltun(S, X, t); P = .60; n = int(lt / P); ph = (lt / P) % 1; dig(S, X, t, ph, "joy")
     for i in range(max(0, n - 2), n + 1): u = lt - (i * P + .56 * P); clods(S, u, (X - 1.5, .1, -.2), 9, 4.6, (-1, .95, .35), .30, 9, .17, i + 7, .9, -1.55)
     for i in range(int(6 + lt * 9)): x = X - 3.0 - (i % 7) * .32 - .1 * math.sin(i); S.add(Wd.B.clods[i % 5], T(x, -1.58 + .13 * (i // 7) * (1 - abs((i % 7) - 3) / 4.5), -.5 - .25 * math.sin(i * 2.1)) @ RY(i) @ g3S(.22), flags=1, obj=2151)
     S.add(L["lantern"], T(X - 3.6 - .3, -1.72, -1.0) @ g3S(.9), obj=2160); gx = X - 1.3 + .25 * math.sin(t * 1.3); goat().draw(S, T(gx, HY, -.62) @ RY(1.15) @ g3S(.72), t, look=.1, nod=.45 + .10 * math.sin(t * 9), legs=[.1 * math.sin(t * 4), -.1 * math.sin(t * 4), 0, 0])
@@ -284,5 +284,7 @@ def s5e(S, t, lt):  # the rock between two discs pops off
     if not hasattr(Wd, "chip"): X_ = np.linspace(-1.9, 1.9, 13); Wd.chip = up(hull([(x, 0, z) for x in X_ for z in (-1.4, 1.15)] + [(x, -float(D(np.array([x]))[0]), z) for x in X_ for z in (-1.4, 1.15)]).mt("rock"), 25)
     if u > 0:
         p = V3(.5 * u, 15.0 * u - 3.0 * u * u, 1.2 + 1.6 * u); S.add(Wd.chip, T(*p) @ RX(-u * 6) @ RZ(u * 2.6), obj=2286); clods(S, u, (0, -.3, 1.2), 18, 7, (0, 1, .7), .7, 12, .22, 4, 1.0, meshes=Wd.B.rocks); puffs(S, (0, -.2, 1.3), u, 12, .36, 2.4, .6, .7, "dustg", 7, (0, 1, .6)); stars(S, (0, .4, 1.6), u, 9, 2.4, .26, .5, 8)
+    um = u - .66
+    if um > 0: g = outc(um / .24); mole(S, T(0, -3.25 + 1.95 * g + .10 * bump(um, .24, .16), .25) @ RY(.12 * math.sin(t * 5)) @ g3S(1.12), t, look=(.10 * math.sin(t * 6), -.30), wave=0.0); clods(S, um, (0, -.75, .9), 12, 3.6, (0, 1, .7), .9, 9, .15, 12, .8, meshes=Wd.B.rocks)
     e, a, f = cam(lt, [(0, (1.7, 3.4, 13.5), (0, 1.3, 0), 41), (p_, (1.0, 2.9, 11.2), (0, 1.05, 0), 40), (1.8, (.6, 3.3, 12.0), (0, 1.5, 0), 41)]); e, a = shake(e, a, lt, p_, .30, .45); return dict(e=e, a=a, f=f, kw=dict(sh=8, sc=(0, 1.5, 0)))
 F1 = [("0a", s0a), ("0b", s0b), ("1a", s1a), ("1b", s1b), ("1c", s1c), ("1d", s1d), ("2a", s2a), ("2b", s2b), ("3a", s3a), ("3b", s3b), ("3c", s3c), ("4a", s4a), ("4b", s4b), ("4c", s4c), ("5a", s5a), ("5b", s5b), ("5c", s5c), ("5d", s5d), ("5e", s5e)]

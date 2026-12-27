@@ -45,6 +45,9 @@
     "Rub",
     0.41
    ]
+  ],
+  "used_in": [
+   "car engine"
   ]
  },
  "bb:Bounce Up and Down": {
@@ -98,7 +101,8 @@
    ]
   ],
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "bb:Click Button 3": {
@@ -315,6 +319,9 @@
     "Rattle",
     0.41
    ]
+  ],
+  "used_in": [
+   "car engine"
   ]
  },
  "bb:Plop - Sputter 1": {
@@ -461,7 +468,8 @@
    ]
   ],
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "bb:Ratchet Harsh 2": {
@@ -510,6 +518,9 @@
     "Mechanisms",
     0.15
    ]
+  ],
+  "used_in": [
+   "car engine"
   ]
  },
  "bb:Ratchet Muted 5": {
@@ -536,7 +547,8 @@
    ]
   ],
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "bb:Refridgerator": {
@@ -737,7 +749,8 @@
   "by": "see THIRD_PARTY_NOTICES.md of that package",
   "licence": "CC0 1.0",
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "d:percussion/38": {
@@ -746,7 +759,8 @@
   "by": "see THIRD_PARTY_NOTICES.md of that package",
   "licence": "CC0 1.0",
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "d:percussion/76": {
@@ -755,7 +769,8 @@
   "by": "see THIRD_PARTY_NOTICES.md of that package",
   "licence": "CC0 1.0",
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "d:percussion/82": {
@@ -764,7 +779,8 @@
   "by": "see THIRD_PARTY_NOTICES.md of that package",
   "licence": "CC0 1.0",
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "esc:1-103995-A": {
@@ -1046,6 +1062,9 @@
     "Typing",
     0.26
    ]
+  ],
+  "used_in": [
+   "car engine"
   ]
  },
  "esc:1-18631-A": {
@@ -1174,6 +1193,9 @@
     "Snort",
     0.5
    ]
+  ],
+  "used_in": [
+   "car engine"
   ]
  },
  "esc:1-32373-A": {
@@ -1224,6 +1246,9 @@
     "Light engine (high frequency)",
     0.2
    ]
+  ],
+  "used_in": [
+   "car engine"
   ]
  },
  "esc:1-33658-A": {
@@ -1582,7 +1607,8 @@
    ]
   ],
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "esc:1-73123-A": {
@@ -1810,7 +1836,8 @@
    ]
   ],
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "esc:2-122616-A": {
@@ -1838,7 +1865,8 @@
    ]
   ],
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "esc:2-124564-A": {
@@ -2344,7 +2372,8 @@
    ]
   ],
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "esc:3-103401-A": {
@@ -2372,7 +2401,8 @@
    ]
   ],
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "esc:3-103401-C": {
@@ -2398,6 +2428,9 @@
     "Pulleys",
     0.59
    ]
+  ],
+  "used_in": [
+   "car engine"
   ]
  },
  "esc:3-112356-A": {
@@ -2628,7 +2661,8 @@
    ]
   ],
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "esc:3-145719-A": {
@@ -2656,7 +2690,8 @@
    ]
   ],
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "esc:3-146033-A": {
@@ -2732,6 +2767,9 @@
     "Idling",
     0.33
    ]
+  ],
+  "used_in": [
+   "car engine"
   ]
  },
  "esc:3-155766-A": {
@@ -3428,6 +3466,9 @@
     "Heavy engine (low frequency)",
     0.33
    ]
+  ],
+  "used_in": [
+   "car engine"
   ]
  },
  "fs:bee-1": {
@@ -3742,7 +3783,8 @@
    ]
   ],
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "fs:frying_sizzle-2": {
@@ -4156,7 +4198,8 @@
   "by": "see THIRD_PARTY_NOTICES.md of that package",
   "licence": "CC0 1.0",
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "i:clarinet/70": {
@@ -4165,7 +4208,8 @@
   "by": "see THIRD_PARTY_NOTICES.md of that package",
   "licence": "CC0 1.0",
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "i:clarinet/74": {
@@ -4174,7 +4218,8 @@
   "by": "see THIRD_PARTY_NOTICES.md of that package",
   "licence": "CC0 1.0",
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "i:clarinet/77": {
@@ -4183,7 +4228,8 @@
   "by": "see THIRD_PARTY_NOTICES.md of that package",
   "licence": "CC0 1.0",
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "i:clarinet/82": {
@@ -4192,7 +4238,8 @@
   "by": "see THIRD_PARTY_NOTICES.md of that package",
   "licence": "CC0 1.0",
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "i:glockenspiel/84": {
@@ -4201,7 +4248,8 @@
   "by": "see THIRD_PARTY_NOTICES.md of that package",
   "licence": "CC0 1.0",
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "i:glockenspiel/91": {
@@ -4210,7 +4258,8 @@
   "by": "see THIRD_PARTY_NOTICES.md of that package",
   "licence": "CC0 1.0",
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "i:marimba/65": {
@@ -4219,7 +4268,8 @@
   "by": "see THIRD_PARTY_NOTICES.md of that package",
   "licence": "CC0 1.0",
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "i:marimba/72": {
@@ -4228,7 +4278,8 @@
   "by": "see THIRD_PARTY_NOTICES.md of that package",
   "licence": "CC0 1.0",
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "i:marimba/79": {
@@ -4237,7 +4288,8 @@
   "by": "see THIRD_PARTY_NOTICES.md of that package",
   "licence": "CC0 1.0",
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "i:nylon-guitar/47": {
@@ -4255,7 +4307,8 @@
   "by": "see THIRD_PARTY_NOTICES.md of that package",
   "licence": "CC0 1.0",
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "i:nylon-guitar/59": {
@@ -4264,7 +4317,8 @@
   "by": "see THIRD_PARTY_NOTICES.md of that package",
   "licence": "CC0 1.0",
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "i:nylon-guitar/62": {
@@ -4273,7 +4327,8 @@
   "by": "see THIRD_PARTY_NOTICES.md of that package",
   "licence": "CC0 1.0",
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "i:nylon-guitar/65": {
@@ -4282,7 +4337,8 @@
   "by": "see THIRD_PARTY_NOTICES.md of that package",
   "licence": "CC0 1.0",
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "i:pizzicato-strings/55": {
@@ -4309,7 +4365,8 @@
   "by": "see THIRD_PARTY_NOTICES.md of that package",
   "licence": "CC0 1.0",
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "i:pizzicato-strings/72": {
@@ -4318,7 +4375,8 @@
   "by": "see THIRD_PARTY_NOTICES.md of that package",
   "licence": "CC0 1.0",
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "i:pizzicato-strings/76": {
@@ -4327,7 +4385,8 @@
   "by": "see THIRD_PARTY_NOTICES.md of that package",
   "licence": "CC0 1.0",
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "i:pizzicato-strings/79": {
@@ -4336,7 +4395,8 @@
   "by": "see THIRD_PARTY_NOTICES.md of that package",
   "licence": "CC0 1.0",
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "i:trombone/53": {
@@ -4345,7 +4405,8 @@
   "by": "see THIRD_PARTY_NOTICES.md of that package",
   "licence": "CC0 1.0",
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "i:trombone/60": {
@@ -4354,7 +4415,8 @@
   "by": "see THIRD_PARTY_NOTICES.md of that package",
   "licence": "CC0 1.0",
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "i:upright-bass/28": {
@@ -4363,7 +4425,8 @@
   "by": "see THIRD_PARTY_NOTICES.md of that package",
   "licence": "CC0 1.0",
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "i:upright-bass/31": {
@@ -4372,7 +4435,8 @@
   "by": "see THIRD_PARTY_NOTICES.md of that package",
   "licence": "CC0 1.0",
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "i:upright-bass/34": {
@@ -4381,7 +4445,8 @@
   "by": "see THIRD_PARTY_NOTICES.md of that package",
   "licence": "CC0 1.0",
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "i:upright-bass/38": {
@@ -4390,7 +4455,8 @@
   "by": "see THIRD_PARTY_NOTICES.md of that package",
   "licence": "CC0 1.0",
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "i:upright-bass/42": {
@@ -4399,7 +4465,8 @@
   "by": "see THIRD_PARTY_NOTICES.md of that package",
   "licence": "CC0 1.0",
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "i:vibraphone/77": {
@@ -4466,6 +4533,9 @@
     "Scissors",
     0.15
    ]
+  ],
+  "used_in": [
+   "car engine"
   ]
  },
  "k:foley/book-place-3": {
@@ -4613,6 +4683,9 @@
     "Knock",
     0.2
    ]
+  ],
+  "used_in": [
+   "car engine"
   ]
  },
  "k:footsteps/boots-9": {
@@ -4661,6 +4734,9 @@
     "Thump, thud",
     0.33
    ]
+  ],
+  "used_in": [
+   "car engine"
   ]
  },
  "k:impact/punch-heavy-4": {
@@ -5215,7 +5291,8 @@
    ]
   ],
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "og:bell-5": {
@@ -5266,7 +5343,8 @@
    ]
   ],
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "og:bird-1": {
@@ -5341,7 +5419,8 @@
    ]
   ],
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "og:bubbles-3": {
@@ -6010,7 +6089,8 @@
    ]
   ],
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "og:pop-1": {
@@ -6037,7 +6117,8 @@
    ]
   ],
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "og:pop-2": {
@@ -6310,7 +6391,8 @@
    ]
   ],
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "og:steam_whistle-2": {
@@ -6535,7 +6617,8 @@
    ]
   ],
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "og:water_flow-2": {
@@ -6802,7 +6885,8 @@
    ]
   ],
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "rb:bang_09": {
@@ -6829,7 +6913,8 @@
    ]
   ],
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "rb:bell_03": {
@@ -6880,7 +6965,8 @@
    ]
   ],
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "rb:breaking_02": {
@@ -6931,7 +7017,8 @@
    ]
   ],
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "rb:chain_01": {
@@ -7057,7 +7144,8 @@
    ]
   ],
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "rb:dishes_04": {
@@ -7082,6 +7170,9 @@
     "Dishes, pots, and pans",
     0.41
    ]
+  ],
+  "used_in": [
+   "car engine"
   ]
  },
  "rb:door_03": {
@@ -7108,7 +7199,8 @@
    ]
   ],
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "rb:door_close_02": {
@@ -7133,6 +7225,9 @@
     "Smash, crash",
     0.26
    ]
+  ],
+  "used_in": [
+   "car engine"
   ]
  },
  "rb:door_close_03": {
@@ -7159,7 +7254,8 @@
    ]
   ],
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "rb:door_close_04": {
@@ -7361,6 +7457,9 @@
     "Outside, rural or natural",
     0.02
    ]
+  ],
+  "used_in": [
+   "car engine"
   ]
  },
  "rb:glass_05": {
@@ -7435,7 +7534,8 @@
    ]
   ],
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "rb:hammer_02": {
@@ -7687,7 +7787,8 @@
    ]
   ],
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "rb:loop_machine_04": {
@@ -7784,6 +7885,9 @@
     "Inside, small room",
     0.06
    ]
+  ],
+  "used_in": [
+   "car engine"
   ]
  },
  "rb:machine_10": {
@@ -7834,7 +7938,8 @@
    ]
   ],
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "rb:metal_07": {
@@ -7859,6 +7964,9 @@
     "Thump, thud",
     0.2
    ]
+  ],
+  "used_in": [
+   "car engine"
   ]
  },
  "rb:metal_12": {
@@ -7885,7 +7993,8 @@
    ]
   ],
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "rb:metal_falling_04": {
@@ -7912,7 +8021,8 @@
    ]
   ],
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "rb:metal_falling_05": {
@@ -7939,7 +8049,8 @@
    ]
   ],
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "rb:metal_sheet_03": {
@@ -7993,7 +8104,8 @@
    ]
   ],
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "rb:misc_30": {
@@ -8428,7 +8540,8 @@
    ]
   ],
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "rb:saw": {
@@ -8453,6 +8566,9 @@
     "Wood",
     0.74
    ]
+  ],
+  "used_in": [
+   "car engine"
   ]
  },
  "rb:slam_04": {
@@ -8479,7 +8595,8 @@
    ]
   ],
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "rb:slime_01": {
@@ -8506,7 +8623,8 @@
    ]
   ],
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "rb:slime_16": {
@@ -8995,7 +9113,8 @@
    ]
   ],
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
   ]
  },
  "x:goat_kinoton": {
@@ -9005,7 +9124,441 @@
   "licence": "CC0 1.0",
   "url": "https://freesound.org/people/Kinoton/sounds/581240/",
   "used_in": [
-   "tunnel machine"
+   "tunnel machine",
+   "car engine"
+  ]
+ },
+ "rb:bang_04": {
+  "file": "rb/bang_04.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Explosion",
+    0.89
+   ],
+   [
+    "Gunshot, gunfire",
+    0.67
+   ],
+   [
+    "Machine gun",
+    0.59
+   ],
+   [
+    "Fireworks",
+    0.5
+   ]
+  ],
+  "used_in": [
+   "car engine"
+  ]
+ },
+ "rb:bang_06": {
+  "file": "rb/bang_06.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Gunshot, gunfire",
+    0.8
+   ],
+   [
+    "Explosion",
+    0.8
+   ],
+   [
+    "Machine gun",
+    0.33
+   ],
+   [
+    "Burst, pop",
+    0.15
+   ]
+  ],
+  "used_in": [
+   "car engine"
+  ]
+ },
+ "og:car_start-1": {
+  "file": "og/car_start-1.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Accelerating, revving, vroom",
+    0.74
+   ],
+   [
+    "Engine",
+    0.67
+   ],
+   [
+    "Vehicle",
+    0.67
+   ],
+   [
+    "Car",
+    0.33
+   ]
+  ],
+  "used_in": [
+   "car engine"
+  ]
+ },
+ "esc:3-141240-A": {
+  "what": "Renault 19 underhood acceleration",
+  "by": "lovretta",
+  "licence": "CC0 1.0",
+  "url": "http://www.freesound.org/people/lovretta/sounds/141240/",
+  "file": "esc/3-141240-A.ogg",
+  "sounds_like": [
+   [
+    "Accelerating, revving, vroom",
+    0.59
+   ],
+   [
+    "Engine",
+    0.59
+   ],
+   [
+    "Vehicle",
+    0.59
+   ],
+   [
+    "Pump (liquid)",
+    0.41
+   ]
+  ],
+  "used_in": [
+   "car engine"
+  ]
+ },
+ "rb:metal_06": {
+  "file": "rb/metal_06.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Door",
+    0.33
+   ],
+   [
+    "Hammer",
+    0.2
+   ],
+   [
+    "Thunk",
+    0.15
+   ],
+   [
+    "Whack, thwack",
+    0.15
+   ]
+  ],
+  "used_in": [
+   "car engine"
+  ]
+ },
+ "fs:lighter-3": {
+  "file": "fs/lighter-3.mp3",
+  "what": "Freesound (FSD50K), from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Cap gun",
+    0.41
+   ],
+   [
+    "Slap, smack",
+    0.26
+   ],
+   [
+    "Wood",
+    0.26
+   ],
+   [
+    "Chop",
+    0.26
+   ]
+  ],
+  "used_in": [
+   "car engine"
+  ]
+ },
+ "rb:bang_01": {
+  "file": "rb/bang_01.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Explosion",
+    0.85
+   ],
+   [
+    "Gunshot, gunfire",
+    0.74
+   ],
+   [
+    "Machine gun",
+    0.5
+   ],
+   [
+    "Fireworks",
+    0.5
+   ]
+  ],
+  "used_in": [
+   "car engine"
+  ]
+ },
+ "og:sawing-1": {
+  "file": "og/sawing-1.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Rub",
+    0.94
+   ],
+   [
+    "Tools",
+    0.89
+   ],
+   [
+    "Filing (rasp)",
+    0.85
+   ],
+   [
+    "Wood",
+    0.74
+   ]
+  ],
+  "used_in": [
+   "car engine"
+  ]
+ },
+ "bb:Ratchet Muted 3": {
+  "file": "bb/Ratchet Muted 3.ogg",
+  "what": "Ben Burnes foley, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "Ben Burnes",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Gears",
+    0.5
+   ],
+   [
+    "Ratchet, pawl",
+    0.5
+   ],
+   [
+    "Camera",
+    0.26
+   ],
+   [
+    "Mechanisms",
+    0.15
+   ]
+  ],
+  "used_in": [
+   "car engine"
+  ]
+ },
+ "bb:Ratchet Muted 2": {
+  "file": "bb/Ratchet Muted 2.ogg",
+  "what": "Ben Burnes foley, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "Ben Burnes",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Ratchet, pawl",
+    0.59
+   ],
+   [
+    "Gears",
+    0.5
+   ],
+   [
+    "Mechanisms",
+    0.15
+   ],
+   [
+    "Pulleys",
+    0.11
+   ]
+  ],
+  "used_in": [
+   "car engine"
+  ]
+ },
+ "bb:Chair Roll 2": {
+  "file": "bb/Chair Roll 2.ogg",
+  "what": "Ben Burnes foley, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "Ben Burnes",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Bicycle",
+    0.5
+   ],
+   [
+    "Creak",
+    0.33
+   ],
+   [
+    "Door",
+    0.33
+   ],
+   [
+    "Vehicle",
+    0.33
+   ]
+  ],
+  "used_in": [
+   "car engine"
+  ]
+ },
+ "rb:wood_breaking_01": {
+  "file": "rb/wood_breaking_01.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Breaking",
+    0.67
+   ],
+   [
+    "Glass",
+    0.59
+   ],
+   [
+    "Chink, clink",
+    0.41
+   ],
+   [
+    "Clang",
+    0.33
+   ]
+  ],
+  "used_in": [
+   "car engine"
+  ]
+ },
+ "og:pour-1": {
+  "file": "og/pour-1.mp3",
+  "what": "OpenGameArt, from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Drip",
+    0.5
+   ],
+   [
+    "Liquid",
+    0.5
+   ],
+   [
+    "Pour",
+    0.2
+   ],
+   [
+    "Water",
+    0.2
+   ]
+  ],
+  "used_in": [
+   "car engine"
+  ]
+ },
+ "rb:fw_03": {
+  "file": "rb/fw_03.ogg",
+  "what": "rubberduck packs, from github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+  "by": "rubberduck (opengameart.org)",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Fireworks",
+    0.97
+   ],
+   [
+    "Explosion",
+    0.94
+   ],
+   [
+    "Firecracker",
+    0.33
+   ],
+   [
+    "Crackle",
+    0.33
+   ]
+  ],
+  "used_in": [
+   "car engine"
+  ]
+ },
+ "fs:tire_skid-4": {
+  "file": "fs/tire_skid-4.mp3",
+  "what": "Freesound (FSD50K), from game-sound-effects 0.2.6",
+  "by": "listed in more-sounds.json of that project",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Skidding",
+    0.8
+   ],
+   [
+    "Car",
+    0.74
+   ],
+   [
+    "Vehicle",
+    0.74
+   ],
+   [
+    "Motor vehicle (road)",
+    0.67
+   ]
+  ],
+  "used_in": [
+   "car engine"
+  ]
+ },
+ "i:glockenspiel/79": {
+  "file": "i/glockenspiel/79.mp3",
+  "what": "real instrument (VCSL, FreePats, Karoryfer), from @nice2dev/assets-audio 1.1.0",
+  "by": "see THIRD_PARTY_NOTICES.md of that package",
+  "licence": "CC0 1.0",
+  "sounds_like": [
+   [
+    "Sine wave",
+    0.8
+   ],
+   [
+    "Tuning fork",
+    0.74
+   ],
+   [
+    "Music",
+    0.5
+   ],
+   [
+    "Ding",
+    0.5
+   ]
+  ],
+  "used_in": [
+   "car engine"
   ]
  }
 }

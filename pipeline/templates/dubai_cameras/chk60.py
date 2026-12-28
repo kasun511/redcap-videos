@@ -10,7 +10,7 @@ while True:
     if i in want: keep[i] = im
     i += 1
 D = np.array(D); print("read", i, "| pictures that do not change:", int((D < .02).sum()), "| at", np.where(D < .02)[0][:20] / 60)
-sys.argv = ["x"]; sys.path.insert(0, "/home/claude/kb/tbm"); from film import *
+sys.argv = ["x"]; sys.path.insert(0, "/home/claude/kb/dxb"); from film import *
 boot(1080, 1920, 2)
 for n in sorted(keep):
     e = []

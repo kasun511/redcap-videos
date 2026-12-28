@@ -97,7 +97,7 @@ def s15c(S, t, lt):  # and up goes the car
     e, a, f = cam(lt, [(0, (4.6, 4.2, 25.0), (0, 4.2, 1), 38), (2.6, (2.0, 5.2, 26.0), (.1, 5.9, 1), 40)]); return R_(e, a, f, dict(lab=[lab("30 days", (540, 470), 150, a=cl((lt - kk) / .12))]) if lt > kk else None, sc=(0, 4, 3), sh=13)
 # 16 ---------------------------------------------------------------- the best trick
 def s16a(S, t, lt):  # belt on
-    k = w(16, "on") - t0("16a") + .05; road(S, t, 0); u = sm(lt, k - .55, k); car(S, T(0, 0, 0), 0, roll=0, gl=0, driver=dict(hands=[(.30, 2.05, 1.05), tuple(lerp(V3(-.62, 2.9, .30), V3(.42, 1.75, .62), u))], mood="calm" if lt < k else "joy", look=(-.2 * (1 - u), .1)), goat=.6, beltm="beltg" if lt > k else None, bob=0); g = lt > k
+    k = w(16, "belt") - t0("16a") + .14; road(S, t, 0); u = sm(lt, k - .55, k); car(S, T(0, 0, 0), 0, roll=0, gl=0, driver=dict(hands=[(.30, 2.05, 1.05), tuple(lerp(V3(-.62, 2.9, .30), V3(.42, 1.75, .62), u))], mood="calm" if lt < k else "joy", look=(-.2 * (1 - u), .1)), goat=.6, beltm="beltg" if lt > k else None, bob=0); g = lt > k
     if not g and lt > .15: h = np.linalg.inv(np.eye(4)) @ np.append(Wd.R.hp[1], 1); S.add(dyn("bs", sweep([(-1.45, 3.42, -1.22), tuple(lerp(V3(-1.45, 3.42, -1.22), h[:3], .5) + V3(.12, 0, 0)), tuple(h[:3])], .06, 8).mt("beltm"), 60), obj=6905)
     g and stars(S, (-.4, 2.6, -.4), lt - k, 9, 1.4, .22, .5, 3); e, a, f = cam(lt, [(0, (7.6, 4.8, -2.6), (-.7, 3.1, -.6), 33), (2.4, (6.4, 4.3, -1.0), (-.8, 3.05, -.6), 32)]); return R_(e, a, f, sh=8)
 def s16b(S, t, lt):  # phone down
@@ -105,5 +105,5 @@ def s16b(S, t, lt):  # phone down
     e, a, f = cam(lt, [(0, (6.8, 5.0, 2.2), (-.5, 3.0, -.2), 35), (1.2, (6.2, 5.2, 1.2), (-.4, 2.9, -.2), 35)]); return R_(e, a, f, sh=8)
 def s16c(S, t, lt):  # and stop on red; the tower is happy
     k = w(16, "red") - t0("16c"); xc = -26.5 + 9.6 * outc(lt / 1.15); road(S, t, -8, cross=0, pal=lambda x, s: s < 0 or x < -40); light(S, T(9.4, 0, 9.4) @ RY(-PI / 2), "r", t); car(S, T(xc, 0, 0), t, roll=xc, gl=0, driver=dict(WHEEL, mood="joy", look=(.35 * sm(lt, k, k + .4), -.12)) if lt < k + .3 else dict(hands=[(.30, 2.05, 1.05), (-.78, 3.2 + .12 * math.sin(t * 12), .5)], mood="joy", look=(.0, -.1)), goat=True, beltm="beltg", bob=.25 if lt > 1.1 else 1)
-    M = T(-18.6, 0, 6.7) @ RY(PI / 2 + .20); tower(S, M, t, look=(.0, -.14), wink=.95 * bump(lt, k + .35, .45), sq=1 + .04 * math.sin(t * 6) * (lt > k), tilt=.16); e, a, f = cam(lt, [(0, (9.5, 4.4, 1.0), (-17, 4.4, 2.9), 39), (2.6, (7.6, 5.0, 1.8), (-17, 4.7, 3.0), 40)]); return R_(e, a, f, sc=(-16, 3, 3), sh=16)
+    M = T(-18.6, 0, 6.7) @ RY(PI / 2 + .20); tower(S, M, t, look=(.0, -.14), wink=.95 * bump(lt, k + .35, .45), sq=1 + .04 * math.sin(t * 6) * (lt > k), tilt=.16); e, a, f = cam(lt, [(0, (9.5, 4.4, 1.0), (-17, 4.4, 2.7), 41), (2.6, (8.6, 5.0, 1.6), (-17, 4.7, 2.6), 42)]); return R_(e, a, f, sc=(-16, 3, 3), sh=16)
 F2 = [(k, globals()["s" + k]) for k in SC2]

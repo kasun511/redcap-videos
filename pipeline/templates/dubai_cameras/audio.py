@@ -61,9 +61,9 @@ X("knob2", S["13a"] + .12, .2); X("thunk2", w(13, "wrong") - .06, .52, .85, hit=
 X("goat", w(14, "phone", 2) + .42, .85, 1.08, .2, .08, fo=.05)
 # 15 the price
 k = w(15, "thousand"); [X("paper" if i % 2 else "paper3", k - .40 + .11 * i, .26, .95 + .05 * i, (-.3, .3)[i % 2]) for i in range(7)]; [X("thud" if i % 3 == 0 else "knob2", S["15b"] + .05 + .075 * i + .21, .34, .9 + .02 * i, (-.2, .2)[i % 2], hit=True) for i in range(0, 12, 2)]
-X("chain", S["15c"] + .12, .50, .95, fo=.3); X("creak", S["15c"] + .55, .36, .8, fo=.2); X("goat", w(15, "days") + .45, .9, 1.0, .2, .1, fo=.05)
+X("chain", S["15c"] + .12, .50, .95, fo=.3); X("goat", w(15, "days") + .45, .9, 1.0, .2, .1, fo=.05)
 # 16 the best trick
-X("belt_", w(16, "on") - .42, .26, 1.0, fo=.1); X("buckle", w(16, "on") + .05, .55, hit=True); X("thunk3", w(16, "down") + .20, .34, 1.1, hit=True); run("idle", S["16c"], S["16c"] + 1.3, .26, .95, fi=.05, fo=.4); X("squeak", S["16c"] + .85, .16, 1.0, fo=.1, b=2.0); X("thrush", w(16, "red") + .55, .30, pan=.4); X("lock", w(16, "red") + .38, .24, 1.2, hit=True, b=.25)
+X("belt_", w(16, "belt") - .38, .26, 1.0, fo=.1); X("buckle", w(16, "belt") + .14, .50, hit=True); X("thunk3", w(16, "down") + .20, .34, 1.1, hit=True); run("idle", S["16c"], S["16c"] + 1.3, .26, .95, fi=.05, fo=.4); X("squeak", S["16c"] + .85, .16, 1.0, fo=.1, b=2.0); X("thrush", w(16, "red") + .55, .30, pan=.4); X("lock", w(16, "red") + .38, .24, 1.2, hit=True, b=.25)
 # ------------------------------------------------------------------ music
 def score():
     B = Band(DUR); n = B.n; s = SC; pz = ("clarinet", "pizzicato-strings")
@@ -85,7 +85,7 @@ def ride(v, m):
         else: i += 1
     k = v.copy()
     for fl in m._filters.values(): k = fl.apply_filter(k)
-    L = np.array([10 * np.log10(np.mean(k[a * n:b * n] ** 2) + 1e-12) for a, b in seg]); md = np.median(L); g = np.clip(-.55 * (L - md), -2.2, 1.6); t = []; y = []
+    L = np.array([10 * np.log10(np.mean(k[a * n:b * n] ** 2) + 1e-12) for a, b in seg]); md = np.median(L); g = np.clip(-.7 * (L - md), -3.0, 2.2); t = []; y = []
     for (a, b), q in zip(seg, g): t += [a * n - 600, b * n + 600]; y += [q, q]
     print("phrases", len(seg), "spread before", round(float(L.std()), 1), "after", round(float((L + g).std()), 1)); return v * 10 ** (np.interp(np.arange(len(v)), t, y) / 20)
 def main(out, vof=HERE + "vo.wav"):

@@ -9,7 +9,7 @@ class Man:
         mk = [dict(gender=1., age=.52, muscle=.8, weight=.45, african=.45, caucasian=.35, asian=.2, height=.45), dict(gender=1., age=.6, muscle=.68, weight=.34, african=.6, caucasian=.3, asian=.1, height=.55), dict(gender=1., age=.72, muscle=.72, weight=.56, african=.3, caucasian=.5, asian=.2, height=.38)]
         lin, ey = cloth(), eye_mat()
         for i, (m, tn) in enumerate(zip(mk, skins)):
-            o, r, hz = body(i, tn, **m); o["skin"].data.materials.append(skin(i, tn)); o["kilt"].data.materials.append(lin); o["cap"].data.materials.append(lin); o["eyes"].data.materials.append(ey); c.lib[i] = (o, r, hz)
+            o, r, hz = body(i, tn, **m); o["skin"].data.materials.append(skin(i, tn)); o["kilt"].data.materials.append(lin); o["cap"].data.materials.append(lin); c.lib[i] = (o, r, hz)
             for q in list(o.values()) + [r]: q.hide_render = q.hide_viewport = True
     def __init__(s, i, cap=True):
         o, r, hz = s.lib[i]; s.rig = r.copy(); s.rig.data = r.data; link(s.rig); s.rig.hide_render = s.rig.hide_viewport = False; s.hz = hz; s.parts = []
@@ -18,6 +18,9 @@ class Man:
             p = q.copy(); link(p); p.hide_render = p.hide_viewport = False; p.parent = s.rig; p.matrix_parent_inverse.identity(); p.matrix_basis.identity(); s.parts.append(p)
             for m in p.modifiers:
                 if m.type == "ARMATURE": m.object = s.rig
+        if EC.get(i):
+            import chars
+            for c, r_ in EC[i]: e = chars.eyeball(c, r_ * .985, s.rig, "head", (.045, .02, .01)); chars.eye_attach(e, s.rig)
         s.rest = {b.name: b.matrix_local.copy() for b in r.data.bones}; s.par = {b.name: b.parent.name if b.parent else None for b in r.data.bones}; s.order = [b.name for b in r.data.bones]; s.leg = (hz["calf_l"][0] - hz["thigh_l"][0]).length, (hz["foot_l"][0] - hz["calf_l"][0]).length; s.arm = (hz["lowerarm_l"][0] - hz["upperarm_l"][0]).length, (hz["hand_l"][0] - hz["lowerarm_l"][0]).length; s.ank = hz["foot_l"][0].z
     def pose(s, fr, base, yaw, pel, lean, feet, hands, head=0., twist=0., curl=.9, bend=.0, palm=None, grip=None):
         """base: ground point (world); yaw: walking direction. pel: pelvis offset (forward, side, height). feet/hands: world points of ankle / wrist, foot pitch"""

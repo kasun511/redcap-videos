@@ -110,7 +110,7 @@ def render_set(w=540, h=960, spp=20, fps=30):
     s = bpy.context.scene; s.render.engine = "CYCLES"; s.cycles.device = "CPU"; s.cycles.samples = spp; s.cycles.use_adaptive_sampling = True; s.cycles.adaptive_threshold = .06; s.cycles.use_denoising = True; s.cycles.denoiser = "OPENIMAGEDENOISE"; s.cycles.max_bounces = 4; s.cycles.diffuse_bounces = 2; s.cycles.glossy_bounces = 1; s.cycles.transmission_bounces = 0; s.cycles.volume_bounces = 0; s.cycles.caustics_reflective = s.cycles.caustics_refractive = False
     s.render.resolution_x = w; s.render.resolution_y = h; s.render.fps = fps; s.render.use_persistent_data = True; s.view_settings.view_transform = "AgX"; s.view_settings.look = "AgX - Punchy"; s.view_settings.exposure = .55; s.render.image_settings.file_format = "PNG"; return s
 # ---------- workers
-BODY = {}
+BODY = {}; EC = {}
 def body(i, tone, **mac):
     """one body shape: skin, kilt and head cloth as three meshes that share a rig (Unreal-style bones)"""
     from bl_ext.user_default.mpfb.services.humanservice import HumanService; from bl_ext.user_default.mpfb.services.targetservice import TargetService; from bl_ext.user_default.mpfb.entities.objectproperties import HumanObjectProperties as P
@@ -134,6 +134,8 @@ def body(i, tone, **mac):
     sk = out["skin"].data; ca = sk.color_attributes.new("hair", "FLOAT_COLOR", "POINT"); eye = [v.co.copy() for v in out["eyes"].data.vertices]; ez = sum(v.z for v in eye) / len(eye); ey = min(v.y for v in eye)
     for v in sk.vertices:                      # eyebrows and short beard, painted
         ax = abs(v.co.x); br = max(0, 1 - abs(v.co.z - (ez + .021 - max(0, ax - .035) * .25)) / .0065) * (.012 < ax < .052) * (v.co.y < ey + .02); hy = hz["head"][0].y; sc = max(0, min(1, (v.co.z - (ez + (.052 if v.co.y < hy + .02 else -.045)) + noise.noise(v.co * 60) * .008) / .012)) * (v.co.z > ez - .06) * (ax < .082); bd = max(0, min(1, (ez - .062 - v.co.z) / .02)) * (v.co.z > hz["neck_01"][1].z - .02) * (v.co.y < hy - .035) * .35; ca.data[v.index].color = (min(1, max(br * 1.6, sc * .96, bd)),) * 3 + (1,)
-    bpy.data.objects.remove(o); return out, rig, hz
+    out["eyes"].hide_render = out["eyes"].hide_viewport = True; ecs = []
+    for sd in "lr": e = [me.vertices[k].co.copy() for k in inn(f"helper-{sd}-eye")]; c = sum(e, Vector()) / len(e); ecs.append((c, max((v - c).length for v in e)))
+    out.pop("eyes"); EC[i] = ecs; bpy.data.objects.remove(o); return out, rig, hz
 def eye_mat():
     m, t, s = nt("eye"); L = t.links.new; g = N(t, "ShaderNodeNewGeometry"); s.inputs["Base Color"].default_value = (.05, .03, .02, 1); s.inputs["Roughness"].default_value = .12; return m

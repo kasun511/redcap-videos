@@ -9917,12 +9917,13 @@
  },
  "esc:2-184077-A": {
   "file": "esc/2-184077-A.ogg",
-  "what": "hand saw, ESC-50 clip",
-  "by": "see ESC-50 LICENSE, clip 2-184077-A",
+  "what": "Scie.aif",
+  "by": "jcarrascovazquez",
   "licence": "CC0 1.0",
   "used_in": [
    "pyramids"
-  ]
+  ],
+  "url": "http://www.freesound.org/people/jcarrascovazquez/sounds/184077/"
  },
  "k:foley/stone-drag-3": {
   "file": "k/foley_stone-drag-3.ogg",

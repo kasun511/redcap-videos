@@ -1,0 +1,23 @@
+# who: N narrator, A alien, W workers
+SAY = [("N", "Who built the pyramids?"), ("A", "Me!"), ("W", "Us!"),
+("N", "One of them is lying. Let's check."),
+("N", "The alien idea got famous with a book, in nineteen sixty-eight. And honestly, look at this thing. More than two million stones. If it took twenty years, that's one stone every five minutes, day and night."),
+("N", "But here's clue one. Mistakes. One early pyramid lost its whole outside. Another one was too steep, so they changed the angle halfway up. And then, finally, one that worked."),
+("N", "If you can fly between the stars, you don't need practice."),
+("N", "Clue two. A diary. A man called Merer wrote down his work, day by day. He and about forty men brought white stone to the pyramid, by boat."),
+("N", "Clue three. High up inside, above the king's room, a work team left its name in red paint. Friends of Khufu. And Khufu was the king."),
+("N", "And they weren't slaves. Next to the pyramids is the workers' town, with bakeries. Some of them even got their own tombs."),
+("N", "So how did they do it? They cut the hard stone with copper and sand. The sand does the cutting."),
+("N", "Then it goes on a sledge. Wet the sand in front, and you need only half the people."),
+("N", "And how did it get up there? With ramps. But which kind? Nobody knows for sure."),
+("N", "Now, the myths. The curse? A doctor checked the people who opened King Tut's tomb. On average, they lived to seventy."),
+("N", "A power station? Then where are the wires?"),
+("N", "And a pyramid keeps razor blades sharp? A man got a patent for that. He later said it was almost a joke."),
+("N", "Okay, let's go inside. You crawl up a low tunnel, and then, wow. A hall almost nine metres high."),
+("N", "At the top is the king's room. Its stone came from more than eight hundred kilometres away. And in it, a stone box. It's empty."),
+("N", "Robbers were probably here thousands of years ago."),
+("N", "But there's one real mystery left. In twenty seventeen, scientists looked through the stone, with particles from space. And they found a hidden space, at least thirty metres long."),
+("N", "Nobody has been inside. Nobody knows what it's for. And a famous Egyptian archaeologist says he'll show us a secret in February."),
+("N", "So, who built the pyramids? People did. Thousands of them, with ropes, bread, and a lot of patience."),
+("N", "And the alien?"), ("A", "Hello? Do you have a job for me?")]
+LINES = [t for _, t in SAY]

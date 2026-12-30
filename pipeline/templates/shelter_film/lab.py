@@ -1,7 +1,7 @@
 # lab.py: measurement lines that stick to the 3D picture
 import json, math, numpy as np, cairo, cv2
 from cap import *
-SH = [("ps", 0, 4.4), ("pd", 4.4, 10.1), ("pn", 10.1, 18.3), ("pb", 18.3, 34.95), ("pf", 34.95, 38.35), ("pb", 38.35, 71.1), ("pr", 71.1, 80.3), ("pt", 80.3, 123.72), ("ph", 123.72, 134.6), ("pe", 134.6, 139.85)]; TR = {k: {int(f): v for f, v in json.load(open(HERE + f"/{k}_trk.json")).items()} for k in {q[0] for q in SH}}
+SH = [("ps", 0, 4.4), ("pd", 4.4, 10.1), ("pn", 10.1, 18.3), ("pb", 18.3, 34.95), ("pf", 34.95, 38.35), ("pb", 38.35, 71.1), ("pr", 71.1, 80.3), ("pt", 80.3, 89.22), ("pt2", 89.22, 93.4), ("pt", 93.4, 98.6), ("pt2", 98.6, 101.08), ("pt", 101.08, 103.4), ("pt2", 103.4, 123.72), ("ph", 123.72, 133.2), ("ph2", 133.2, 134.6), ("pe", 134.6, 139.85)]; TR = {k: {int(f): v for f, v in json.load(open(HERE + f"/{k}_trk.json")).items()} for k in {q[0] for q in SH} - {"ph2"}}; TR["pt"] = TR["pt2"]
 YW = (1.0, .84, .16); WH = (1, 1, 1); es = lambda x: (lambda u: u * u * (3 - 2 * u))(max(0, min(1, x)))
 # bars: scene, point a, point b, t0, t1, big text, small text, side (+1 right)
 BAR = [("pd", "s0", "s1", 5.35, 6.35, "91 cm", "SOIL", -1), ("pd", "c0", "c1", 6.2, 7.15, "30 cm", "CONCRETE", -1), ("pb", "d0", "d1", 24.75, 29.3, "DEPTH", "DEEP", -1), ("pb", "g0", "g1", 30.75, 34.0, "30 cm", "GRAVEL", -1), ("pb", "g1", "f1", 45.6, 47.7, "20 cm", "FLOOR", -1), ("pb", "w0", "w1", 49.4, 50.55, "2.1 m", "WALLS", -1), ("pb", "q0", "q1", 55.55, 57.0, "30 cm", "ROOF", 1), ("pb", "t0", "t1", 68.9, 71.05, "91 cm", "SOIL", -1),

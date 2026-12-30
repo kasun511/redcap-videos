@@ -1,0 +1,2 @@
+SAY = ["This room is about a thousand times safer than the grass above it.", "So how do you build one? Dig almost four metres down. Gravel. Floor. Walls. A thick roof. And ninety-one centimetres of soil.", "Now, one room for every job. First, a sharp turn, because radiation mostly travels in straight lines.", "Water, for five people. Food, for two weeks. A pump, for fresh air. Beds. A radio.", "And behind this sand, a second way out."]
+LINES = SAY

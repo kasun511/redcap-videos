@@ -1,0 +1,18 @@
+SAY = ["Two weeks, locked in a box under the garden. In nineteen fifty-nine, a couple did this for their honeymoon.",
+"So let's close the door, and count the days.",
+"Hour one. Your dusty clothes go in the bin. Just taking off the outer layer can remove ninety percent of the dust.",
+"Day one. Nobody opens this door. The phones may be dead, so the radio tells you what is going on.",
+"Day two. It gets hot. Not from the bomb. From you. Every body in here gives off as much heat as an old light bulb.",
+"And your breath turns into water, and runs down the walls.",
+"So somebody turns this pump. Day and night. You take turns.",
+"In nineteen sixty-two, the US Navy put ninety-nine men in a shelter, in August. In two weeks, one in three got a heat rash.",
+"Day four. The bucket. Tie the bag, close the lid, and don't talk about it.",
+"Day five. Water. You have eight litres a day. Four to drink. Four for everything else.",
+"Day seven. Cold beans, again. The honeymoon couple couldn't open their cans. He tried scissors, and cut his hand. So pack two can openers.",
+"The nights are loud. In another Navy test, the snoring was as loud as a vacuum cleaner.",
+"Day ten. Nothing to do. No sun, no phone, no window. So bring cards, and a calendar.",
+"Day fourteen. The needle is almost down. The dust is a thousand times weaker than in the first hour.",
+"But weaker is not zero. If the radio says yes, go out for a short time. And eat nothing from the garden.",
+"And the honeymoon couple? They came out fine, and got a free trip to Mexico. Forty-one years later, they were still married.",
+"So, two weeks down here. Who would you take with you?"]
+LINES = SAY

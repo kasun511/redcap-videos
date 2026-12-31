@@ -20,5 +20,5 @@ SAY = ["What would you do if a nuclear war started tonight?",
 "And the radio room, so you know when it's safe to come out.",
 "And if the door is blocked? This shaft is full of sand. Let it fall out, and climb.",
 "Outside, the first hours are the worst. After seven hours, the dust is ten times weaker. After two days, a hundred times. After two weeks, a thousand.",
-"But could you live down here for two weeks? That's part two."]
+"But what if everything goes wrong? That's part two."]
 LINES = SAY

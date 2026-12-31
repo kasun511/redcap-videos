@@ -19,7 +19,7 @@ def paste(im, a, cx, cy, sc=1.0, alpha=1.0, rot=0.0):
     if xa >= xb or ya >= yb: return
     q = a[ya - y0:yb - y0, xa - x0:xb - x0]; al = q[:, :, 3:4].astype("f4") * (alpha / 255); im[ya:yb, xa:xb] = (im[ya:yb, xa:xb] * (1 - al) + q[:, :, 2::-1].astype("f4") * alpha + .5).clip(0, 255).astype("u1")
 # ------------------------------------------------------------------ captions: one to three words at a time
-KEY = {"nuclear", "war", "1000", "safer", "nothing", "fallout", "dust", "dig", "4", "30", "20", "gravel", "float", "sheet", "bars", "concrete", "walls", "stairs", "roof", "tar", "secret", "soil", "110", "wall", "door", "bucket", "114", "2", "fire", "pump", "hand", "5", "beds", "radio", "sand", "climb", "7", "10", "100", "worst"}
+KEY = {"nuclear", "war", "1000", "safer", "nothing", "fallout", "dust", "dig", "4", "30", "20", "gravel", "float", "sheet", "bars", "concrete", "walls", "stairs", "roof", "tar", "secret", "soil", "110", "wall", "door", "bucket", "114", "2", "fire", "pump", "hand", "5", "beds", "radio", "sand", "climb", "7", "10", "100", "worst", "wrong"}
 def cards():
     SUB = [(1, "a thousand", ["1,000"]), (4, "four", ["4"]), (5, "thirty", ["30"]), (7, "twenty", ["20"]), (9, "thirty", ["30"]), (12, "one tenth", ["1/10"]), (12, "one tenth", ["1/10"]), (12, "one tenth", ["1/10"]), (12, "thousand", ["1,000"]), (15, "a hundred and fourteen", ["114"]), (16, "two", ["2"]), (18, "five", ["5"]),
            (21, "seven", ["7"]), (21, "ten", ["10"]), (21, "two", ["2"]), (21, "a hundred", ["100"]), (21, "two", ["2"]), (21, "a thousand", ["1,000"]), (22, "two", ["2"])]

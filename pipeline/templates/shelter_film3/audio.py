@@ -65,7 +65,7 @@ X("squish", 37.0, .30, .55); X("squish", 37.6, .26, .6); [run("brush", 37.75 + .
 for i, t in enumerate((52.44, 53.38, 54.32)): X("knob2", t, .36, 1.3 - .1 * i, (-.2, 0, .2)[i], .1, hit=True); X("whdn", t, .10, 1.1 - .08 * i)
 [X("whup", 55.15 + .33 * i, .09, .8) for i in range(6)]; X("wind", 57.15, .24, .8); X("gslam", 57.95, .42, .9, -.2, .1, hit=True); X("gate", 58.0, .28, 1.0, -.2, .1, hit=True); X("drag", 58.05, .24, .9, -.2); run("belt_", 58.6, 59.0, .20, .8); run("rolling", 58.65, 59.95, .20, 1.1, fi=.1, fo=.1); X("click", 60.0, .34, 1.0, -.1, .1, hit=True); X("whup", 60.05, .10, 1.2)
 # 5 the hollow drill, cables, the leak
-for i, t in enumerate((62.62, 62.98, 63.34)): p = (-.3, 0, .3)[i]; X("driller", t - .22, .42, .85 + .05 * i, p, .15); run("hsaw", t - .1, t + .35, .16, 1.4, fi=.04, fo=.1, pan=p); X("st3", t + .05, .26, .9, p, .2); X("rock9", t + 1.0, .24, .9, p, .2, hit=True); run("rolling", t + .75, t + 1.45, .12, 1.3, fi=.05, fo=.1, pan=p)
+for i, t in enumerate((61.55, 62.20, 62.85)): p = (-.3, 0, .3)[i]; X("driller", t - .22, .42, .85 + .05 * i, p, .15); run("hsaw", t - .1, t + .35, .16, 1.4, fi=.04, fo=.1, pan=p); X("st3", t + .05, .26, .9, p, .2); X("rock9", t + 1.0, .24, .9, p, .2, hit=True); run("rolling", t + .75, t + 1.45, .12, 1.3, fi=.05, fo=.1, pan=p)
 loop("hiss2", 64.2, 66.1, .9, .20, .9, .2, .3); loop("hiss", 64.6, 66.1, .9, .12, .7, .2, .3)
 # the rubber blocks, the bolts
 [X("bookd", 66.2 + .075 * i + .34, .24, .95 + .03 * (i % 3), (-.2, 0, .2)[i % 3], .05, hit=True) for i in range(9)]; X("gate", 67.6, .28, 1.2, 0, .1, hit=True); X("ratchet4", 67.75, .36, 1.0, 0, .1); X("ratchet", 68.25, .24, .9, 0, .1)

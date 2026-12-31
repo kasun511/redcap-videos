@@ -28,7 +28,7 @@ def puffs(m, n, t0, t1, life, path, s0, s1, seed=1, step=3, fin_=.6):
     for i in range(n):
         t = t0 + (t1 - t0) * (i + r.random() * .8) / n; q = [r.uniform(-1, 1) for _ in range(6)]; lf = life * r.uniform(.8, 1.2); a, b = int(t * FPS), int((t + lf) * FPS)
         if b < F0[0] or a > F1[0]: continue
-        o = obj("puff", me); o.color = (1, 1, 1, 0); key(o, F0[0], hide=a > F0[0]); a > F0[0] and key(o, a, hide=False); key(o, b, hide=True); k = r.uniform(.8, 1.25)
+        o = obj("puff", me); o.visible_shadow = False; o.visible_diffuse = False; o.color = (1, 1, 1, 0); key(o, F0[0], hide=a > F0[0]); a > F0[0] and key(o, a, hide=False); key(o, b, hide=True); k = r.uniform(.8, 1.25)
         for f in list(range(max(a, F0[0] - 3), min(b, F1[0] + 3) + 1, step)):
             u = (f - a) / (b - a); key(o, f, loc=path(u, (f - a) / FPS, q), sc=(s0 + (s1 - s0) * u ** .6) * k); o.color = (1, 1, 1, min(1, u / .12) * (1 - ease((u - fin_) / (1 - fin_)))); o.keyframe_insert("color", frame=f)
 def along(P):

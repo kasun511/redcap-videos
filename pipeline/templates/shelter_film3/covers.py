@@ -14,6 +14,6 @@ if __name__ == "__main__":
     im = lift(fr(1.2), .72); txt(im, "THE HOLE", 190, WH, 500, 1000); txt(im, "FILLED UP", 200, YW, 690, 1000); R.append(save(im, "cover_A"))
     im = lift(fr(11.8), .85)
     for i in range(8): p, z = P("b1", f"n{i + 1}", 11.8); disc(im, p[0], p[1], 46, RDD, 1.); paste(im, sprite(str(i + 1), 66, WH)[0], p[0], p[1] - 2, 1)
-    txt(im, "8 WAYS IT", 170, WH, 400, 1000); txt(im, "FAILS", 260, YW, 1560, 1000); R.append(save(im, "cover_B"))
-    if "all" in sys.argv: im = lift(fr(80.40), .9); txt(im, "THIS WAS", 180, WH, 380, 1000); txt(im, "THE BATTERY", 180, YW, 1240, 1000); R.append(save(im, "cover_C"))
+    txt(im, "8 WAYS IT", 170, WH, 400, 1000); txt(im, "FAILS", 260, YW, 1570, 740, 480); R.append(save(im, "cover_B"))
+    if "all" in sys.argv: im = lift(fr(80.72), .8); txt(im, "THIS WAS", 180, WH, 380, 1000); txt(im, "THE BATTERY", 180, YW, 1240, 1000); R.append(save(im, "cover_C"))
     cv2.imwrite("/tmp/cov.jpg", cv2.cvtColor(np.hstack(R), cv2.COLOR_RGB2BGR))

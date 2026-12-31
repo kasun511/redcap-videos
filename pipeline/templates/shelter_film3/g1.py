@@ -1,7 +1,7 @@
 # g1: 60.7 to 66.15. a hollow drill comes through the wall three times. cables follow, and air leaks around them
 from mod import *
 A, B = 60.70, 66.16; EXP = .52
-H = [(7.62, -2.10, 62.62, (.70, .06, .02)), (7.40, -2.24, 62.98, (.03, .12, .42)), (7.18, -2.08, 63.34, (.62, .42, .02))]
+H = [(7.62, -2.10, 61.55, (.70, .06, .02)), (7.40, -2.24, 62.20, (.03, .12, .42)), (7.18, -2.08, 62.85, (.62, .42, .02))]
 def build(f0, f1):
     begin(f0, f1); bounce(40); dark(.05); lamp(2.1, DY, Z_CEIL - .05, 22); area((1.9, 6.4, -1.5), (3.5, 7.4, -2.3), 13); r = random.Random(4); ch = [rock(f"c{i}", 1, .8, .7, i, M.con2, cuts=2, amp=.14, chip=.3, bev=.12) for i in range(5)]; du = puffm("dust", (.46, .42, .36), .42); dia = paint("dia", (.55, .36, .08), .35, .9, .3)
     for y, z, t, c in H:
@@ -18,9 +18,9 @@ def build(f0, f1):
         puffs(du, 9, t, t + .25, .9, lambda u, a, q, y=y, z=z: (WX - .03 - .35 * a, y + .16 * a * q[1], z + .10 * a * q[2] - .10 * a * a), .02, .13, seed=int(y * 100), step=3)
         cm = paint("cab%d" % int(y * 100), c, .42, 0, .1); at, L = along([(WX + .25, y, z), (WX, y, z), (WX - .10, y, z - .012), (WX - .19, y - .01, z - .12), (WX - .21, y - .02, z - .45), (WX - .20, y - .02, Z_FL + .10), (WX - .30, y - .05, Z_FL + .022), (WX - .8, y - .2, Z_FL + .022), (WX - 1.6, y + .1, Z_FL + .022)]); n = 40; tc = t + .75
         for i in range(n): o = add(lambda b: tube(b, [at(L * (i + g) / n) for g in (-.04, .25, .5, .75, 1.04)], .021, n=18, caps=False), "cbl", cm, 0); key(o, f0, hide=True); key(o, int((tc + .75 * i / n) * FPS), hide=False)
-        sm = puffm("leak%d" % int(y * 100), (.62, .56, .48), .30); puffs(sm, 34, t + 1.5, 66.4, 1.1, lambda u, a, q, y=y, z=z: (WX - .02 - .30 * a - .05 * abs(q[0]), y + (.034 + .10 * a) * math.sin(q[1] * 3.14), z + (.034 + .10 * a) * math.cos(q[1] * 3.14) + .05 * a), .012, .085, seed=int(y * 100) + 1, step=3)
+        sm = puffm("leak%d" % int(y * 100), (.62, .56, .48), .30); puffs(sm, 34, t + 2.6, 66.4, 1.1, lambda u, a, q, y=y, z=z: (WX - .02 - .30 * a - .05 * abs(q[0]), y + (.034 + .10 * a) * math.sin(q[1] * 3.14), z + (.034 + .10 * a) * math.cos(q[1] * 3.14) + .05 * a), .012, .085, seed=int(y * 100) + 1, step=3)
         av = clear("lk%d" % int(y * 100), (1., .55, .25), .8, .5, 1.6)
-        for k in range(7): a = k * .898; stream([(WX, y + .036 * math.cos(a), z + .036 * math.sin(a)), (WX - .12, y + .052 * math.cos(a), z + .052 * math.sin(a)), (WX - .42, y + .13 * math.cos(a), z + .13 * math.sin(a) + .03)], av, 2, t + 1.5, 67, .75, .06, .0032, .004, seed=k)
+        for k in range(7): a = k * .898; stream([(WX, y + .036 * math.cos(a), z + .036 * math.sin(a)), (WX - .12, y + .052 * math.cos(a), z + .052 * math.sin(a)), (WX - .42, y + .13 * math.cos(a), z + .13 * math.sin(a) + .03)], av, 2, t + 2.6, 67, .75, .06, .0032, .004, seed=k)
     cuts([(60.7, [(60.7, (2.05, 6.90, -1.95), (3.6, 7.42, -2.14), 26), (62.5, (2.30, 6.98, -2.00), (3.6, 7.42, -2.16), 27), (64.2, (2.20, 7.02, -2.05), (3.6, 7.40, -2.20), 25), (66.16, (2.52, 7.08, -2.04), (3.6, 7.40, -2.15), 27)])], f0, f1); linear()
 def tube_wall(b, R, r_, x0, x1, n=48):
     V = [[b.verts.new((x, q * math.cos(a), q * math.sin(a))) for a in np.linspace(0, 2 * math.pi, n + 1)[:-1]] for x, q in ((x0, R), (x1, R), (x1, r_), (x0, r_))]; [b.faces.new((V[i][k], V[i][(k + 1) % n], V[(i + 1) % 4][(k + 1) % n], V[(i + 1) % 4][k])) for i in range(4) for k in range(n)]

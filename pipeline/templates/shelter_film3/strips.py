@@ -1,7 +1,7 @@
 import glob, cv2, numpy as np, sys
 F = sorted(glob.glob("v2/" + (sys.argv[1] if len(sys.argv) > 1 else "*") + "_*.mp4"), key=lambda f: int(f[-9:-4])); I = []; tot = 0; flag = []; prev = {}
 for f in F:
-    v = cv2.VideoCapture(f); a = int(f[-9:-4]); m = f.split("/")[1][:2]; n = 0
+    v = cv2.VideoCapture(f); a = int(f[-9:-4]); m = f.split("/")[1].split("_")[0]; n = 0
     while 1:
         ok, im = v.read()
         if not ok: break

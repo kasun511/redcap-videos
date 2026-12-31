@@ -15,7 +15,7 @@ def machine():
     [rod("bolt", (19 * s, 53, z), (23.5 * s, 53, z), 1.0, T.steel) for s in (-1, 1) for z in (18, 37, 56)]
     for i in range(4):
         z = 10 + 13.4 * i; bx("cas", (-10, 10, 25, 52, z, z + 10.6), T.x, .5); bx("casb", [(-10.4, 10.4, 49, 53, z - .3, z + 10.9), (-10.3, 10.3, 24, 26, z - .2, z + .8)], (T.or_, T.dark, T.dark, T.or_)[i], .3); bx("hand", (-4, 4, 53, 54.4, z + 4, z + 6), T.steel, .3)
-        bm = bmesh.new(); R = random.Random(i); [box(bm, -8 + R.uniform(-.12, .12), 8 + R.uniform(-.12, .12), 29 + .28 * k, 29.2 + .28 * k, z + 1, z + 8.4) for k in range(62 - 9 * i)]; fin(bm, "stack", T.note, 0)
+        pile(T.note, 26 - 4 * i, (0, 29 + .28 * (26 - 4 * i), z + 4.6), (math.pi / 2, 0, 0), i + 1, .28)
         for x in (-6, 0, 6): rod("pick", (x - 1.1, 22.6, z + 6.2), (x + 1.1, 22.6, z + 6.2), 2.0, T.rub, None, 36, .2); rod("ph", (x - 1.2, 22.6, z + 6.2), (x + 1.2, 22.6, z + 6.2), 1.0, T.or_, None, 24, .1)
         rod("pax", (-11, 22.6, z + 6.2), (11, 22.6, z + 6.2), .4, T.steel)
     for s in (-1, 1): wire("belt", [(5.5 * s, 18.6, 10), (5.5 * s, 18.6, 64), (5.5 * s, 14, 72.4), (5.5 * s, 2, 73.6)], .5, T.rub, None, False, False); [rod("br", (3.8 * s, 18, z), (7.2 * s, 18, z), 1.5, T.steel, None, 28, .1) for z in (12, 26, 40, 54, 66)]
@@ -28,7 +28,7 @@ def machine():
     bx("rdr", (SX - 4, SX + 4, 1, 15, SZ - 2.2, SZ + 3.4), T.xw, .4); bx("rdb", (SX - 3.4, SX + 3.4, 2, 14, SZ - 1.6, SZ - .8), T.dark, .1); [rod("rr", (SX - 3.2, y, SZ + .6), (SX + 3.2, y, SZ + .6), .6, T.rub) for y in (3.5, 7, 11)]
     bx("sl", (SX - 4, SX + 4, -1.2, .1, SZ - 1.6, SZ + 1.6), T.dark, .3); bx("slg", (SX - 3.3, SX + 3.3, -1.35, -1.2, SZ - .8, SZ + .8), T.grn, .1); bx("rcp", (-20, -8, -.6, .2, 99, 100.6), T.dark, .2)
 def build(a, b):
-    reset(); mt(); T.note = notem(); F0[0], F1[0] = a, b; world((.010, .008, .008)); machine(); me = note(T.note)
+    reset(); mt(); T.note = billm(); F0[0], F1[0] = a, b; world((.010, .008, .008)); machine(); me = bill(T.note)
     bx("floor", (-400, 400, -300, 500, -2, 0), metal("floor", (.05, .045, .04), .22, 0, .05), 0); bokeh(0, 260, 120, 150, 90, 34, (3, 9), 5, 3.); bx("wall", (-400, 400, 300, 302, 0, 400), plast("wall", (.05, .035, .025), .8), 0)
     for i in range(30):   # a stream of notes from the four boxes
         o = obj("n", me); k = i % 4; z0 = 16.2 + 13.4 * k; s = 1.44 + .040 * i; d = .62

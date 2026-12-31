@@ -1,6 +1,8 @@
 # at.py : the bank card and the cash machine. 1 unit = 1 cm. x right, y into the machine, z up
 from kit3 import *
-from mathutils import Euler
+from mathutils import Euler, Matrix
+import os
+HERE_ = os.path.dirname(os.path.abspath(__file__)) + "/"
 SX, SZ = 12., 100.          # card slot
 PY = 9.; CHX, CHY = -2.35, .25   # chip place on the card (card: length = local x, chip at -x end, front = +z)
 # ------------------------------------------------ materials
@@ -29,7 +31,7 @@ def wave_gold(name="goldw", c=(1., .62, .20)):
     m = metal(name, c, .2, 0, 5., .012); t = m.node_tree; L = t.links.new; s = t.nodes["Principled BSDF"]; g = N(t, "ShaderNodeNewGeometry").outputs["Position"]; d = N(t, "ShaderNodeVectorMath", operation="DISTANCE"); L(g, d.inputs[0]); R = N(t, "ShaderNodeValue"); R.label = "R"; sb = N(t, "ShaderNodeMath", operation="SUBTRACT"); L(d.outputs["Value"], sb.inputs[0]); L(R.outputs[0], sb.inputs[1]); ab = N(t, "ShaderNodeMath", operation="ABSOLUTE"); L(sb.outputs[0], ab.inputs[0]); rr = ramp(t, ab.outputs[0], [(0, (1, 1, 1)), (.16, (0, 0, 0))]); E = N(t, "ShaderNodeValue"); E.label = "E"; ml = N(t, "ShaderNodeMath", operation="MULTIPLY_ADD"); ml.inputs[1].default_value = 5.; L(rr, ml.inputs[0]); L(E.outputs[0], ml.inputs[2]); s.inputs["Emission Color"].default_value = (1., .58, .16, 1); L(ml.outputs[0], s.inputs["Emission Strength"]); R.outputs[0].default_value = -5; E.outputs[0].default_value = 0; m["d"] = 1; return m, R.outputs[0], E.outputs[0], d.inputs[1]
 class T: pass
 def mt():
-    T.gold = metal("gold", (1., .60, .19), .20, 0, 5., .012); T.copper = metal("copper", (1., .36, .14), .18, 0, 20.); T.steel = metal("steel", (.55, .56, .58), .28, .6, 1.2); T.dark = metal("darkm", (.075, .078, .085), .34, .5, .8); T.black = plast("black", (.012, .012, .014), .38, .5); T.rub = plast("rub", (.016, .016, .017), .78); T.epoxy = plast("epoxy", (.010, .028, .020), .4, .4); T.white = plast("white", (.62, .60, .56), .45); T.card = cardm(); T.pvc = plast("pvc", (.55, .53, .48), .5); T.or_ = plast("orange", (.75, .16, .02), .35, .6); T.pcb = plast("pcb", (.008, .05, .03), .4, .6); T.x = xray(); T.xc = xray("xcard", (.45, .68, 1.), .10, .004, 3.); T.xw = xray("xwarm", (1., .46, .14), .55, .016, 3.); T.red = lit("led_r", (1, .05, .02), 2.4); T.grn = lit("led_g", (.05, .9, .30), 1.8); T.warm = lit("warm", (1., .42, .08), 3.4); T.scr = lit("scr", (.010, .030, .036), 1.); T.ui = lit("ui", (1., .50, .14), 1.5); T.ui2 = lit("ui2", (.20, .62, .66), .7); T.sil = metal("silicon", (.30, .33, .40), .16, 0, 30.)
+    T.sil2 = metal("silver", (.80, .80, .78), .22, 0, 9., .01); T.gold = metal("gold", (1., .60, .19), .20, 0, 5., .012); T.copper = metal("copper", (1., .36, .14), .18, 0, 20.); T.steel = metal("steel", (.55, .56, .58), .28, .6, 1.2); T.dark = metal("darkm", (.075, .078, .085), .34, .5, .8); T.black = plast("black", (.012, .012, .014), .38, .5); T.rub = plast("rub", (.016, .016, .017), .78); T.epoxy = plast("epoxy", (.010, .028, .020), .4, .4); T.white = plast("white", (.62, .60, .56), .45); T.card = cardm(); T.pvc = plast("pvc", (.55, .53, .48), .5); T.or_ = plast("orange", (.75, .16, .02), .35, .6); T.pcb = plast("pcb", (.008, .05, .03), .4, .6); T.x = xray(); T.xc = xray("xcard", (.45, .68, 1.), .10, .004, 3.); T.xw = xray("xwarm", (1., .46, .14), .55, .016, 3.); T.red = lit("led_r", (1, .05, .02), 2.4); T.grn = lit("led_g", (.05, .9, .30), 1.8); T.warm = lit("warm", (1., .42, .08), 3.4); T.scr = lit("scr", (.010, .030, .036), 1.); T.ui = lit("ui", (1., .50, .14), 1.5); T.ui2 = lit("ui2", (.20, .62, .66), .7); T.sil = metal("silicon", (.30, .33, .40), .16, 0, 30.)
 # ------------------------------------------------ shapes
 def rr(w, h, r, n=7, cx=0, cy=0):
     P = []
@@ -108,15 +110,55 @@ def card(gm=None, glassy=False):
     for k, z, th in (("front", .034, .026), ("core", 0, .036), ("back", -.034, .026)):
         g = empty(k); g.parent = e; g.location = (0, 0, z); L[k] = g; m = T.xc if glassy else {"front": T.card, "core": T.pvc, "back": T.card}[k]
         if not (glassy and k == "core"): sheet(k, [rr(W, H, .32), mod] if k != "back" else [rr(W, H, .32)], th, m, .008, (0, 0, 0), g)
+    if not glassy:   # the print of a normal bank card. no real bank and no real number
+        f = L["front"]; sv = T.sil2; z = .016; glyph("YOUR BANK", .50, T.gold, .004, (-3.85, 2.12, z), (0, 0, 0), f, FB, "LEFT"); glyph("DEBIT", .36, sv, .004, (3.85, 2.12, z), (0, 0, 0), f, FB, "RIGHT"); glyph("1234 5678 9012 3456", .60, sv, .012, (0, -.98, z), (0, 0, 0), f, FM, "CENTER", .004); glyph("VALID THRU  12/30", .23, sv, .006, (-.2, -1.58, z), (0, 0, 0), f, FM); glyph("RED CAP", .36, sv, .010, (-3.85, -2.14, z), (0, 0, 0), f, FM, "LEFT", .003)
+        for r in (.16, .30, .44, .58): wire("wave", [(-1.32 + r * math.cos(q), CHY + r * math.sin(q), z + .004) for q in np.linspace(-.8, .8, 12)], .022, sv, f, False, False)
     g = empty("ant"); g.parent = e; g.location = (0, 0, .0185); L["ant"] = g; coil(g, T.copper); g = empty("mod"); g.parent = e; g.location = (CHX, CHY, .040); L["mod"] = g; c, pads = chip(g, gm, glassy=glassy); d, E = die(g); bonds(g, gm or T.gold); return e, L, pads, E
 def seat(y, x=SX, z=SZ): return (x, y, z), (0, 0, -math.pi / 2)   # card pose in the machine: the chip end goes first (+y)
 def cy(ychip): return ychip + CHX          # card centre for a given place of the chip along y
 # ------------------------------------------------ the machine
-def note(mat): 
-    me = bpy.data.meshes.new("note"); bm = bmesh.new(); box(bm, -7, 7, -3.2, 3.2, -.012, .012); bm.to_mesh(me); bm.free(); me.materials.append(mat); return me
-def notem():
-    """money of no country: paper, a frame, a round mark"""
-    m, t, s = nt("note"); L = t.links.new; tc = N(t, "ShaderNodeTexCoord").outputs["Object"]; sx = N(t, "ShaderNodeSeparateXYZ"); L(tc, sx.inputs[0]); w = N(t, "ShaderNodeTexWave", Scale=1.1, Distortion=9., Detail=2.); L(tc, w.inputs["Vector"]); d = N(t, "ShaderNodeVectorMath", operation="LENGTH"); mp = N(t, "ShaderNodeMapping"); mp.inputs["Location"].default_value = (3.2, 0, 0); mp.inputs["Scale"].default_value = (1, 1, 0); L(tc, mp.inputs[0]); L(mp.outputs[0], d.inputs[0]); k = ramp(t, d.outputs["Value"], [(0, (.10, .16, .07)), (1., (.10, .16, .07))]); cr = N(t, "ShaderNodeMath", operation="COMPARE"); cr.inputs[1].default_value = 1.75; cr.inputs[2].default_value = .12; L(d.outputs["Value"], cr.inputs[0]); b = ramp(t, w.outputs["Fac"], [(.3, (.34, .42, .22)), (.6, (.60, .64, .42))]); L(mix(t, cr.outputs[0], b, (.06, .12, .05)), s.inputs["Base Color"]); s.inputs["Roughness"].default_value = .7; return m
+NW, NH = 15.6, 6.63
+def billm(dark=1., name="bill"):
+    """the real 20 dollar bill, front and back, from uscurrency.gov (the official picture, marked SPECIMEN)"""
+    m, t, s = nt(name); L = t.links.new; uv = N(t, "ShaderNodeUVMap"); uv.uv_map = "uv"; o = []
+    for f in ("bill_f", "bill_b"):
+        im = bpy.data.images.get(f + ".jpg") or bpy.data.images.load(HERE_ + f"tex/{f}.jpg"); im.pack() if not im.packed_file else None; n = N(t, "ShaderNodeTexImage"); n.image = im; o.append(n)
+    L(uv.outputs[0], o[0].inputs[0]); mp = N(t, "ShaderNodeMapping"); mp.inputs["Scale"].default_value = (-1, 1, 1); mp.inputs["Location"].default_value = (1, 0, 0); L(uv.outputs[0], mp.inputs[0]); L(mp.outputs[0], o[1].inputs[0]); hs = N(t, "ShaderNodeHueSaturation", Saturation=.45, Value=.85); hs.inputs["Hue"].default_value = .5; L(o[1].outputs[0], hs.inputs["Color"]); g = N(t, "ShaderNodeNewGeometry"); c = mix(t, g.outputs["Backfacing"], o[0].outputs[0], hs.outputs[0]); c = mix(t, 1., c, (dark * .92, dark * .90, dark * .84), "MULTIPLY"); L(c, s.inputs["Base Color"]); s.inputs["Roughness"].default_value = .72; bp = N(t, "ShaderNodeBump", Strength=.12, Distance=.01); L(o[0].outputs[0], bp.inputs["Height"]); L(bp.outputs[0], s.inputs["Normal"]); return m
+def bill(mat, nx=1, ny=1):
+    """one bill lying in x (long) and y (short), centre at 0"""
+    vs = [(-NW / 2 + NW * i / nx, -NH / 2 + NH * j / ny, 0) for j in range(ny + 1) for i in range(nx + 1)]; fs = [(j * (nx + 1) + i, j * (nx + 1) + i + 1, (j + 1) * (nx + 1) + i + 1, (j + 1) * (nx + 1) + i) for j in range(ny) for i in range(nx)]; me = bpy.data.meshes.new("bill"); me.from_pydata(vs, [], fs); u = me.uv_layers.new(name="uv")
+    for l in me.loops: v = vs[l.vertex_index]; u.data[l.index].uv = (v[0] / NW + .5, v[1] / NH + .5)
+    me.materials.append(mat); me.shade_smooth(); return me
+def flex(mat, fn, a, b, nx=6, ny=28):
+    """a bill that bends: fn(t, u, v) -> point. u, v = 0..1 along the long and the short side. one shape for every picture"""
+    me = bill(mat, nx, ny); o = obj("flex", me); o.shape_key_add(name="b"); K = me.shape_keys; K.use_relative = False; G = [(i / nx, j / ny) for j in range(ny + 1) for i in range(nx + 1)]
+    for f in range(a, b + 1):
+        k = o.shape_key_add(name="k", from_mix=False); t = f / FPS; k.data.foreach_set("co", np.array([fn(t, u, v) for u, v in G], "f4").ravel())
+    fr0 = K.key_blocks[1].frame; d = K.key_blocks[2].frame - fr0
+    for f in range(a, b + 1, max(1, b - a)): K.eval_time = fr0 + d * (f - a); K.keyframe_insert("eval_time", frame=f)
+    return o
+class Path_:
+    """a way for notes in the y-z plane, measured in cm along the way"""
+    def __init__(s, P):
+        from scipy.interpolate import CubicSpline as C; P = np.array(P, float); q = np.r_[0, np.cumsum(np.linalg.norm(np.diff(P, axis=0), axis=1))]; c = C(q, P); x = c(np.linspace(0, q[-1], 1500)); l = np.r_[0, np.cumsum(np.linalg.norm(np.diff(x, axis=0), axis=1))]; s.x, s.l, s.L = x, l, l[-1]
+    def p(s, a):
+        if a < 0: d = (s.x[1] - s.x[0]) / (s.l[1]); return s.x[0] + d * a
+        if a > s.L: d = (s.x[-1] - s.x[-2]) / (s.l[-1] - s.l[-2]); return s.x[-1] + d * (a - s.L)
+        return np.array([np.interp(a, s.l, s.x[:, 0]), np.interp(a, s.l, s.x[:, 1])])
+    def n(s, a): d = s.p(a + .02) - s.p(a - .02); d /= np.linalg.norm(d); return np.array([-d[1], d[0]])
+def pile(mat, n, loc=(0, 0, 0), rot=None, seed=1, th=.022, par=None, mess=.10):
+    """a pack of bills: every bill is there, edges a little uneven"""
+    R = random.Random(seed); e = empty("pile"); me = bill(mat); eg = [plast(f"edge{seed}{i}", c, .8) for i, c in enumerate(((.50, .52, .42), (.36, .39, .30), (.62, .62, .52)))]
+    for i in range(n):
+        q = (R.uniform(-mess, mess), R.uniform(-mess, mess), th * i); o = obj("n", me, q); o.parent = e; bm = bmesh.new(); box(bm, -NW / 2, NW / 2, -NH / 2, NH / 2, -th * .9, -.002); m2 = bpy.data.meshes.new("e"); bm.to_mesh(m2); bm.free(); m2.materials.append(eg[i % 3]); w = obj("e", m2, q); w.parent = e
+    e.location = loc; e.rotation_euler = rot or (0, 0, 0)
+    if par: e.parent = par
+    return e
+FB = "/usr/share/fonts/opentype/inter/Inter-Bold.otf"; FM = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf"
+def glyph(s, size, mat, ex=.01, loc=(0, 0, 0), rot=(0, 0, 0), par=None, font=FM, al="CENTER", bev=0.):
+    c = bpy.data.curves.new("txt", "FONT"); c.body = s; c.font = bpy.data.fonts.load(font, check_existing=True); c.size = size; c.extrude = ex; c.bevel_depth = bev; c.align_x = al; c.align_y = "CENTER"; o = bpy.data.objects.new("txt", c); link(o); bpy.context.view_layer.update(); me = bpy.data.meshes.new_from_object(o.evaluated_get(bpy.context.evaluated_depsgraph_get())); bpy.data.objects.remove(o); me.materials.clear(); me.materials.append(mat); o = obj("txt", me, loc); o.rotation_euler = rot
+    if par: o.parent = par
+    return o
 def slot(gl=None):
     """the mouth for the card: a glowing frame on a brushed steel face"""
     gl = gl or T.warm; face = [(-46, SX - 3.6, 0, 1.2, SZ - 40, SZ + 40), (SX + 3.6, 46, 0, 1.2, SZ - 40, SZ + 40), (SX - 3.6, SX + 3.6, 0, 1.2, SZ + 1.1, SZ + 40), (SX - 3.6, SX + 3.6, 0, 1.2, SZ - 40, SZ - 1.1)]; f = [bx("face", q, T.dark, .02) for q in face]

@@ -1,6 +1,6 @@
 # under the gold: the computer wakes up
 from at import *
-A, B = 11.16, 13.1; EXP = .15; PTS = dict(c=(0, 0, 0)); W0 = 11.55
+A, B = 11.16, 13.14; EXP = .15; PTS = dict(c=(0, 0, 0)); W0 = 11.55
 def build(a, b):
     reset(); mt(); F0[0], F1[0] = a, b; world((.010, .008, .008)); gm, RR_, EE, PC = wave_gold(); e, L, p, E = card(gm, True); e.rotation_euler = (math.pi, 0, 0); X, Y = CHX, -CHY
     PC.default_value = (X, Y, 0); keyv(RR_, [(A, 1.1), (W0, .10), (W0 + .02, 1.3), (W0 + .5, .10), (W0 + .52, 1.3), (W0 + 1.05, .10), (B, .10)]); keyv(EE, [(A, .12), (B, .25)])

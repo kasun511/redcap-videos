@@ -11,7 +11,7 @@ def arrow(im, p, q, col=(255, 214, 40)):
 def save(im, n): brand(im); cv2.imwrite(n + ".jpg", cv2.cvtColor(im, cv2.COLOR_RGB2BGR), [cv2.IMWRITE_JPEG_QUALITY, 92]); return cv2.resize(im, (540, 960), interpolation=cv2.INTER_AREA)
 if __name__ == "__main__":
     R = []
-    im = lift(grade(fr(15.95), 15.95), .72, 1.05); txt(im, "THIS LIVES IN", 150, WH, 300, 1000); txt(im, "YOUR WALLET", 190, YW, 1330, 1010); arrow(im, (540, 410), (520, 590)); R.append(save(im, "cover_A"))
-    im = lift(grade(fr(2.9), 2.9), .66, 1.05); txt(im, "WHO TOLD IT", 170, WH, 300, 1000); txt(im, "TO PAY YOU?", 190, YW, 1560, 1010); R.append(save(im, "cover_B"))
-    im = lift(grade(fr(53.5), 53.5), .66, 1.05); txt(im, "TOO SLOW?", 190, WH, 420, 1000); txt(im, "IT TAKES IT BACK", 150, YW, 1380, 1010); R.append(save(im, "cover_C"))
+    im = lift(grade(fr(1.9), 1.9), .7, 1.08); txt(im, "WHAT DOES THIS", 150, WH, 300, 1000); txt(im, "REALLY DO?", 210, YW, 1500, 1010); arrow(im, (540, 410), (540, 640)); R.append(save(im, "cover_A"))
+    im = lift(grade(fr(86.6), 86.6), .62, 1.08); txt(im, "YOUR CAR AC", 180, WH, 300, 1000); txt(im, "NEVER MAKES COLD", 150, YW, 1500, 1010); R.append(save(im, "cover_B"))
+    im = lift(grade(fr(45.3), 45.3), .66, 1.08); txt(im, "ICE INSIDE", 200, WH, 300, 1000); txt(im, "A HOT CAR", 210, YW, 1560, 1010); R.append(save(im, "cover_C"))
     cv2.imwrite("/tmp/cov.jpg", cv2.cvtColor(np.hstack(R), cv2.COLOR_RGB2BGR))

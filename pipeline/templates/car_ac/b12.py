@@ -1,0 +1,17 @@
+# the blower: air through the filter, through the wheel, through the cold fins
+from ac import *
+from tl import S, E_
+A, B = E_("b12"); A = max(0, A); EXP = .15; PTS = dict(c=(0, 0, 0))
+def build(a, b):
+    reset(); mta(); F0[0], F1[0] = a, b; world((.010, .008, .008))
+    fw = plast("felt", (.62, .60, .54), .95); bm = bmesh.new(); n = 26; L = [(bm.verts.new((-34 + (1.8 if i % 2 else -1.8), -11, -11 + 22 * i / n)), bm.verts.new((-34 + (1.8 if i % 2 else -1.8), 11, -11 + 22 * i / n))) for i in range(n + 1)]; [bm.faces.new((p, q, s, r)) for (p, q), (r, s) in zip(L, L[1:])]; me = bpy.data.meshes.new("pl"); bm.to_mesh(me); bm.free(); me.materials.append(fw); o = obj("pl", me); so = o.modifiers.new("s", "SOLIDIFY"); so.thickness = .22
+    bx("fr", [(-36.4, -31.6, -12.2, 12.2, 11.2, 12.2), (-36.4, -31.6, -12.2, 12.2, -12.2, -11.2), (-36.4, -31.6, -12.2, -11.2, -12.2, 12.2), (-36.4, -31.6, 11.2, 12.2, -12.2, 12.2)], T.dark, .2); tube([(-31, 0, 0), (-20, 0, 1), (-9, 0, 9), (-2, 0, 9)] if 0 else [(-31.4, 0, 0), (-12, 0, 0)], 12.4, T.x, False)
+    g = empty("bw"); g.rotation_euler = (math.pi / 2, 0, 0); cg = cage(9.5, 9, 40, T.alu, g); turn(cg, 2, lambda t: spun(t, [(A, .5), (S(96), .5), (S(98), 2.0)]), a, b); rod("mot", (0, 4.6, 0), (0, 10, 0), 3.6, T.dark, None, 48, .5); sc = [(12 + .0 * w, 0) for w in ()]; P = [(r * math.cos(w), r * math.sin(w)) for w, r in ((w, 11.2 + 2.6 * (w - .3) / 5.7) for w in np.linspace(.3, 6.0, 56))] + [(40, -14), (40, 14), (11.2, 14)]; h = empty("sc"); h.rotation_euler = (math.pi / 2, 0, 0); [sheet("scr", [P], .25, T.x, .05, (0, 0, z), h) for z in (-6, 6)]
+    cm = core(26, 27, 6, 9, T.xl, T.alu, None, True, .7)[0]; cm.location = (44, 0, 0); cm.rotation_euler = (0, 0, math.pi / 2); R = random.Random(7); wa = lit("warmair", (1., .46, .12), 3.); du = plast("dust", (.05, .035, .025), .9)
+    for i in range(40):
+        y, z = R.uniform(-9.5, 9.5), R.uniform(-9.5, 9.5); flow([(-60, y * 1.1, z * 1.1), (-38, y, z), (-30, y, z), (-20, y * .8, z * .8), (-12, y * .5, z * .6)], 6, wa, 1.8, .2, .7, i, None, None, True, 3)
+        w0 = R.uniform(0, 6.28); yy = R.uniform(-4, 4); Q = [(10.6 * math.cos(w0 - q), yy, 10.6 * math.sin(w0 - q)) for q in np.linspace(0, 2.2, 8)]; e1 = R.uniform(-11, 11); ye = R.uniform(-11, 11); flow([(0, yy, 0), (6 * math.cos(w0 + .4), yy, 6 * math.sin(w0 + .4))] + Q[:5] + [(16, yy, 9), (26, ye * .7, e1 * .8), (40, ye, e1)], 4, wa, 2.0, .2, .6, 60 + i, S(96.5), None, True, 3); flow([(41, ye, e1), (48, ye, e1), (60, ye, e1), (80, ye * 1.1, e1 * 1.1)], 7, T.cold, 1.5, .2, .7, 120 + i, S(98), None, True, 3)
+        t0 = S(95) + R.uniform(-.6, 1.6); o = obj("du", bead(R.uniform(.16, .34), (0, 0, 0), du, 1))
+        for f in frames(A, min(B, t0 + 1.6)): u = (f / FPS - t0) / .9; key(o, f, loc=(-58 + 21.8 * min(1, max(0, u)), y, z), hide=u < 0)
+    key3((-20, 0, 0), 60, 1.2); key3((36, 0, 0), 60, 1.); alight((-4, -40, 22), (0, 0, 0), 16, 6., (1., .80, .55), 5); alight((4, 14, 0), (0, 0, 0), 9, 3., (1., .6, .3)); alight((84, -20, 24), (44, 0, 0), 14, 5., (.60, .84, 1.), 5); bokeh(0, 90, 4, 90, 50, 80, (1.2, 3.4), 20, 2.2)
+    c1, c2 = S(98), S(102); cuts([(A, [(A, (-64, -36, 15), (-38, 0, 0), 40), (c1, (-44, -42, 9), (-26, 0, 0), 40)]), (c1, [(c1 + .01, (-17, -40, 18), (0, 0, 0), 40), (c2, (6, -42, 12), (6, 0, 0), 40)]), (c2, [(c2 + .01, (84, -46, 18), (46, 0, 0), 38), (B, (98, -30, 10), (48, 0, 0), 38)])], a, b); focus([(A, (-36, -6, 0)), (c1 - .02, (-34, -6, 0)), (c1, (0, -5, 2)), (c2 - .02, (4, -5, 2)), (c2, (48, -6, 0)), (B, (48, -6, 0))], 2.0); linear()

@@ -1,0 +1,14 @@
+# a relay clicks: a small magnet pulls an arm, the big current may flow
+from ac import *
+from tl import S, E_
+A, B = E_("b5"); A = max(0, A); EXP = .15; PTS = dict(c=(0, 0, 0))
+def build(a, b):
+    reset(); mta(); F0[0], F1[0] = a, b; world((.010, .008, .008))
+    ON = S(27); bx("base", (-5, 5, -4, 4, -1.2, 0), T.black, .3); bx("glass", (-4.7, 4.7, -3.7, 3.7, 0, 9.4), T.x, .6); rod("core", (0, .2, .2), (0, .2, 5.2), .8, T.iron); cm = T.copper
+    wire("coil", [(1.55 * math.cos(w) + 0, .2 + 1.55 * math.sin(w), .7 + 4.0 * w / (2 * math.pi * 17)) for w in np.linspace(0, 2 * math.pi * 17, 17 * 18)], .115, cm); rod("fl", (0, .2, .35), (0, .2, .55), 2.0, T.pvc, None, 40, .05); rod("fl", (0, .2, 4.85), (0, .2, 5.05), 2.0, T.pvc, None, 40, .05); bx("yoke", [(-3.2, -2.7, -1, 1.4, 0, 5.7)], T.iron, .05); arm = empty("arm"); arm.location = (-2.9, .2, 5.95); bx("ar", (-.3, 5.9, -.9, .9, -.1, .12), T.steel, .04, arm); rod("ct", (5.4, 0, .1), (5.4, 0, .42), .42, T.sil2, arm, 28, .05); bx("post", (1.9, 3.4, -.35, .75, 0, 5.3) if False else (2.6, 3.9, -.5, .9, 0, .4), T.brass, .05)
+    bx("pt", [(3.6, 4.2, -.4, .8, 0, 7.05), (1.9, 4.2, -.4, .8, 6.95, 7.2)], T.brass, .05); rod("cu", (2.5, .2, 6.95), (2.5, .2, 6.66), .42, T.sil2, None, 28, .05); sp = empty("sp"); [bx("pin", (x - .35, x + .35, -.1, .35, -4.4, -1.1), T.brass, .05) for x in (-3.4, -1.2, 1.2, 3.4)]
+    for f in frames(A, B): t = f / FPS; u = ease((t - ON) / .05); key(arm, f, rot=(0, -(.0) + .035 - .0 - .105 * 0 + (.0 if 0 else 0) + (-.030 * (1 - u)) * -1 - .030 * u + .008 * math.sin(max(0, t - ON) * 130) * math.exp(-max(0, t - ON) * 22) * (t > ON), 0))
+    sk = lit("spark", (.75, .88, 1.), 0.); keyv(E(sk), [(A, 0), (ON + .02, 0), (ON + .04, 60), (ON + .09, 10), (ON + .12, 40), (ON + .18, 0), (B, 0)]); obj("sk", bead(.16, (0, 0, 0), sk, 3), (2.5, -.2, 6.6)); gw = lit("cglow", (1., .42, .08), 0.); keyv(E(gw), [(A, 0), (S(26.4), 0), (S(26.4) + .08, 3.), (B, 2.)]); wire("cg", [(1.66 * math.cos(w), .2 + 1.66 * math.sin(w), .75 + 4.0 * w / (2 * math.pi * 5)) for w in np.linspace(0, 2 * math.pi * 5, 90)], .05, gw)
+    pl = alight((2.5, -3, 6.6), (2.5, 0, 6.6), .6, .1, (.8, .9, 1.)); lkey(pl, [(A, 0), (ON + .02, 0), (ON + .04, 900), (ON + .09, 100), (ON + .12, 600), (ON + .2, 0), (B, 0)]); bx("bd", (-60, 60, -50, 60, -5.4, -4.6), T.pcb, .1); R = random.Random(8); [bx("k", (x - 3, x + 3, y - 3, y + 3, -4.6, R.uniform(-3, 4)), R.choice((T.black, T.dark, T.or_)), .4) for x, y in ((-12, 2), (12, 4), (-11, 14), (0, 14), (13, 16), (-24, 10), (25, 12))]
+    key3((0, 0, 4), 26, 1.05); bokeh(0, 60, 14, 40, 20, 40, (.8, 2.4), 12, 2.6)
+    cuts([(A, [(A, (-10, -21, 12), (0, 0, 3.6), 46), (S(26.6), (-4, -20, 9.5), (.6, 0, 4.4), 48), (B, (3.5, -13.5, 8.2), (1.6, 0, 6.0), 54)])], a, b); focus([(A, (0, -1.4, 4)), (S(26.6), (1, -1, 5)), (B, (2.4, -.3, 6.6))], 2.4); linear()

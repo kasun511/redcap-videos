@@ -1,0 +1,1 @@
+for s in "$@"; do timeout 400 python3 run.py $s "" 48 save > /tmp/r_$s.log 2>&1; if grep -q ^saved /tmp/r_$s.log; then echo $s ok $(grep built /tmp/r_$s.log) $(stat -c %s /mnt/user-data/outputs/$s.blend); else echo "== $s"; grep -v "^Info\|CUEW\|^$" /tmp/r_$s.log | tail -5; fi; done

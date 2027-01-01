@@ -1,5 +1,5 @@
 # phone.py mix.wav : how a small phone in a noisy room hears it, against the voice alone. Finds words that a sound covers.
-import sys, re, difflib, subprocess, numpy as np, soundfile as sf; sys.path.append("/home/claude/kb/ww3"); from script import LINES; LINES = LINES[:3]; import asr2; from scipy.signal import butter, sosfilt
+import sys, re, difflib, subprocess, numpy as np, soundfile as sf; sys.path.append("/home/claude/kb/ww3"); from script import LINES; import asr2; from scipy.signal import butter, sosfilt
 n = lambda w: re.sub(r"[^a-z0-9]", "", w.lower()); S = [(n(w), i) for i, l in enumerate(LINES) for w in l.split()]; SAME = {("tonnes", "tons"), ("metres", "meters"), ("clam", "clan")}
 def test(f, noise=None, seed=1):
     x, sr = sf.read(f); x = x.mean(1) if x.ndim > 1 else x; x = sosfilt(butter(4, [350, 6500], "band", fs=sr, output="sos"), x)

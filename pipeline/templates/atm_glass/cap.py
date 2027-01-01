@@ -19,7 +19,7 @@ def paste(im, a, cx, cy, sc=1.0, alpha=1.0, rot=0.0):
     if xa >= xb or ya >= yb: return
     q = a[ya - y0:yb - y0, xa - x0:xb - x0]; al = q[:, :, 3:4].astype("f4") * (alpha / 255); im[ya:yb, xa:xb] = (im[ya:yb, xa:xb] * (1 - al) + q[:, :, 2::-1].astype("f4") * alpha + .5).clip(0, 255).astype("u1")
 # ------------------------------------------------------------------ captions: one to three words at a time
-KEY = {"gold", "money", "battery", "asleep", "push", "pins", "zap", "wakes", "computer", "copy", "secret", "once", "pin", "bank", "steel", "safe", "one", "two", "stick", "thick", "reject", "swallow"}
+KEY = {"gold", "money", "battery", "asleep", "push", "pins", "zap", "wakes", "computer", "copy", "secret", "code", "once", "nothing", "pin", "scrambles", "thief", "wipes", "secrets", "yes", "steel", "safe", "fun", "one", "stick", "sensor", "thick", "two", "reject", "good", "opens", "swallow", "forget"}
 def cards():
     SUB = []
     WW = [dict(d) for d in WD]; got = 0

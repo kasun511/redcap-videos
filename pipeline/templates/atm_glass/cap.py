@@ -53,7 +53,15 @@ def cards():
     for i, c in enumerate(C):
         nx = C[i + 1]["t"] if i + 1 < len(C) else DUR; c["end"] = min(nx, c["last"] + 1.15)
     C[0]["t"] = 0.0; return C
-CARDS = cards(); CY = 392; CYS = []
+CARDS = cards(); CY = 392; CYS = [(32.40, 33.90, 1050), (42.95, 46.78, 1480), (48.42, 49.43, 1480)]
+def recut(line, groups):
+    """set the words of one line by hand: every group is a number of words"""
+    global CARDS
+    q = [d for d in WD if d["line"] == line]; C = []; i = 0
+    for n in groups: g = q[i:i + n]; C.append(dict(words=[x["w"] for x in g], t=g[0]["t"], line=line, last=g[-1]["t"])); i += n
+    assert i == len(q), (i, len(q)); k = next(j for j, c in enumerate(CARDS) if c["line"] == line); CARDS = CARDS[:k] + C + [c for c in CARDS[k:] if c["line"] != line]
+    for j, c in enumerate(CARDS): nx = CARDS[j + 1]["t"] if j + 1 < len(CARDS) else DUR; c["end"] = min(nx, c["last"] + 1.15)
+LN = max(d["line"] for d in WD); recut(LN, (3, 4, 3, 2))
 def capt(im, t, k=1.0):
     for c in CARDS:
         if c["t"] - .02 <= t < c["end"] - .02:

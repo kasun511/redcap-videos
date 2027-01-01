@@ -47,7 +47,7 @@ def tiles(mat_on, mat_g, n=8, w=1.5, gap=.22, par=None):
     for i in range(n): e = empty("tile"); e.location = (-tot / 2 + w / 2 + i * (w + gap), 0, 0); s = sheet("tl", [rr(w, w * 1.25, .16)], .26, T.x, .05, (0, 0, 0), e); s2 = sheet("tb", [rr(w * .98, w * 1.22, .15)], .05, mat_g, .01, (0, 0, -.12), e); e.parent = par; T_.append(e)
     return T_
 def spring_box(): pass
-REJ = Path_([(-2, 14), (-2, 20), (-2, 25.5), (-2.7, 28.6), (-5.2, 31), (-9, 31.6), (-12.6, 30), (-14.6, 26), (-15.2, 19), (-15.2, 10)])
+REJ = Path_([(-2, 14), (-2, 20), (-2, 30.5), (-2.7, 33.6), (-5.2, 36), (-9, 36.6), (-12.6, 35), (-14.6, 31), (-15.2, 24), (-15.2, 12)])
 def sensor():
     """two rollers feel the note. the front one sits on an arm; the arm moves a needle over a light scale. returns (rollers, arm, needle, ok light, red light)"""
     z = 20.; r = .95; R = []; back = empty("bk"); back.location = (0, -2 + r, z); arm = empty("arm"); arm.location = (0, -2 - r, z)
@@ -56,7 +56,7 @@ def sensor():
         for x in (-5.2, 0, 5.2): rod("w", (x - 1., 0, 0), (x + 1., 0, 0), r, T.or_ if s < 0 else T.rub, q, 48, .06); rod("h", (x - 1.03, 0, 0), (x + 1.03, 0, 0), r * .5, T.steel, q, 28, .03); bx("sp", (x - 1.06, x + 1.06, -.06, .06, -r * .44, r * .44), T.dark, .01, q)
         R.append((q, s))
     [bx("al", (s * 7.6 - .2, s * 7.6 + .2, -.5, .4, -.5, 4.2), T.steel, .1, arm) for s in (-1, 1)]; bx("ab", (-7.8, 7.8, -.4, .3, 3.6, 4.2), T.steel, .1, arm)
-    ok = lit("ok", (.10, 1., .30), .6); red = lit("rd", (1., .02, .01), .3); am = lit("am", (1., .5, .1), 1.4); g = empty("gauge"); g.location = (0, -4.4, 26.6); g.rotation_euler = (math.pi / 2, 0, 0); sheet("face", [rr(11, 6.4, .8)], .3, T.black, .06, (0, 1.2, -.2), g); sheet("rim", [rr(11.4, 6.8, .95), rr(11, 6.4, .8)], .5, T.steel, .06, (0, 1.2, -.15), g)
+    ok = lit("ok", (.10, 1., .30), .6); red = lit("rd", (1., .02, .01), .3); am = lit("am", (1., .5, .1), 1.4); g = empty("gauge"); g.location = (0, -4.4, 26.6); g.rotation_euler = (math.pi / 2, 0, 0); sheet("face", [rr(11, 6.4, .8)], .3, plast("gf", (.022, .019, .017), .62), .06, (0, 1.2, -.2), g); sheet("rim", [rr(11.4, 6.8, .95), rr(11, 6.4, .8)], .5, T.steel, .06, (0, 1.2, -.15), g)
     def arc(a0, a1, m, r0=4.1, w=.22): wire("arc", [(r0 * math.sin(q), -1.2 + r0 * math.cos(q), .02) for q in np.linspace(a0, a1, 24)], w, m, g, False, False)
     arc(-.95, -.30, am); arc(-.24, .26, ok); arc(.32, .95, red); [bx("tk", (-.05, .05, 3.2, 3.6, 0, .06), T.white, .01, None) for _ in ()]
     nd = empty("nd"); nd.parent = g; nd.location = (0, -1.2, .22); bx("ne", (-.09, .09, -.5, 3.6, -.05, .05), T.white, .02, nd); rod("nh", (0, 0, -.2), (0, 0, .2), .42, T.steel, nd, 32, .05); return R, arm, nd, ok, red

@@ -4,7 +4,7 @@ A, B = 19.0, 22.0; EXP = .15; PTS = dict(c=(0, 0, 0)); LK = [20.18 + .1364 * i f
 def build(a, b):
     reset(); mt(); F0[0], F1[0] = a, b; world((.010, .008, .008)); g = empty("chip"); chip(g); d, E = die(g, .10); g.scale = (6.2,) * 3; d.rotation_euler = (math.pi, 0, 0); g.location = (0, 1.5, -3.4); g.rotation_euler = (.95, 0, 0); bonds(g, T.gold, .0)
     for i, s in enumerate(E): keyv(s, [(A, .6)] + [q for k in range(11) for q in ((19.09 + .2727 * k + .05 * i, .8), (19.13 + .2727 * k + .05 * i, 4. - .5 * i))] + [(B, 1.)])
-    on_ = lit("con", (1., .52, .12), 2.6); of_ = lit("cof", (.30, .62, .62), .5); bk = plast("tb", (.02, .017, .015), .3, .5); row = empty("row"); row.location = (0, -1.2, 2.6); row.rotation_euler = (1.32, 0, 0); TI = tiles(on_, bk, 8, 1.32, .16, row); R = random.Random(5)
+    on_ = lit("con", (1., .52, .12), 2.6); of_ = lit("cof", (.30, .62, .62), .5); bk = plast("tb", (.02, .017, .015), .3, .5); row = empty("row"); row.location = (0, -1.2, 2.6); row.rotation_euler = (1.32, 0, 0); row.scale = (.64,) * 3; TI = tiles(on_, bk, 8, 1.32, .16, row); R = random.Random(5)
     for i, e in enumerate(TI):
         x0 = e.location.x
         for f in frames(A, B): t = f / FPS; u = eo((t - 19.12 - .06 * i) / .5); q = math.exp(-max(0, t - LK[i]) * 9) if t > LK[i] else 0; key(e, f, loc=(x0 * (.25 + .75 * u), -5.6 * (1 - u) + .28 * q, .9 * q), sc=max(.02, u) * (1 + .10 * q))

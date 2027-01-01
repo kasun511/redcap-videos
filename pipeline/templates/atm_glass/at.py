@@ -119,11 +119,11 @@ def cy(ychip): return ychip + CHX          # card centre for a given place of th
 # ------------------------------------------------ the machine
 NW, NH = 15.6, 6.63
 def billm(dark=1., name="bill"):
-    """the real 20 dollar bill, front and back, from uscurrency.gov (the official picture, marked SPECIMEN)"""
+    """a real 20 dollar bill, front and back: public-domain scans from Wikimedia Commons, US $20 Series 2006 Obverse/Reverse"""
     m, t, s = nt(name); L = t.links.new; uv = N(t, "ShaderNodeUVMap"); uv.uv_map = "uv"; o = []
     for f in ("bill_f", "bill_b"):
         im = bpy.data.images.get(f + ".jpg") or bpy.data.images.load(HERE_ + f"tex/{f}.jpg"); im.pack() if not im.packed_file else None; n = N(t, "ShaderNodeTexImage"); n.image = im; o.append(n)
-    L(uv.outputs[0], o[0].inputs[0]); mp = N(t, "ShaderNodeMapping"); mp.inputs["Scale"].default_value = (-1, 1, 1); mp.inputs["Location"].default_value = (1, 0, 0); L(uv.outputs[0], mp.inputs[0]); L(mp.outputs[0], o[1].inputs[0]); hs = N(t, "ShaderNodeHueSaturation", Saturation=.45, Value=.85); hs.inputs["Hue"].default_value = .5; L(o[1].outputs[0], hs.inputs["Color"]); g = N(t, "ShaderNodeNewGeometry"); c = mix(t, g.outputs["Backfacing"], o[0].outputs[0], hs.outputs[0]); c = mix(t, 1., c, (dark * .92, dark * .90, dark * .84), "MULTIPLY"); L(c, s.inputs["Base Color"]); s.inputs["Roughness"].default_value = .72; bp = N(t, "ShaderNodeBump", Strength=.12, Distance=.01); L(o[0].outputs[0], bp.inputs["Height"]); L(bp.outputs[0], s.inputs["Normal"]); return m
+    L(uv.outputs[0], o[0].inputs[0]); mp = N(t, "ShaderNodeMapping"); mp.inputs["Scale"].default_value = (-1, 1, 1); mp.inputs["Location"].default_value = (1, 0, 0); L(uv.outputs[0], mp.inputs[0]); L(mp.outputs[0], o[1].inputs[0]); hs = N(t, "ShaderNodeHueSaturation", Saturation=.9, Value=.95); hs.inputs["Hue"].default_value = .5; L(o[1].outputs[0], hs.inputs["Color"]); g = N(t, "ShaderNodeNewGeometry"); c = mix(t, g.outputs["Backfacing"], o[0].outputs[0], hs.outputs[0]); c = mix(t, 1., c, (dark * .92, dark * .90, dark * .84), "MULTIPLY"); L(c, s.inputs["Base Color"]); s.inputs["Roughness"].default_value = .72; bp = N(t, "ShaderNodeBump", Strength=.12, Distance=.01); L(o[0].outputs[0], bp.inputs["Height"]); L(bp.outputs[0], s.inputs["Normal"]); return m
 def bill(mat, nx=1, ny=1):
     """one bill lying in x (long) and y (short), centre at 0"""
     vs = [(-NW / 2 + NW * i / nx, -NH / 2 + NH * j / ny, 0) for j in range(ny + 1) for i in range(nx + 1)]; fs = [(j * (nx + 1) + i, j * (nx + 1) + i + 1, (j + 1) * (nx + 1) + i + 1, (j + 1) * (nx + 1) + i) for j in range(ny) for i in range(nx)]; me = bpy.data.meshes.new("bill"); me.from_pydata(vs, [], fs); u = me.uv_layers.new(name="uv")

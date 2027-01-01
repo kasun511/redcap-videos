@@ -17,5 +17,5 @@ def build(a, b):
     for f in frames(A, B): t = f / FPS; u = (t - 16.75) / 1.36; key(s, f, loc=(0, -1.6 + 2.4 * u, 11 - 21.0 * u), rot=(0, 0, -.25), hide=not 0 < u < 1)
     pl = bpy.data.lights.new("sl", "AREA"); pl.shape = "RECTANGLE"; pl.size = 12; pl.size_y = .3; pl.color = (.4, 1., .95); pl.energy = 5200; lo = link(bpy.data.objects.new("sl", pl)); lo.visible_camera = False
     for f in frames(A, B): t = f / FPS; u = (t - 16.75) / 1.36; look(lo, (0, -4.6 + 2.4 * u, 11 - 21.0 * u), (0, 0, 10.4 - 21.0 * u), f); key(lo, f, hide=not 0 < u < 1)
-    key3((0, 0, 0), 30, .75); bokeh(0, 60, 0, 26, 40, 40, (.6, 2.), 4, 3.)
+    key3((0, 0, 0), 30, .75); lf = alight((-6, -22, 14), (0, -1, 0), 9, 7., (1., .82, .6), 3); w = lf.data.energy; lkey(lf, [(A, w * .15), (18.0, w * .15), (18.5, w), (B, w)]); bokeh(0, 60, 0, 26, 40, 40, (.6, 2.), 4, 3.)
     cuts([(A, [(16.30, (3.4, -33, 7.5), (0, 0, .4), 52), (17.9, (-1.2, -33.5, 6.0), (0, 0, -.1), 52), (19.12, (-3.6, -21.5, 4.6), (0, -1.0, -.2), 52)])], a, b); focus([(A, (0, .6, 0)), (B, (0, -1, 0))], 2.); linear()
